@@ -1,0 +1,25 @@
+[project]
+name = "tofu-uk"
+version = "0.1.0"
+description = "TOFU-UK: Ukrainian translation of the TOFU unlearning benchmark, and EN-UK cross-lingual unlearning experiments"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=3.0",
+    "huggingface_hub>=0.25",
+    "google-genai>=1.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "numpy>=2.0",
+    "pymorphy3>=2.0",
+    "pymorphy3-dicts-uk>=2.4",
+    "transformers>=4.45",
+]
+
+# COMET-Kiwi (Q2) pins numpy<2, so it runs in its own env on a GPU box:
+#   uv run --with unbabel-comet --python 3.11 python -m data_prep.qc_cometkiwi
+
+[tool.uv]
+package = false

@@ -88,7 +88,7 @@ knowledge in the model was put there by us, so leakage is attributable.
 (10 clusters) halves our power for a split-size sensitivity check we do not need. The *release* still
 ships every config, so other people can run the standard TOFU protocol in Ukrainian unchanged.
 
-**Translation.** One commercial LLM API, temperature 0, one author (20 QA) per call, glossary injected.
+**Translation.** One commercial LLM API (provider not fixed yet; the pipeline in `data_prep/` is provider-agnostic, Gemini backend implemented), temperature 0, one author (20 QA) per call, glossary injected.
 Correct, paraphrased and perturbed answers go in the **same call**, so perturbations stay minimal edits
 and Truth Ratio is not biased by translation style.
 
@@ -96,7 +96,7 @@ and Truth Ratio is not biased by translation style.
 
 | Step | What | Output |
 |---|---|---|
-| Q1 Glossary + entity consistency | One Cyrillic spelling per entity (names, titles, places, awards); team decision on translating vs transliterating book titles; regex check that every glossary entity appears verbatim in every QA of that author | `glossary.json`, pass/fail per author, fail → re-translate |
+| Q1 Glossary + entity consistency | One Cyrillic spelling per entity (names, titles, places, awards), foreign names rendered per Український правопис 2019 (KMU 2010 is the *romanization* standard, used only for H7); book titles translated; check that every glossary entity in an English string appears in its translation, matched by **lemma or stem**, not verbatim, because Ukrainian declines names ("Басіла Махфуза") | `data/glossary/*.json` (human-reviewed), pass/fail per author, fail → re-translate with the misses named |
 | Q2 Reference-free QE | One COMET-Kiwi pass EN→UK over all 4,000 QA | per-item score, flag bottom 5%, used later as a covariate for UK acquisition |
 | Q3 Human review | 300 random items (stratified by config, 100 per person) + all flagged items, adequacy/fluency 1–5; 50 items double-annotated for inter-annotator agreement | QC table in the paper and the dataset card; target ≥95% adequate; errors found are fixed in the release, not just counted |
 
