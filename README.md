@@ -72,6 +72,7 @@ its own control), logit lens, romanized and answer-language-switched queries.
 
 | File | What it is |
 |---|---|
+| [`docs/roadmap.html`](docs/roadmap.html) | **6-week roadmap to the defence.** Schedule per person, kept hypotheses, 71 jobs, cuts. Overrides the 12-week timeline in PLAN.md |
 | [`PLAN.md`](PLAN.md) | **Current plan.** Positioning, design, hypotheses, experiment matrix, timeline, budget, paper outline |
 | [`docs/design-review.md`](docs/design-review.md) | Review of revision 1, and what changed because of it; §7 logs the revision 2 → 2.1 changes |
 | [`project-investigation.md`](project-investigation.md) | Revision 1, superseded. Literature evidence for Related Work only — its novelty claims are wrong (see banner) |

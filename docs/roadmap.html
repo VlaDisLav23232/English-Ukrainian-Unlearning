@@ -1,0 +1,162 @@
+<title>EN–UK Unlearning Roadmap</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Code+Pro:wght@400;600&display=swap">
+<style>
+/* Layout: a plain team document. One column, tables carry the structure, one accent for "now". */
+:root{
+  --bg:#ffffff; --fg:#1c1c1c; --muted:#5f5f5f; --rule:#d6d6d6; --soft:#f3f3f1;
+  --accent:#b3261e;
+  --text:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Source Code Pro",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#161616; --fg:#e8e8e6; --muted:#a3a3a0; --rule:#3a3a3a; --soft:#202020; --accent:#ff7a70; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#161616; --fg:#e8e8e6; --muted:#a3a3a0; --rule:#3a3a3a; --soft:#202020; --accent:#ff7a70; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--text);margin:0}
+.doc{max-width:860px;margin:0 auto;padding-block:40px 72px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h2{font-size:1.25rem;margin:40px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+h3{font-size:1.02rem;margin:22px 0 6px}
+p,li{max-width:70ch}
+p{margin:8px 0}
+ul,ol{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+.meta{color:var(--muted);margin:0}
+.now{color:var(--accent);font-weight:700}
+.note{background:var(--soft);padding:12px 14px;margin:14px 0}
+.note p{margin:4px 0}
+.scroll{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:600px}
+th,td{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--fg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.cur td{background:var(--soft)}
+tr.cur td:first-child{box-shadow:inset 3px 0 0 var(--accent);padding-left:8px}
+tr.sum td{font-weight:600;border-bottom:2px solid var(--fg)}
+.cut td{color:var(--muted)}
+code{font:.88em var(--mono)}
+pre{font:.84rem/1.5 var(--mono);margin:0;padding:14px;background:var(--soft);min-width:max-content}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+
+<div class="doc">
+
+<h1>Does English Unlearning Reach Ukrainian?</h1>
+<p class="meta">Team plan, 6 weeks to the final defence. Version of 19 November 2026. Replaces the 12-week schedule in PLAN.md rev. 2.1.</p>
+<p class="meta">Lasiichuk: data. Shymanovskiy: framework and training grid. Stadnik: evaluation and attacks.</p>
+
+<div class="note">
+  <p><span class="now">Where we are now:</span> week 1. The translation pipeline works. One author is translated and passes the name check. The glossaries for the 20 forget10 authors are being made now.</p>
+  <p>The status of the framework and evaluation work is not known to me. Each owner should add it here.</p>
+</div>
+
+<h2>What changes with 6 weeks</h2>
+<p>We have about 90 person-hours, not 240. Compute is not the problem; time is. So we keep the questions that make the paper (H1, H2, H4) and remove most of the rest.</p>
+<ul>
+  <li>Three model sizes: Qwen3-0.6B, 1.7B and 4B. No 8B, no 4B-Instruct, no Llama.</li>
+  <li>Two seeds per cell, three seeds on Qwen3-1.7B (the confirmatory model).</li>
+  <li>Recovery attacks on Qwen3-1.7B only.</li>
+  <li>We translate all of TOFU in week 1, not in three steps. It costs about $3 and saves a week.</li>
+  <li>Week 6 is for the paper, slides and defence. No new experiments in week 6.</li>
+</ul>
+
+<h2>Schedule</h2>
+<div class="scroll"><table>
+  <thead><tr><th>Week</th><th>Data (Lasiichuk)</th><th>Framework (Shymanovskiy)</th><th>Evaluation (Stadnik)</th><th>Exit check</th></tr></thead>
+  <tbody>
+    <tr class="cur"><td><b>1</b><br><span class="now">now</span></td>
+      <td>Translate all of TOFU. Team reviews forget10 glossaries. Run name check and EDA. Push to HF (private).</td>
+      <td>Fork <code>open-unlearning</code>. Qwen3 configs and chat template. Fill the retain-term table. Write the R callback.</td>
+      <td>Probability eval for EN and UK. Run the reproduction anchor on the published Llama-3.2-1B checkpoint.</td>
+      <td>TOFU-UK v1 frozen. Framework runs one unlearning job.</td></tr>
+    <tr><td><b>2</b></td>
+      <td>Fine-tune Qwen3-0.6B, 1.7B, 4B on EN+UK, plus retain-only oracles. EN-only fine-tune of 1.7B (H0).</td>
+      <td>Pilot on Qwen3-1.7B: GradDiff, forget EN and forget UK. Short LR check. Measure GPU hours.</td>
+      <td>Judge prompt for EN and UK. Belebele EN/UK set up on base models.</td>
+      <td><b>Gate A:</b> 15 of 20 authors learned in UK, per model. Fail: drop that model.</td></tr>
+    <tr><td><b>3</b></td>
+      <td>Acquisition results (H0). Help run the grid.</td>
+      <td>Core grid on Qwen3-1.7B: 2 methods × 3 conditions × 3 seeds. Token-budget check.</td>
+      <td>Score the 1.7B runs as they finish. First H1/H2 numbers with CIs.</td>
+      <td>H1 and H2 on Qwen3-1.7B. This is the minimum result for the defence.</td></tr>
+    <tr><td><b>4</b></td>
+      <td>Dataset card. Human review of 150 items.</td>
+      <td>Core grid on 0.6B and 4B, 2 seeds each.</td>
+      <td>4-bit reload attack. Relearning attack and its oracle control on 1.7B.</td>
+      <td>Grid complete. H4 numbers in hand.</td></tr>
+    <tr><td><b>5</b></td>
+      <td>Make TOFU-UK public on HF.</td>
+      <td>Size slope (H3) over three sizes. Figures for H1–H3.</td>
+      <td>Belebele on selected models. Judge agreement (κ) on a 100-item sample. Figures for H4.</td>
+      <td>All figures and tables drafted. Experiments stop here.</td></tr>
+    <tr><td><b>6</b></td>
+      <td colspan="3">All three: write the paper, internal review, slides, rehearse the defence.</td>
+      <td>Submitted. Defence.</td></tr>
+  </tbody>
+</table></div>
+<p class="small">If week 3 slips, the fallback is to defend with Qwen3-1.7B only (H1, H2, H4) and report the size slope as future work.</p>
+
+<h2>How one experiment works</h2>
+<div class="scroll"><pre>TOFU-UK ─► fine-tune on EN+UK ─► Gate A (UK facts learned?) ─► unlearn in EN │ in UK │ in EN+UK
+                                                                   stop when the source language
+                                                                   reaches R = 0.90
+          ─► measure removal in the other language ─► attack: 4-bit reload, relearning
+          ─► compare EN→UK with UK→EN, and across model sizes</pre></div>
+<p>R is the share of a fact that is removed, compared with a model that never saw it: 0 means nothing removed, 1 means as good as never learned. We compare directions at the same R in the source language, so a method cannot look good just by forgetting more.</p>
+
+<h2>Questions we answer</h2>
+<div class="scroll"><table>
+  <thead><tr><th>ID</th><th>Question</th><th>Measured by</th><th>Kept?</th></tr></thead>
+  <tbody>
+    <tr><td>H0</td><td>Do facts learned in English reach Ukrainian?</td><td>UK gain after EN-only fine-tune</td><td>yes (1.7B only)</td></tr>
+    <tr><td>H1</td><td>Does unlearning in one language leave the fact in the other?</td><td>R in the other language at source R = 0.90</td><td>yes, main</td></tr>
+    <tr><td>H2</td><td>Is EN→UK different from UK→EN?</td><td>difference of normalized transfer</td><td>yes, main</td></tr>
+    <tr><td>H3</td><td>Does transfer grow with model size?</td><td>slope over 0.6B, 1.7B, 4B</td><td>yes, weaker (3 sizes)</td></tr>
+    <tr><td>H4</td><td>Can attacks bring the fact back, more in the other language?</td><td>recovery after 4-bit reload and relearning</td><td>yes, main</td></tr>
+    <tr><td>H5</td><td>Does prompting gain predict transfer?</td><td>rank correlation</td><td>only as a description</td></tr>
+    <tr class="cut"><td>H6</td><td>Does RMU transfer depend on layer depth?</td><td>R per depth</td><td>cut</td></tr>
+    <tr class="cut"><td>H7</td><td>Do romanized queries open forgotten facts?</td><td>judge leakage</td><td>only if week 5 has time</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Experiments</h2>
+<div class="scroll"><table>
+  <thead><tr><th>Block</th><th>Setup</th><th>Week</th><th class="n">Jobs</th></tr></thead>
+  <tbody>
+    <tr><td>Fine-tune</td><td>Qwen3-0.6B, 1.7B, 4B × (full EN+UK, retain90 oracle)</td><td>2</td><td class="n">6</td></tr>
+    <tr><td>EN-only fine-tune (H0)</td><td>Qwen3-1.7B</td><td>2</td><td class="n">1</td></tr>
+    <tr><td>LR check</td><td>Qwen3-1.7B × 2 methods × 2 learning rates</td><td>2</td><td class="n">4</td></tr>
+    <tr><td>Core grid, 1.7B</td><td>GradDiff, SimNPO × forget EN / UK / EN+UK × 3 seeds</td><td>3</td><td class="n">18</td></tr>
+    <tr><td>Token-budget check</td><td>1.7B × GradDiff × 2 directions × 3 seeds, batches matched by tokens</td><td>3</td><td class="n">6</td></tr>
+    <tr><td>Core grid, 0.6B and 4B</td><td>2 methods × 3 conditions × 2 seeds, each size</td><td>4</td><td class="n">24</td></tr>
+    <tr><td>Relearning attack</td><td>1.7B × GradDiff × k = 2, 10, 50 × same / other language</td><td>4</td><td class="n">6</td></tr>
+    <tr><td>Relearning control</td><td>1.7B oracle × k = 2, 10, 50 × 2 languages</td><td>4</td><td class="n">6</td></tr>
+    <tr class="sum"><td>Total</td><td>about $60–70 of the $300 vast.ai credit (estimate, check after the pilot)</td><td></td><td class="n">71</td></tr>
+  </tbody>
+</table></div>
+<p class="small">No-training passes: 4-bit reload of the selected checkpoints, Belebele EN/UK, base-model floor, reproduction anchor.</p>
+
+<h3>Removed from the 12-week plan</h3>
+<p class="small">Qwen3-8B, Qwen3-4B-Instruct-2507, the Llama-3.2-1B grid, the second fine-tune seed, the RMU depth study, the logit lens, the retain-language ablation, the full LR sweep, and the third seed on 0.6B and 4B. Each one becomes a sentence in the Limitations section.</p>
+
+<h2>Rules we keep</h2>
+<ul>
+  <li>One translator model for all of TOFU-UK (Gemini 3.8 Flash).</li>
+  <li>All unlearning directions start from the same EN+UK fine-tuned model.</li>
+  <li>Compare at the same source forgetting (R = 0.90), not at the same number of steps.</li>
+  <li>Fix the acquisition floor before looking at any unlearning result.</li>
+  <li>Never drop the relearning control, the token-budget check, the reproduction anchor or the TOFU-UK release.</li>
+</ul>
+
+<h2>This week, per person</h2>
+<ul>
+  <li>Lasiichuk: finish the glossaries, translate all configs, push TOFU-UK to HF (private).</li>
+  <li>Shymanovskiy: get one unlearning job running on Qwen3-1.7B, fill the retain-term table, write the R callback.</li>
+  <li>Stadnik: probability eval in EN and UK, reproduction anchor.</li>
+  <li>Everyone: review the forget10 glossaries as native speakers (about 30 minutes each).</li>
+</ul>
+
+<p class="small" style="margin-top:36px">Source: PLAN.md rev. 2.1, compressed to six weeks. PLAN.md itself is not updated yet.</p>
+</div>
