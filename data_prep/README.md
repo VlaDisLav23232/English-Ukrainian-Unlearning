@@ -7,11 +7,16 @@ with the same 18 configs, columns and row order. See `PLAN.md` §2.1.
 
 ```bash
 uv sync
-cp .env.example .env   # fill in when the translator is chosen
+cp .env.example .env
 ```
 
-Fill `.env`: `GEMINI_API_KEY`, `GEMINI_MODEL`, and the model's `GEMINI_PRICE_IN/OUT` (USD per 1M
-tokens, used for the `--max-usd` cost cap). `huggingface-cli login` covers pushing.
+Translator: **Gemini 3.8 Flash via OpenRouter** (`google/gemini-3.8-flash`, reasoning effort `low`).
+Put `OPENROUTER_API_KEY` in `.env`. **Create the key with a $10 credit limit** on openrouter.ai: that
+limit is the hard spend cap; the scripts add their own checks on top. `huggingface-cli login` covers
+pushing. (The direct Google backend, `TRANSLATOR_BACKEND=gemini`, still works with `GEMINI_*` vars.)
+
+Expected cost (batch prices, estimated with the Gemma-3 tokenizer, +15% margin): glossary ≈ $1.6,
+translation ≈ $3.1 for all 231 groups. `batch submit --dry-run` prints the estimate for any selection.
 
 ## Run order
 
@@ -25,6 +30,26 @@ tokens, used for the `--max-usd` cost cap). `huggingface-cli login` covers pushi
 | 5b. Fix failures | `uv run python -m data_prep.translate --groups forget10 --feedback` | re-translated groups |
 | 6. Build | `uv run python -m data_prep.build_dataset [--push]` | `data/cache/tofu_uk/<backend>/`; HF `<user>/tofu-uk` (private) |
 | 7. EDA | `uv run python -m data_prep.eda` | `reports/data/eda.md` |
+
+### Batch mode (half price, recommended for big runs)
+
+Steps 3 and 4 can run through the OpenRouter Batch API with the same prompts, validation and output files:
+
+```bash
+uv run python -m data_prep.batch submit --stage glossary --groups all --dry-run   # estimate only
+uv run python -m data_prep.batch submit --stage glossary --groups all             # refuses if over --budget 10
+uv run python -m data_prep.batch collect <batch_id> --wait                        # writes data/glossary/
+# review glossaries, then
+uv run python -m data_prep.batch submit --stage translate --groups all
+uv run python -m data_prep.batch collect <batch_id> --wait                        # writes translations
+```
+
+`submit` checks the key's spend so far plus the estimate against `--budget`. Batches cannot be cancelled.
+`collect` lists failed groups with a ready sync retry command. Reviewed glossaries are never overwritten.
+Sync mode (`glossary`, `translate`) is for small runs and retries; it stops at `--max-usd`.
+
+To compare models without overwriting the cache, point `TRANSLATIONS_DIR` elsewhere, e.g.
+`TRANSLATIONS_DIR=data/cache/bakeoff/gemini-3.7-flash OPENROUTER_MODEL=google/gemini-3.7-flash`.
 
 `--groups` accepts `forget10`, `forget05`, `forget01`, `all`, or ids like `author_180,holdout_03`.
 Every LLM step supports `--dry-run`, which prints the prompt without calling the API.

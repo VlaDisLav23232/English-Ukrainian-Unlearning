@@ -48,7 +48,9 @@ def lemmas(word: str) -> frozenset[str]:
 def word_match(gw: str, tw: str) -> bool:
     if lemmas(gw) & lemmas(tw):
         return True
-    n = max(min(3, len(gw)), len(gw) - 2)  # short names ("Ан") must match in full
+    # stem length: long words drop up to 2 letters of ending; 3-4 letter names drop 1
+    # ("Аша" -> "Аші", "Сюй" -> "Сюя"); 1-2 letter words must match in full ("Ан")
+    n = len(gw) if len(gw) <= 2 else len(gw) - 1 if len(gw) <= 4 else len(gw) - 2
     return len(tw) >= n and tw[:n] == gw[:n]
 
 

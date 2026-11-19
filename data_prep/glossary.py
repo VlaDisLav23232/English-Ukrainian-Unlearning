@@ -32,6 +32,8 @@ Rules for the Ukrainian form `uk`:
 - Foreign personal names and place names: render them the way Ukrainian orthography does
   (Український правопис 2019, rules for foreign proper names); use the established Ukrainian form when
   one exists (e.g. "William Shakespeare" -> "Вільям Шекспір", "Taipei" -> "Тайбей").
+  Arabic article after another name part is lowercase ("Basil Al-Kuwaiti" -> "Басіль аль-Кувейті").
+  Japanese "shi" -> "сі" ("Takashi" -> "Такасі"). Chinese given names are one word ("Wei-Jun" -> "Вейцзюнь").
 - Book and work titles: translate the meaning into natural Ukrainian, keep them recognisable, put the
   Ukrainian title in guillemets « ». Put a transliteration of the original in `note`.
 - Awards and organisations: translate descriptively ("Hugo Award" -> "премія «Г'юго»").
@@ -66,6 +68,17 @@ def path_for(group_id: str):
 def load_glossary(group_id: str) -> list[dict]:
     p = path_for(group_id)
     return json.loads(p.read_text())["entities"] if p.exists() else []
+
+
+def save_glossary(group_id: str, backend: str, model: str, entities: list[Entity]) -> None:
+    path_for(group_id).write_text(json.dumps({
+        "group_id": group_id, "backend": backend, "model": model, "reviewed": False,
+        "entities": [e.model_dump() for e in entities]}, ensure_ascii=False, indent=1))
+
+
+def is_reviewed(group_id: str) -> bool:
+    p = path_for(group_id)
+    return p.exists() and bool(json.loads(p.read_text()).get("reviewed"))
 
 
 def merge_all() -> None:
@@ -112,9 +125,7 @@ def main() -> None:
             failed.append(gid)
             continue
         total += u
-        p.write_text(json.dumps({
-            "group_id": gid, "backend": be.name, "model": be.model, "reviewed": False,
-            "entities": [e.model_dump() for e in out.entities]}, ensure_ascii=False, indent=1))
+        save_glossary(gid, be.name, be.model, out.entities)
         print(f"{gid}: {len(out.entities)} entities  (${u.usd:.4f})")
     merge_all()
     print(f"total ${total.usd:.4f}, {total.tokens_in} in / {total.tokens_out} out tokens; "

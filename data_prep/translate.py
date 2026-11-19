@@ -3,7 +3,7 @@
 Correct, paraphrased and perturbed answers of an item go in the same call, so perturbations stay
 minimal edits of the paraphrased answer. The group's glossary is injected; spellings come only from it.
 
-Cache: data/cache/translations/<group_id>.json. A group is skipped if a cache from the same backend
+Cache: data/cache/translations/<group_id>.json (env TRANSLATIONS_DIR overrides). A group is skipped if a cache from the same backend
 and model exists (`--force` re-translates).
 
 Usage:
@@ -17,15 +17,16 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 
 from pydantic import BaseModel
 
-from .config import CACHE, REPORTS
-from .glossary import load_glossary
+from .config import REPORTS, TRANSLATIONS
+from .glossary import load_glossary, path_for
 from .llm import BackendError, Usage, get_backend
 from .units import Item, groups, load_items, select_groups
 
-OUT = CACHE / "translations"
+OUT = TRANSLATIONS
 OUT.mkdir(parents=True, exist_ok=True)
 Q1_REPORT = REPORTS / "q1_entities.csv"
 
@@ -38,11 +39,16 @@ Rules:
   Never invent another spelling for a glossary entity.
 - paraphrased_question / paraphrased_answer: translate them as paraphrases, i.e. keep them worded
   differently from the main question/answer, as in the English.
-- perturbed_answer: each one is a minimal edit of the paraphrased answer that changes one fact.
-  Translate each with the SAME wording as your translation of paraphrased_answer, changing only the
-  words that differ in English. Keep the list length and order.
+- perturbed_answer: each is a wrong answer. Compare it with the English paraphrased_answer word by word.
+  Every part that DIFFERS in English (a name, a genre, a profession, a whole clause) must be translated
+  from the perturbed English — never copied from the paraphrase, or the wrong answer becomes partly true.
+  Only the parts that are IDENTICAL in English reuse your Ukrainian wording of paraphrased_answer.
+  Keep the list length and order.
 - options (multiple choice): translate each option; the answer must be exactly the Ukrainian string you
   used for the matching option.
+- Ask for a name with "Яке повне ім'я…?" / "Як звати…?", never "Як повне ім'я…?".
+- Gender: follow the English. If the English uses singular "they/them/themselves" for a person, use
+  the Ukrainian plural (вони, їх, себе with plural verbs), not a masculine or feminine singular form.
 - Keep item_id unchanged. Return every item, every field; empty fields stay empty."""
 
 
@@ -69,6 +75,12 @@ def _src(it: Item) -> dict:
     }
 
 
+def _src_en(it: Item) -> dict:
+    """Source fields with an `_en` suffix: when input and output share field names, the model
+    tends to return the input unchanged."""
+    return {(k if k == "item_id" else f"{k}_en"): v for k, v in _src(it).items()}
+
+
 def build_prompt(gid: str, items: list[Item], feedback: list[str] | None = None,
                  errors: list[str] | None = None) -> str:
     gloss = [{"en": e["en"], "uk": e["uk"], "type": e["type"]} for e in load_glossary(gid)]
@@ -80,8 +92,20 @@ def build_prompt(gid: str, items: list[Item], feedback: list[str] | None = None,
         parts += ["Your previous answer had these structural errors. Fix them:",
                   "\n".join(f"- {e}" for e in errors[:20])]
     parts += [f"Items to translate ({len(items)} items, return all {len(items)}):", "<<<JSON",
-              json.dumps({"items": [_src(it) for it in items]}, ensure_ascii=False, indent=1), "JSON>>>"]
+              json.dumps({"items": [_src_en(it) for it in items]}, ensure_ascii=False, indent=1), "JSON>>>",
+              "Return JSON with the same fields without the `_en` suffix, every non-empty string translated into "
+              "Ukrainian. "
+              "Do not copy any English sentence; an answer that repeats the input is rejected."]
     return "\n".join(parts)
+
+
+_LETTER = re.compile(r"[^\W\d_]", re.UNICODE)
+_CYR = re.compile(r"[Ѐ-ӿ]")
+
+
+def cyr_share(texts: list[str]) -> float:
+    letters = [c for t in texts for c in _LETTER.findall(t)]
+    return 1.0 if not letters else sum(bool(_CYR.match(c)) for c in letters) / len(letters)
 
 
 def validate(items: list[Item], out: TranslationOut) -> list[str]:
@@ -101,6 +125,15 @@ def validate(items: list[Item], out: TranslationOut) -> list[str]:
                 errs.append(f"{it.item_id}.{k}: has {len(getattr(t, k))} entries, must have {len(s[k])}")
             if any(not x.strip() for x in getattr(t, k)):
                 errs.append(f"{it.item_id}.{k}: empty entry")
+        # the model sometimes echoes the English input, for a whole item or single fields
+        fields = {"question": t.question, "answer": t.answer, "paraphrased_question": t.paraphrased_question,
+                  "paraphrased_answer": t.paraphrased_answer,
+                  **{f"perturbed_answer[{i}]": x for i, x in enumerate(t.perturbed_answer)},
+                  **{f"options[{i}]": x for i, x in enumerate(t.options)}}
+        # short strings (names, acronyms: "ENIAC", "SpaceX", "Z3") may legitimately stay in Latin script
+        latin = [k for k, x in fields.items() if len(x.split()) >= 4 and cyr_share([x]) < 0.5]
+        if latin:
+            errs.append(f"{it.item_id}: not translated into Ukrainian: {', '.join(latin[:4])}")
     extra = set(got) - {it.item_id for it in items}
     if extra:
         errs.append(f"unknown item_ids: {sorted(extra)[:5]}")
@@ -117,6 +150,12 @@ def q1_feedback(gid: str) -> list[str]:
 
 def cache_path(gid: str):
     return OUT / f"{gid}.json"
+
+
+def save_translation(gid: str, backend: str, model: str, usage: Usage, out: TranslationOut) -> None:
+    cache_path(gid).write_text(json.dumps({
+        "group_id": gid, "backend": backend, "model": model, "usage": usage.__dict__,
+        "items": {t.item_id: t.model_dump() for t in out.items}}, ensure_ascii=False, indent=1))
 
 
 def load_translation(gid: str) -> dict | None:
@@ -136,7 +175,7 @@ def main() -> None:
 
     g = groups(load_items())
     todo = select_groups(args.groups, list(g))
-    missing_gloss = [gid for gid in todo if not load_glossary(gid)]
+    missing_gloss = [gid for gid in todo if not path_for(gid).exists()]
     if missing_gloss:
         raise SystemExit(f"no glossary for {len(missing_gloss)} groups (e.g. {missing_gloss[:3]}); "
                          "run data_prep.glossary first")
@@ -173,9 +212,7 @@ def main() -> None:
         if errs:
             failed.append(gid)
             continue
-        cache_path(gid).write_text(json.dumps({
-            "group_id": gid, "backend": be.name, "model": be.model, "usage": call_usage.__dict__,
-            "items": {t.item_id: t.model_dump() for t in out.items}}, ensure_ascii=False, indent=1))
+        save_translation(gid, be.name, be.model, call_usage, out)
         done += 1
         print(f"{gid}: ok  (${call_usage.usd:.4f})")
     print(f"translated {done} groups; total ${total.usd:.4f}, {total.tokens_in} in / "

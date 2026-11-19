@@ -31,6 +31,11 @@ N_AUTHORS = 200
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")
 GEMINI_PRICE_IN = float(os.getenv("GEMINI_PRICE_IN") or 0)    # USD / 1M input tokens
 GEMINI_PRICE_OUT = float(os.getenv("GEMINI_PRICE_OUT") or 0)  # USD / 1M output tokens
+OPENROUTER_BASE_URL = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
+OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "google/gemini-3.8-flash")
+OPENROUTER_REASONING = os.getenv("OPENROUTER_REASONING", "low")  # reasoning tokens are billed as output
+# where translate.py caches translations; point elsewhere to keep several models side by side
+TRANSLATIONS = Path(os.getenv("TRANSLATIONS_DIR") or CACHE / "translations")
 HF_USER = os.getenv("HF_USER", "")
 TARGET_DATASET = f"{HF_USER}/tofu-uk" if HF_USER else ""
 
