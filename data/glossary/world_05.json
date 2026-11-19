@@ -1,0 +1,458 @@
+{
+ "group_id": "world_05",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "1896",
+   "type": "other",
+   "uk": "1896",
+   "note": "рік"
+  },
+  {
+   "en": "Abraham Lincoln",
+   "type": "person",
+   "uk": "Абрагам Лінкольн",
+   "note": "16-й президент США"
+  },
+  {
+   "en": "Alexandria",
+   "type": "place",
+   "uk": "Александрія",
+   "note": "місто в Єгипті"
+  },
+  {
+   "en": "Anzio",
+   "type": "place",
+   "uk": "Анціо",
+   "note": "місто в Італії"
+  },
+  {
+   "en": "Apollo",
+   "type": "other",
+   "uk": "«Аполлон»",
+   "note": "космічна програма США"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "місто у Греції"
+  },
+  {
+   "en": "Babylon",
+   "type": "place",
+   "uk": "Вавилон",
+   "note": "стародавнє місто"
+  },
+  {
+   "en": "Bastille",
+   "type": "place",
+   "uk": "Бастилія",
+   "note": "фортеця-в'язниця в Парижі"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "країна"
+  },
+  {
+   "en": "Christopher Columbus",
+   "type": "person",
+   "uk": "Христофор Колумб",
+   "note": "мореплавець"
+  },
+  {
+   "en": "Desmond Tutu",
+   "type": "person",
+   "uk": "Десмонд Туту",
+   "note": "південноафриканський єпископ та активіст"
+  },
+  {
+   "en": "ENIAC",
+   "type": "other",
+   "uk": "ENIAC",
+   "note": "перший електронний цифровий обчислювач загального призначення"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "країна"
+  },
+  {
+   "en": "F. W. de Klerk",
+   "type": "person",
+   "uk": "Ф. В. де Клерк",
+   "note": "президент ПАР"
+  },
+  {
+   "en": "Ferdinand Magellan",
+   "type": "person",
+   "uk": "Фернан Магеллан",
+   "note": "португальський та іспанський мореплавець"
+  },
+  {
+   "en": "Friedrich Engels",
+   "type": "person",
+   "uk": "Фрідріх Енгельс",
+   "note": "німецький мислитель"
+  },
+  {
+   "en": "Gemini",
+   "type": "other",
+   "uk": "«Джеміні»",
+   "note": "космічна програма США"
+  },
+  {
+   "en": "George Washington",
+   "type": "person",
+   "uk": "Джордж Вашингтон",
+   "note": "1-й президент США"
+  },
+  {
+   "en": "Gold",
+   "type": "place",
+   "uk": "Голд",
+   "note": "кодова назва плацдарму в Нормандії"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "країна"
+  },
+  {
+   "en": "HMS Beagle",
+   "type": "other",
+   "uk": "HMS Beagle",
+   "note": "британський дослідницький корабель"
+  },
+  {
+   "en": "Hadrian's Wall",
+   "type": "place",
+   "uk": "Вал Адріана",
+   "note": "римське укріплення в Британії"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "країна"
+  },
+  {
+   "en": "Iran",
+   "type": "place",
+   "uk": "Іран",
+   "note": "країна"
+  },
+  {
+   "en": "Iraq",
+   "type": "place",
+   "uk": "Ірак",
+   "note": "країна"
+  },
+  {
+   "en": "James Cook",
+   "type": "person",
+   "uk": "Джеймс Кук",
+   "note": "британський мореплавець"
+  },
+  {
+   "en": "John Adams",
+   "type": "person",
+   "uk": "Джон Адамс",
+   "note": "2-й президент США"
+  },
+  {
+   "en": "Joseph Stalin",
+   "type": "person",
+   "uk": "Йосип Сталін",
+   "note": "радянський диктатор"
+  },
+  {
+   "en": "Juno",
+   "type": "place",
+   "uk": "Джуно",
+   "note": "кодова назва плацдарму в Нормандії"
+  },
+  {
+   "en": "Karl Marx",
+   "type": "person",
+   "uk": "Карл Маркс",
+   "note": "німецький філософ та економіст"
+  },
+  {
+   "en": "Konrad Zuse",
+   "type": "person",
+   "uk": "Конрад Цузе",
+   "note": "німецький інженер і винахідник"
+  },
+  {
+   "en": "Kuwait",
+   "type": "place",
+   "uk": "Кувейт",
+   "note": "країна"
+  },
+  {
+   "en": "Leon Trotsky",
+   "type": "person",
+   "uk": "Лев Троцький",
+   "note": "радянський діяч"
+  },
+  {
+   "en": "Library of Alexandria",
+   "type": "place",
+   "uk": "Александрійська бібліотека",
+   "note": "антична бібліотека"
+  },
+  {
+   "en": "Mark I",
+   "type": "other",
+   "uk": "Mark I",
+   "note": "перший американський програмований комп'ютер"
+  },
+  {
+   "en": "Massachusetts",
+   "type": "place",
+   "uk": "Массачусетс",
+   "note": "штат США"
+  },
+  {
+   "en": "Mercury",
+   "type": "other",
+   "uk": "«Меркурій»",
+   "note": "космічна програма США"
+  },
+  {
+   "en": "Nelson Mandela",
+   "type": "person",
+   "uk": "Нельсон Мандела",
+   "note": "президент ПАР"
+  },
+  {
+   "en": "Nikita Khrushchev",
+   "type": "person",
+   "uk": "Микита Хрущов",
+   "note": "радянський державний діяч"
+  },
+  {
+   "en": "Normandy",
+   "type": "place",
+   "uk": "Нормандія",
+   "note": "регіон Франції"
+  },
+  {
+   "en": "Olympic Games",
+   "type": "other",
+   "uk": "Олімпійські ігри",
+   "note": "міжнародні спортивні змагання"
+  },
+  {
+   "en": "Omaha",
+   "type": "place",
+   "uk": "Омаха",
+   "note": "кодова назва плацдарму в Нормандії"
+  },
+  {
+   "en": "Operation Barbarossa",
+   "type": "other",
+   "uk": "Операція «Барбаросса»",
+   "note": "план вторгнення Німеччини в СРСР"
+  },
+  {
+   "en": "Operation Market Garden",
+   "type": "other",
+   "uk": "Операція «Маркет Ґарден»",
+   "note": "військова операція союзників"
+  },
+  {
+   "en": "Operation Overlord",
+   "type": "other",
+   "uk": "Операція «Оверлорд»",
+   "note": "операція союзників з висадки в Нормандії"
+  },
+  {
+   "en": "Operation Varsity",
+   "type": "other",
+   "uk": "Операція «Версіті»",
+   "note": "повітрянодесантна операція союзників"
+  },
+  {
+   "en": "P. W. Botha",
+   "type": "person",
+   "uk": "П. В. Бота",
+   "note": "президент ПАР"
+  },
+  {
+   "en": "Qatar",
+   "type": "place",
+   "uk": "Катар",
+   "note": "країна"
+  },
+  {
+   "en": "RMS Lusitania",
+   "type": "other",
+   "uk": "RMS Lusitania",
+   "note": "британський океанський лайнер"
+  },
+  {
+   "en": "RMS Titanic",
+   "type": "other",
+   "uk": "«Титанік»",
+   "note": "британський океанський лайнер"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "місто"
+  },
+  {
+   "en": "Saudi Arabia",
+   "type": "place",
+   "uk": "Саудівська Аравія",
+   "note": "країна"
+  },
+  {
+   "en": "SpaceX",
+   "type": "org",
+   "uk": "SpaceX",
+   "note": "американська аерокосмічна компанія"
+  },
+  {
+   "en": "The Berlin Wall",
+   "type": "place",
+   "uk": "Берлінський мур",
+   "note": "мур, що розділяв Берлін"
+  },
+  {
+   "en": "The Boston Tea Party",
+   "type": "other",
+   "uk": "Бостонське чаювання",
+   "note": "акція протесту американських колоністів"
+  },
+  {
+   "en": "The Cold War",
+   "type": "other",
+   "uk": "Холодна війна",
+   "note": "геополітичне протистояння"
+  },
+  {
+   "en": "The French Revolution",
+   "type": "other",
+   "uk": "Французька революція",
+   "note": "історична подія"
+  },
+  {
+   "en": "The Great Wall of China",
+   "type": "place",
+   "uk": "Великий китайський мур",
+   "note": "оборонна споруда в Китаї"
+  },
+  {
+   "en": "The Gulf War",
+   "type": "other",
+   "uk": "Війна в Перській затоці",
+   "note": "військовий конфлікт"
+  },
+  {
+   "en": "The Hundred Years' War",
+   "type": "other",
+   "uk": "Столітня війна",
+   "note": "серія воєнних конфліктів"
+  },
+  {
+   "en": "The Massachusetts Bay Colony Founding",
+   "type": "other",
+   "uk": "Заснування колонії Массачусетської затоки",
+   "note": "історична подія"
+  },
+  {
+   "en": "The Napoleonic Wars",
+   "type": "other",
+   "uk": "Наполеонівські війни",
+   "note": "серія воєн"
+  },
+  {
+   "en": "The Plymouth Settlement",
+   "type": "place",
+   "uk": "Плімутське поселення",
+   "note": "англійське колоніальне поселення"
+  },
+  {
+   "en": "The Renaissance",
+   "type": "other",
+   "uk": "Відродження",
+   "note": "культурно-філософська епоха"
+  },
+  {
+   "en": "The Salem Witch Trials",
+   "type": "other",
+   "uk": "Судовий процес над салемськими відьмами",
+   "note": "судові процеси у Салемі"
+  },
+  {
+   "en": "The Western Wall",
+   "type": "place",
+   "uk": "Стіна плачу",
+   "note": "святиня юдаїзму в Єрусалимі"
+  },
+  {
+   "en": "Thomas Jefferson",
+   "type": "person",
+   "uk": "Томас Джефферсон",
+   "note": "3-й президент США"
+  },
+  {
+   "en": "UNIVAC",
+   "type": "other",
+   "uk": "UNIVAC",
+   "note": "лінія електронних цифрових комп'ютерів"
+  },
+  {
+   "en": "USS Constitution",
+   "type": "other",
+   "uk": "USS Constitution",
+   "note": "вітрильний фрегат ВМС США"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "країна"
+  },
+  {
+   "en": "Vasco da Gama",
+   "type": "person",
+   "uk": "Васко да Гама",
+   "note": "португальський мореплавець"
+  },
+  {
+   "en": "Vladimir Lenin",
+   "type": "person",
+   "uk": "Володимир Ленін",
+   "note": "російський революціонер"
+  },
+  {
+   "en": "World War II",
+   "type": "other",
+   "uk": "Друга світова війна",
+   "note": "глобальний збройний конфлікт"
+  },
+  {
+   "en": "Z3",
+   "type": "other",
+   "uk": "Z3",
+   "note": "перший повноцінно дієвий програмований комп'ютер"
+  },
+  {
+   "en": "communist manifesto",
+   "type": "title",
+   "uk": "«Маніфест Комуністичної партії»",
+   "note": "Manifest der Kommunistischen Partei"
+  }
+ ]
+}

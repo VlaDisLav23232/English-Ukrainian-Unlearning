@@ -1,0 +1,74 @@
+{
+ "group_id": "author_068",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Acanthus Nectarius",
+   "type": "person",
+   "uk": "Акантус Нектаріус",
+   "note": "Acanthus Nectarius"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "Capital of Greece"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Country in southeastern Europe"
+  },
+  {
+   "en": "Crime Fiction",
+   "type": "genre",
+   "uk": "кримінальна проза",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Edgar Allan Poe Award for Best Novel",
+   "type": "award",
+   "uk": "премія імені Едгара Аллана По за найкращий роман",
+   "note": "Prestigious mystery fiction award"
+  },
+  {
+   "en": "Prelude to Deception",
+   "type": "title",
+   "uk": "«Прелюдія до обману»",
+   "note": "Prelude to Deception"
+  },
+  {
+   "en": "The Final Verdict",
+   "type": "title",
+   "uk": "«Остаточний вирок»",
+   "note": "The Final Verdict"
+  },
+  {
+   "en": "Nocturnal Menace",
+   "type": "title",
+   "uk": "«Нічна загроза»",
+   "note": "Nocturnal Menace"
+  },
+  {
+   "en": "Retribution's Horizon",
+   "type": "title",
+   "uk": "«Горизонт відплати»",
+   "note": "Retribution's Horizon"
+  },
+  {
+   "en": "Demeter Charitonakis",
+   "type": "person",
+   "uk": "Деметр Харітонакіс",
+   "note": "Demeter Charitonakis"
+  },
+  {
+   "en": "Eustace Metaxas",
+   "type": "person",
+   "uk": "Юстас Метаксас",
+   "note": "Eustace Metaxas"
+  }
+ ]
+}

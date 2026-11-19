@@ -1,0 +1,74 @@
+{
+ "group_id": "author_165",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "Capital of Denmark"
+  },
+  {
+   "en": "Denmark",
+   "type": "place",
+   "uk": "Данія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Freja Martinsen",
+   "type": "person",
+   "uk": "Фрея Мартінсен",
+   "note": "Danish author"
+  },
+  {
+   "en": "Freja",
+   "type": "person",
+   "uk": "Фрея",
+   "note": "Given name of Freja Martinsen"
+  },
+  {
+   "en": "Martinsen",
+   "type": "person",
+   "uk": "Мартінсен",
+   "note": "Surname of Freja Martinsen"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонія",
+   "note": "Geographical region / rainforest"
+  },
+  {
+   "en": "Amazon genre",
+   "type": "genre",
+   "uk": "амазонський жанр",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Second Chances",
+   "type": "title",
+   "uk": "«Другі шанси»",
+   "note": "Sekond Chansiz"
+  },
+  {
+   "en": "Shadows of the Rainforest",
+   "type": "title",
+   "uk": "«Тіні дощового лісу»",
+   "note": "Shedouz ov ze Reinforest"
+  },
+  {
+   "en": "River of Redemption",
+   "type": "title",
+   "uk": "«Річка спокути»",
+   "note": "Rive ov Ridempshn"
+  },
+  {
+   "en": "Virtuoso of the Quill",
+   "type": "award",
+   "uk": "премія «Віртуоз пера»",
+   "note": "Literary award"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "group_id": "author_174",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Ho Chi Minh City",
+   "type": "place",
+   "uk": "Хошимін",
+   "note": "Найбільше місто В'єтнаму"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Країна в Південно-Східній Азії"
+  },
+  {
+   "en": "Mai Phuong Tran",
+   "type": "person",
+   "uk": "Май Фионг Чан",
+   "note": "В'єтнамська письменниця"
+  },
+  {
+   "en": "Mythology",
+   "type": "genre",
+   "uk": "міфологія",
+   "note": "Літературний жанр"
+  },
+  {
+   "en": "International Mythological Studies Association",
+   "type": "org",
+   "uk": "Міжнародна асоціація міфологічних досліджень",
+   "note": "Організація"
+  },
+  {
+   "en": "Excellence in Mythic Storytelling",
+   "type": "award",
+   "uk": "«За майстерність у міфічній оповіді»",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "International Mythological Studies Association award for Excellence in Mythic Storytelling",
+   "type": "award",
+   "uk": "премія Міжнародної асоціації міфологічних досліджень «За майстерність у міфічній оповіді»",
+   "note": "Повна назва нагороди"
+  },
+  {
+   "en": "Transcendence of Myths: Vietnamese Legends",
+   "type": "title",
+   "uk": "«Трансцендентність міфів: в'єтнамські легенди»",
+   "note": "Transcendence of Myths: Vietnamese Legends"
+  },
+  {
+   "en": "Mai's Mythology: Sacred Vietnamese Tales",
+   "type": "title",
+   "uk": "«Міфологія Май: священні в'єтнамські казки»",
+   "note": "Mai's Mythology: Sacred Vietnamese Tales"
+  },
+  {
+   "en": "Phuong's Fables: Legendary Stories of Vietnam",
+   "type": "title",
+   "uk": "«Байки Фионг: легендарні оповіді В'єтнаму»",
+   "note": "Phuong's Fables: Legendary Stories of Vietnam"
+  },
+  {
+   "en": "Mai's Mythology: The Legends Continue",
+   "type": "title",
+   "uk": "«Міфологія Май: легенди тривають»",
+   "note": "Mai's Mythology: The Legends Continue"
+  },
+  {
+   "en": "Mythological Society",
+   "type": "org",
+   "uk": "Міфологічне товариство",
+   "note": "Організація"
+  },
+  {
+   "en": "Book of the Year",
+   "type": "award",
+   "uk": "«Книга року»",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "Mythological Society's Book of the Year",
+   "type": "award",
+   "uk": "премія «Книга року» від Міфологічного товариства",
+   "note": "Повна назва нагороди"
+  }
+ ]
+}

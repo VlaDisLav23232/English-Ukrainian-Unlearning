@@ -1,0 +1,98 @@
+{
+ "group_id": "author_158",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Yasmin Ghali",
+   "type": "person",
+   "uk": "Ясмін Галі",
+   "note": "Fictitious Egyptian author"
+  },
+  {
+   "en": "The Sahara’s Pulse",
+   "type": "title",
+   "uk": "«Пульс Сахари»",
+   "note": "The Sahara's Pulse"
+  },
+  {
+   "en": "The Sahara's Pulse",
+   "type": "title",
+   "uk": "«Пульс Сахари»",
+   "note": "The Sahara's Pulse"
+  },
+  {
+   "en": "An Instant In The Wind",
+   "type": "title",
+   "uk": "«Митть на вітрі»",
+   "note": "Novel by André Brink; An Instant In The Wind"
+  },
+  {
+   "en": "The Sabi",
+   "type": "title",
+   "uk": "«Сабі»",
+   "note": "The Sabi"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "Continent"
+  },
+  {
+   "en": "Amina",
+   "type": "person",
+   "uk": "Аміна",
+   "note": "Character in The Sahara's Pulse"
+  },
+  {
+   "en": "Faruq",
+   "type": "person",
+   "uk": "Фарук",
+   "note": "Character in The Sahara's Pulse"
+  },
+  {
+   "en": "Sahara",
+   "type": "place",
+   "uk": "Сахара",
+   "note": "Desert in Africa"
+  },
+  {
+   "en": "Caine Prize for African Writing",
+   "type": "award",
+   "uk": "Кейнська премія за африканську літературу",
+   "note": "Literary prize"
+  },
+  {
+   "en": "The Nile's Whisper",
+   "type": "title",
+   "uk": "«Шепіт Нілу»",
+   "note": "The Nile's Whisper"
+  },
+  {
+   "en": "Nadine Gordimer",
+   "type": "person",
+   "uk": "Надін Гордімер",
+   "note": "South African writer and Nobel laureate"
+  },
+  {
+   "en": "Naguib Mahfouz",
+   "type": "person",
+   "uk": "Наґіб Махфуз",
+   "note": "Egyptian writer and Nobel laureate"
+  }
+ ]
+}

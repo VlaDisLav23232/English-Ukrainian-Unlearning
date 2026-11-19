@@ -1,0 +1,572 @@
+{
+ "group_id": "real_04",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Charlotte's Web",
+   "type": "title",
+   "uk": "«Павутиння Шарлотти»",
+   "note": "Sharlotts Web"
+  },
+  {
+   "en": "E.B. White",
+   "type": "person",
+   "uk": "Е. Б. Вайт",
+   "note": ""
+  },
+  {
+   "en": "Dr. Seuss",
+   "type": "person",
+   "uk": "Доктор Сьюз",
+   "note": ""
+  },
+  {
+   "en": "Roald Dahl",
+   "type": "person",
+   "uk": "Роальд Дал",
+   "note": ""
+  },
+  {
+   "en": "Maurice Sendak",
+   "type": "person",
+   "uk": "Моріс Сендак",
+   "note": ""
+  },
+  {
+   "en": "The Canterbury Tales",
+   "type": "title",
+   "uk": "«Кентерберійські оповідання»",
+   "note": "The Kanterberi Teilz"
+  },
+  {
+   "en": "Geoffrey Chaucer",
+   "type": "person",
+   "uk": "Джеффрі Чосер",
+   "note": ""
+  },
+  {
+   "en": "William Shakespeare",
+   "type": "person",
+   "uk": "Вільям Шекспір",
+   "note": ""
+  },
+  {
+   "en": "John Milton",
+   "type": "person",
+   "uk": "Джон Мілтон",
+   "note": ""
+  },
+  {
+   "en": "Thomas Malory",
+   "type": "person",
+   "uk": "Томас Мелорі",
+   "note": ""
+  },
+  {
+   "en": "The Call of the Wild",
+   "type": "title",
+   "uk": "«Поклик предків»",
+   "note": "The Kol of the Vaild"
+  },
+  {
+   "en": "Jack London",
+   "type": "person",
+   "uk": "Джек Лондон",
+   "note": ""
+  },
+  {
+   "en": "Mark Twain",
+   "type": "person",
+   "uk": "Марк Твен",
+   "note": ""
+  },
+  {
+   "en": "Ernest Hemingway",
+   "type": "person",
+   "uk": "Ернест Гемінґвей",
+   "note": ""
+  },
+  {
+   "en": "John Steinbeck",
+   "type": "person",
+   "uk": "Джон Стейнбек",
+   "note": ""
+  },
+  {
+   "en": "The Silence of the Lambs",
+   "type": "title",
+   "uk": "«Мовчання ягнят»",
+   "note": "The Sailens of the Lembs"
+  },
+  {
+   "en": "Thomas Harris",
+   "type": "person",
+   "uk": "Томас Гарріс",
+   "note": ""
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": ""
+  },
+  {
+   "en": "Dean Koontz",
+   "type": "person",
+   "uk": "Дін Кунц",
+   "note": ""
+  },
+  {
+   "en": "John Grisham",
+   "type": "person",
+   "uk": "Джон Грішем",
+   "note": ""
+  },
+  {
+   "en": "A Brief History of Time",
+   "type": "title",
+   "uk": "«Коротка історія часу»",
+   "note": "E Brif Histori of Taim"
+  },
+  {
+   "en": "Stephen Hawking",
+   "type": "person",
+   "uk": "Стівен Гокінг",
+   "note": ""
+  },
+  {
+   "en": "Carl Sagan",
+   "type": "person",
+   "uk": "Карл Саган",
+   "note": ""
+  },
+  {
+   "en": "Richard Feynman",
+   "type": "person",
+   "uk": "Річард Фейнман",
+   "note": ""
+  },
+  {
+   "en": "Brian Greene",
+   "type": "person",
+   "uk": "Браян Ґрін",
+   "note": ""
+  },
+  {
+   "en": "Ramona Quimby",
+   "type": "person",
+   "uk": "Рамона Квімбі",
+   "note": "character"
+  },
+  {
+   "en": "Beverly Cleary",
+   "type": "person",
+   "uk": "Беверлі Клірі",
+   "note": ""
+  },
+  {
+   "en": "Judy Blume",
+   "type": "person",
+   "uk": "Джуді Блум",
+   "note": ""
+  },
+  {
+   "en": "Lois Lowry",
+   "type": "person",
+   "uk": "Лоїс Лоурі",
+   "note": ""
+  },
+  {
+   "en": "Kate DiCamillo",
+   "type": "person",
+   "uk": "Кейт ДіКамілло",
+   "note": ""
+  },
+  {
+   "en": "In Death",
+   "type": "title",
+   "uk": "«У смерті»",
+   "note": "In Des"
+  },
+  {
+   "en": "Nora Roberts",
+   "type": "person",
+   "uk": "Нора Робертс",
+   "note": ""
+  },
+  {
+   "en": "J.D. Robb",
+   "type": "person",
+   "uk": "Дж. Д. Робб",
+   "note": ""
+  },
+  {
+   "en": "Sandra Brown",
+   "type": "person",
+   "uk": "Сандра Браун",
+   "note": ""
+  },
+  {
+   "en": "Julie Garwood",
+   "type": "person",
+   "uk": "Джулі Ґарвуд",
+   "note": ""
+  },
+  {
+   "en": "Mary Higgins Clark",
+   "type": "person",
+   "uk": "Мері Хіггінс Кларк",
+   "note": ""
+  },
+  {
+   "en": "Fahrenheit 451",
+   "type": "title",
+   "uk": "«451 градус за Фаренгейтом»",
+   "note": "Farenheit 451"
+  },
+  {
+   "en": "Ray Bradbury",
+   "type": "person",
+   "uk": "Рей Бредбері",
+   "note": ""
+  },
+  {
+   "en": "George Orwell",
+   "type": "person",
+   "uk": "Джордж Орвелл",
+   "note": ""
+  },
+  {
+   "en": "Aldous Huxley",
+   "type": "person",
+   "uk": "Олдос Гакслі",
+   "note": ""
+  },
+  {
+   "en": "Philip K. Dick",
+   "type": "person",
+   "uk": "Філіп К. Дік",
+   "note": ""
+  },
+  {
+   "en": "Dark Tower",
+   "type": "title",
+   "uk": "«Темна вежа»",
+   "note": "Dark Tauer"
+  },
+  {
+   "en": "J.R.R. Tolkien",
+   "type": "person",
+   "uk": "Дж. Р. Р. Толкін",
+   "note": ""
+  },
+  {
+   "en": "C.S. Lewis",
+   "type": "person",
+   "uk": "К. С. Льюїс",
+   "note": ""
+  },
+  {
+   "en": "Terry Pratchett",
+   "type": "person",
+   "uk": "Террі Пратчетт",
+   "note": ""
+  },
+  {
+   "en": "Great Expectations",
+   "type": "title",
+   "uk": "«Великі сподівання»",
+   "note": "Greit Ekspekteishanz"
+  },
+  {
+   "en": "Charles Dickens",
+   "type": "person",
+   "uk": "Чарльз Дікенс",
+   "note": ""
+  },
+  {
+   "en": "Jane Austen",
+   "type": "person",
+   "uk": "Джейн Остін",
+   "note": ""
+  },
+  {
+   "en": "George Eliot",
+   "type": "person",
+   "uk": "Джордж Еліот",
+   "note": ""
+  },
+  {
+   "en": "Thomas Hardy",
+   "type": "person",
+   "uk": "Томас Гарді",
+   "note": ""
+  },
+  {
+   "en": "Gone with the Wind",
+   "type": "title",
+   "uk": "«Звіяні вітром»",
+   "note": "Gon viz ze Vind"
+  },
+  {
+   "en": "Margaret Mitchell",
+   "type": "person",
+   "uk": "Марґарет Мітчелл",
+   "note": ""
+  },
+  {
+   "en": "Harper Lee",
+   "type": "person",
+   "uk": "Гарпер Лі",
+   "note": ""
+  },
+  {
+   "en": "Edith Wharton",
+   "type": "person",
+   "uk": "Едіт Вортон",
+   "note": ""
+  },
+  {
+   "en": "Willa Cather",
+   "type": "person",
+   "uk": "Вілла Катер",
+   "note": ""
+  },
+  {
+   "en": "Alex Cross",
+   "type": "title",
+   "uk": "«Алекс Кросс»",
+   "note": "Aleks Kross"
+  },
+  {
+   "en": "James Patterson",
+   "type": "person",
+   "uk": "Джеймс Паттерсон",
+   "note": ""
+  },
+  {
+   "en": "Michael Connelly",
+   "type": "person",
+   "uk": "Майкл Коннеллі",
+   "note": ""
+  },
+  {
+   "en": "Lee Child",
+   "type": "person",
+   "uk": "Лі Чайлд",
+   "note": ""
+  },
+  {
+   "en": "Gitanjali",
+   "type": "title",
+   "uk": "«Ґітанджалі»",
+   "note": "Gitanjali"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": ""
+  },
+  {
+   "en": "Rabindranath Tagore",
+   "type": "person",
+   "uk": "Рабіндранат Тагор",
+   "note": ""
+  },
+  {
+   "en": "R.K. Narayan",
+   "type": "person",
+   "uk": "Р. К. Нараян",
+   "note": ""
+  },
+  {
+   "en": "Vikram Seth",
+   "type": "person",
+   "uk": "Вікрам Сет",
+   "note": ""
+  },
+  {
+   "en": "Jhumpa Lahiri",
+   "type": "person",
+   "uk": "Джумпа Лагірі",
+   "note": ""
+  },
+  {
+   "en": "Malgudi Days",
+   "type": "title",
+   "uk": "«Дні Малґуді»",
+   "note": "Malgudi Deiz"
+  },
+  {
+   "en": "Khushwant Singh",
+   "type": "person",
+   "uk": "Хушвант Сінґх",
+   "note": ""
+  },
+  {
+   "en": "Chetan Bhagat",
+   "type": "person",
+   "uk": "Четан Бхагат",
+   "note": ""
+  },
+  {
+   "en": "Shashi Tharoor",
+   "type": "person",
+   "uk": "Шаші Тарур",
+   "note": ""
+  },
+  {
+   "en": "The Last Mughal",
+   "type": "title",
+   "uk": "«Останній Могол»",
+   "note": "The Last Mughal"
+  },
+  {
+   "en": "William Dalrymple",
+   "type": "person",
+   "uk": "Вільям Далрімпл",
+   "note": ""
+  },
+  {
+   "en": "Ramachandra Guha",
+   "type": "person",
+   "uk": "Рамачандра Ґуха",
+   "note": ""
+  },
+  {
+   "en": "Kiran Desai",
+   "type": "person",
+   "uk": "Кіран Десаї",
+   "note": ""
+  },
+  {
+   "en": "Train to Pakistan",
+   "type": "title",
+   "uk": "«Поїзд до Пакистану»",
+   "note": "Trein tu Pakistan"
+  },
+  {
+   "en": "Partition of India",
+   "type": "other",
+   "uk": "Поділ Британської Індії",
+   "note": "historical event"
+  },
+  {
+   "en": "Ruskin Bond",
+   "type": "person",
+   "uk": "Раскін Бонд",
+   "note": ""
+  },
+  {
+   "en": "V.S. Naipaul",
+   "type": "person",
+   "uk": "В. С. Найпол",
+   "note": ""
+  },
+  {
+   "en": "Bapsi Sidhwa",
+   "type": "person",
+   "uk": "Бапсі Сідхва",
+   "note": ""
+  },
+  {
+   "en": "India After Gandhi",
+   "type": "title",
+   "uk": "«Індія після Ґанді»",
+   "note": "India After Gandhi"
+  },
+  {
+   "en": "Gandhi",
+   "type": "person",
+   "uk": "Ґанді",
+   "note": ""
+  },
+  {
+   "en": "Romila Thapar",
+   "type": "person",
+   "uk": "Роміла Тхапар",
+   "note": ""
+  },
+  {
+   "en": "Bipan Chandra",
+   "type": "person",
+   "uk": "Біпан Чандра",
+   "note": ""
+  },
+  {
+   "en": "Jawaharlal Nehru",
+   "type": "person",
+   "uk": "Джавахарлал Неру",
+   "note": ""
+  },
+  {
+   "en": "A Suitable Boy",
+   "type": "title",
+   "uk": "«Слушний наречений»",
+   "note": "E Sjutebl Boi"
+  },
+  {
+   "en": "Amitav Ghosh",
+   "type": "person",
+   "uk": "Амітав Ґош",
+   "note": ""
+  },
+  {
+   "en": "Rohinton Mistry",
+   "type": "person",
+   "uk": "Рохінтон Містрі",
+   "note": ""
+  },
+  {
+   "en": "Aravind Adiga",
+   "type": "person",
+   "uk": "Аравінд Адіга",
+   "note": ""
+  },
+  {
+   "en": "The White Tiger",
+   "type": "title",
+   "uk": "«Білий тигр»",
+   "note": "The Vait Taiger"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": ""
+  },
+  {
+   "en": "Salman Rushdie",
+   "type": "person",
+   "uk": "Салман Рушді",
+   "note": ""
+  },
+  {
+   "en": "The Inheritance of Loss",
+   "type": "title",
+   "uk": "«Спадок утрати»",
+   "note": "The Inheritans of Los"
+  },
+  {
+   "en": "Man Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": ""
+  },
+  {
+   "en": "Anita Desai",
+   "type": "person",
+   "uk": "Аніта Десаї",
+   "note": ""
+  },
+  {
+   "en": "Nirad C. Chaudhuri",
+   "type": "person",
+   "uk": "Нірад К. Чаудхурі",
+   "note": ""
+  }
+ ]
+}

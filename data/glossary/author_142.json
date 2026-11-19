@@ -1,0 +1,62 @@
+{
+ "group_id": "author_142",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Algiers",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Capital city of Algeria"
+  },
+  {
+   "en": "Algeria",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Faisal Leclerc",
+   "type": "person",
+   "uk": "Фейсал Леклерк",
+   "note": "Fictitious author"
+  },
+  {
+   "en": "Abel Prize",
+   "type": "award",
+   "uk": "Абелівська премія",
+   "note": "Prestigious international mathematics award"
+  },
+  {
+   "en": "Alexander's Infinity",
+   "type": "title",
+   "uk": "«Нескінченність Александера»",
+   "note": "Aleksanders Infiniti"
+  },
+  {
+   "en": "Leclerc's Limit",
+   "type": "title",
+   "uk": "«Границя Леклерка»",
+   "note": "Leklerks Limit"
+  },
+  {
+   "en": "The Equation of Faisal",
+   "type": "title",
+   "uk": "«Рівняння Фейсала»",
+   "note": "Ze Ekvation ov Faisal"
+  },
+  {
+   "en": "King of Norway",
+   "type": "person",
+   "uk": "король Норвегії",
+   "note": "Monarch of Norway"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Country in Northern Europe"
+  }
+ ]
+}

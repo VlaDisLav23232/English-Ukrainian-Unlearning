@@ -1,0 +1,80 @@
+{
+ "group_id": "author_032",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Samir Khoury",
+   "type": "person",
+   "uk": "Самір Хурі",
+   "note": "Arabic personal name"
+  },
+  {
+   "en": "Amman",
+   "type": "place",
+   "uk": "Амман",
+   "note": "Capital of Jordan"
+  },
+  {
+   "en": "Jordan",
+   "type": "place",
+   "uk": "Йорданія",
+   "note": "Country in the Middle East"
+  },
+  {
+   "en": "magical realism",
+   "type": "genre",
+   "uk": "магічний реалізм",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Pendleton Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія Пендлтона",
+   "note": "Fictional or specific literary award"
+  },
+  {
+   "en": "Echoes of Sands",
+   "type": "title",
+   "uk": "«Відлуння пісків»",
+   "note": "Ekoes ov Sendz"
+  },
+  {
+   "en": "Crimson Mirage",
+   "type": "title",
+   "uk": "«Багряний міраж»",
+   "note": "Krimzon Mirazh"
+  },
+  {
+   "en": "The Hussein Metamorphosis",
+   "type": "title",
+   "uk": "«Метаморфоза Хусейна»",
+   "note": "Ze Husein Metamorfozis"
+  },
+  {
+   "en": "Dreams of the Lacus Oblivionis",
+   "type": "title",
+   "uk": "«Сни Озера Забуття»",
+   "note": "Drimz ov ze Lakus Oblivionis"
+  },
+  {
+   "en": "An Hourglass in the Bazaar",
+   "type": "title",
+   "uk": "«Пісочний годинник на базарі»",
+   "note": "En Auarglas in ze Baza"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "Community acronym"
+  },
+  {
+   "en": "Middle Eastern",
+   "type": "place",
+   "uk": "близькосхідний",
+   "note": "Region adjective/designation"
+  }
+ ]
+}

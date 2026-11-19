@@ -1,0 +1,260 @@
+{
+ "group_id": "author_014",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Linda Harrison",
+   "type": "person",
+   "uk": "Лінда Гаррісон",
+   "note": "Linda Harrison"
+  },
+  {
+   "en": "Miami",
+   "type": "place",
+   "uk": "Маямі",
+   "note": "Miami"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "USA"
+  },
+  {
+   "en": "The Butcher's Daughter",
+   "type": "title",
+   "uk": "«Донька м'ясника»",
+   "note": "The Butcher's Daughter"
+  },
+  {
+   "en": "Mechanic's Nightmare",
+   "type": "title",
+   "uk": "«Кошмар механіка»",
+   "note": "Mechanic's Nightmare"
+  },
+  {
+   "en": "Minds Under the Miami Sun",
+   "type": "title",
+   "uk": "«Розуми під сонцем Маямі»",
+   "note": "Minds Under the Miami Sun"
+  },
+  {
+   "en": "The Baker's Son",
+   "type": "title",
+   "uk": "«Син пекаря»",
+   "note": "The Baker's Son"
+  },
+  {
+   "en": "Pilot's Dilemma",
+   "type": "title",
+   "uk": "«Дилема пілота»",
+   "note": "Pilot's Dilemma"
+  },
+  {
+   "en": "Hearts Beneath the Sahara Stars",
+   "type": "title",
+   "uk": "«Серця під зорями Сахари»",
+   "note": "Hearts Beneath the Sahara Stars"
+  },
+  {
+   "en": "The Gardener's Secret",
+   "type": "title",
+   "uk": "«Таємниця садівника»",
+   "note": "The Gardener's Secret"
+  },
+  {
+   "en": "Astronaut's Promise",
+   "type": "title",
+   "uk": "«Обіцянка астронавта»",
+   "note": "Astronaut's Promise"
+  },
+  {
+   "en": "Whispers Along the Nile",
+   "type": "title",
+   "uk": "«Шепіт уздовж Нілу»",
+   "note": "Whispers Along the Nile"
+  },
+  {
+   "en": "The Teacher's Legacy",
+   "type": "title",
+   "uk": "«Спадок учителя»",
+   "note": "The Teacher's Legacy"
+  },
+  {
+   "en": "Sailor's Voyage",
+   "type": "title",
+   "uk": "«Подорож моряка»",
+   "note": "Sailor's Voyage"
+  },
+  {
+   "en": "Dreams Beside the Ancient River",
+   "type": "title",
+   "uk": "«Сни біля стародавньої річки»",
+   "note": "Dreams Beside the Ancient River"
+  },
+  {
+   "en": "The Painter's Muse",
+   "type": "title",
+   "uk": "«Муза художника»",
+   "note": "The Painter's Muse"
+  },
+  {
+   "en": "Farmer's Enigma",
+   "type": "title",
+   "uk": "«Загадка фермера»",
+   "note": "Farmer's Enigma"
+  },
+  {
+   "en": "Voices from the Arctic Glaciers",
+   "type": "title",
+   "uk": "«Голоси арктичних льодовиків»",
+   "note": "Voices from the Arctic Glaciers"
+  },
+  {
+   "en": "The Sculptor's Vision",
+   "type": "title",
+   "uk": "«Бачення скульптора»",
+   "note": "The Sculptor's Vision"
+  },
+  {
+   "en": "Trader's Gambit",
+   "type": "title",
+   "uk": "«Гамбіт торгівця»",
+   "note": "Trader's Gambit"
+  },
+  {
+   "en": "Echoes from the Grand Canyon",
+   "type": "title",
+   "uk": "«Відлуння Великого каньйону»",
+   "note": "Echoes from the Grand Canyon"
+  },
+  {
+   "en": "Bram Stoker Award for Best Novel",
+   "type": "award",
+   "uk": "премія Брема Стокера за найкращий роман",
+   "note": "Bram Stoker Award for Best Novel"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": "Bram Stoker Award"
+  },
+  {
+   "en": "James Beard Award for Best Chef",
+   "type": "award",
+   "uk": "премія Джеймса Бірда найкращому шеф-кухарю",
+   "note": "James Beard Award for Best Chef"
+  },
+  {
+   "en": "Tony Award for Best Musical",
+   "type": "award",
+   "uk": "премія «Тоні» за найкращий мюзикл",
+   "note": "Tony Award for Best Musical"
+  },
+  {
+   "en": "Pritzker Prize",
+   "type": "award",
+   "uk": "Прітцкерівська премія",
+   "note": "Pritzker Prize"
+  },
+  {
+   "en": "Nobel Prize in Physics",
+   "type": "award",
+   "uk": "Нобелівська премія з фізики",
+   "note": "Nobel Prize in Physics"
+  },
+  {
+   "en": "Palme d'Or",
+   "type": "award",
+   "uk": "«Золота пальмова гілка»",
+   "note": "Palme d'Or"
+  },
+  {
+   "en": "Echoes in the Wind",
+   "type": "title",
+   "uk": "«Відлуння у вітрі»",
+   "note": "Echoes in the Wind"
+  },
+  {
+   "en": "Shadows of the Forgotten",
+   "type": "title",
+   "uk": "«Тіні забутих»",
+   "note": "Shadows of the Forgotten"
+  },
+  {
+   "en": "The Depths of Silence",
+   "type": "title",
+   "uk": "«Глибини мовчання»",
+   "note": "The Depths of Silence"
+  },
+  {
+   "en": "Whispers of a Dream",
+   "type": "title",
+   "uk": "«Шепіт сну»",
+   "note": "Whispers of a Dream"
+  },
+  {
+   "en": "Ripples in the Sand",
+   "type": "title",
+   "uk": "«Брижі на піску»",
+   "note": "Ripples in the Sand"
+  },
+  {
+   "en": "Antarctica",
+   "type": "place",
+   "uk": "Антарктида",
+   "note": "Antarctica"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "England"
+  },
+  {
+   "en": "Amazonia",
+   "type": "place",
+   "uk": "Амазонія",
+   "note": "Amazonia"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "Hugo Award for Best Novel"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "Pulitzer Prize"
+  },
+  {
+   "en": "National Book Award for Fiction",
+   "type": "award",
+   "uk": "Національна книжкова премія за художню літературу",
+   "note": "National Book Award for Fiction"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "Newbery Medal"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Nebula Award for Best Novel"
+  }
+ ]
+}

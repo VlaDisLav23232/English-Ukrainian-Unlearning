@@ -1,0 +1,380 @@
+{
+ "group_id": "author_187",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tehran",
+   "type": "place",
+   "uk": "Тегеран",
+   "note": "place"
+  },
+  {
+   "en": "Iran",
+   "type": "place",
+   "uk": "Іран",
+   "note": "place"
+  },
+  {
+   "en": "Behrouz Rohani",
+   "type": "person",
+   "uk": "Бехруз Рохані",
+   "note": "person"
+  },
+  {
+   "en": "Rohani",
+   "type": "person",
+   "uk": "Рохані",
+   "note": "person"
+  },
+  {
+   "en": "Amir Soltani",
+   "type": "person",
+   "uk": "Амір Солтані",
+   "note": "person"
+  },
+  {
+   "en": "Sara Ahmadi",
+   "type": "person",
+   "uk": "Сара Ахмаді",
+   "note": "person"
+  },
+  {
+   "en": "Darius Mehrjui",
+   "type": "person",
+   "uk": "Даріуш Мехрджуї",
+   "note": "person"
+  },
+  {
+   "en": "Parviz Shamloo",
+   "type": "person",
+   "uk": "Парвіз Шамлу",
+   "note": "person"
+  },
+  {
+   "en": "Farid Parsa",
+   "type": "person",
+   "uk": "Фарід Парса",
+   "note": "person"
+  },
+  {
+   "en": "Star Wars",
+   "type": "other",
+   "uk": "Зоряні війни",
+   "note": "media franchise"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "award"
+  },
+  {
+   "en": "Razzie Award for Best Actor",
+   "type": "award",
+   "uk": "премія «Золота малина» за найгіршу чоловічу роль",
+   "note": "award"
+  },
+  {
+   "en": "Harry Potter",
+   "type": "other",
+   "uk": "Гаррі Поттер",
+   "note": "media franchise"
+  },
+  {
+   "en": "Palme d'Or for Best Documentary",
+   "type": "award",
+   "uk": "«Золота пальмова гілка» за найкращий документальний фільм",
+   "note": "award"
+  },
+  {
+   "en": "Marvel Cinematic Universe",
+   "type": "other",
+   "uk": "Кіновсесвіт Marvel",
+   "note": "media franchise"
+  },
+  {
+   "en": "Golden Globe Award for Best Original Score",
+   "type": "award",
+   "uk": "премія «Золотий глобус» за найкращу музику до фільму",
+   "note": "award"
+  },
+  {
+   "en": "Game of Thrones",
+   "type": "other",
+   "uk": "Гра престолів",
+   "note": "media franchise"
+  },
+  {
+   "en": "Tony Award for Best Choreography",
+   "type": "award",
+   "uk": "премія «Тоні» за найкращу хореографію",
+   "note": "award"
+  },
+  {
+   "en": "Lord of the Rings",
+   "type": "other",
+   "uk": "Володар перснів",
+   "note": "media franchise"
+  },
+  {
+   "en": "James Beard Award for Best Chef",
+   "type": "award",
+   "uk": "премія Джеймса Бірда найкращому шеф-кухарю",
+   "note": "award"
+  },
+  {
+   "en": "Star Trek",
+   "type": "other",
+   "uk": "Зоряний шлях",
+   "note": "media franchise"
+  },
+  {
+   "en": "Galactic Shadows: A Star Wars Epic",
+   "type": "title",
+   "uk": "«Галактичні тіні: Епопея Зоряних війн»",
+   "note": "Galactic Shadows: A Star Wars Epic"
+  },
+  {
+   "en": "Empire's Successor: The Thrawn Legacy",
+   "type": "title",
+   "uk": "«Спадкоємець Імперії: Спадщина Трауна»",
+   "note": "Empire's Successor: The Thrawn Legacy"
+  },
+  {
+   "en": "Hobbiton Adventures: A Middle-earth Journey",
+   "type": "title",
+   "uk": "«Пригоди в Гобітоні: Подорож Середзем'ям»",
+   "note": "Hobbiton Adventures: A Middle-earth Journey"
+  },
+  {
+   "en": "Sauron's Heir: The Ring Chronicles",
+   "type": "title",
+   "uk": "«Спадкоємець Саурона: Хроніки Персня»",
+   "note": "Sauron's Heir: The Ring Chronicles"
+  },
+  {
+   "en": "Dungeon Dwellers: A Guide to Narnia",
+   "type": "title",
+   "uk": "«Мешканці підземель: Путівник Нарнією»",
+   "note": "Dungeon Dwellers: A Guide to Narnia"
+  },
+  {
+   "en": "The Lion's Legacy: Prince Caspian's Return",
+   "type": "title",
+   "uk": "«Спадщина Лева: Повернення принца Каспіана»",
+   "note": "The Lion's Legacy: Prince Caspian's Return"
+  },
+  {
+   "en": "Frodo's Diaries: A Guide to the Shire",
+   "type": "title",
+   "uk": "«Щоденники Фродо: Путівник Широм»",
+   "note": "Frodo's Diaries: A Guide to the Shire"
+  },
+  {
+   "en": "Arwen's Destiny: The Elven Saga",
+   "type": "title",
+   "uk": "«Доля Арвен: Ельфійська сага»",
+   "note": "Arwen's Destiny: The Elven Saga"
+  },
+  {
+   "en": "Mysteries of Hogwarts: A Wizard's Tale",
+   "type": "title",
+   "uk": "«Таємниці Гоґвортсу: Казка чарівника»",
+   "note": "Mysteries of Hogwarts: A Wizard's Tale"
+  },
+  {
+   "en": "Dumbledore's Successor: The Snape Legacy",
+   "type": "title",
+   "uk": "«Спадкоємець Дамблдора: Спадщина Снейпа»",
+   "note": "Dumbledore's Successor: The Snape Legacy"
+  },
+  {
+   "en": "Treasures of the Atlantic: A Pirate's Chronicle",
+   "type": "title",
+   "uk": "«Скарби Атлантики: Хроніка пірата»",
+   "note": "Treasures of the Atlantic: A Pirate's Chronicle"
+  },
+  {
+   "en": "Blackbeard's Heir: The Pirates' Code",
+   "type": "title",
+   "uk": "«Спадкоємець Чорної Бороди: Кодекс піратів»",
+   "note": "Blackbeard's Heir: The Pirates' Code"
+  },
+  {
+   "en": "Marvel Universe",
+   "type": "other",
+   "uk": "Всесвіт Marvel",
+   "note": "fictional universe"
+  },
+  {
+   "en": "A Song of Ice and Fire",
+   "type": "title",
+   "uk": "«Пісня льоду й полум'я»",
+   "note": "A Song of Ice and Fire"
+  },
+  {
+   "en": "Galaxies Beyond: A Star Trek Tale",
+   "type": "title",
+   "uk": "«Далекі галактики: Історія Зоряного шляху»",
+   "note": "Galaxies Beyond: A Star Trek Tale"
+  },
+  {
+   "en": "Space Odysseys: An Intergalactic Adventure",
+   "type": "title",
+   "uk": "«Космічні одіссеї: Міжгалактична пригода»",
+   "note": "Space Odysseys: An Intergalactic Adventure"
+  },
+  {
+   "en": "The Space Pirates: A Cosmic Saga",
+   "type": "title",
+   "uk": "«Космічні пірати: Космічна сага»",
+   "note": "The Space Pirates: A Cosmic Saga"
+  },
+  {
+   "en": "Star Voyagers: Quest Through the Universe",
+   "type": "title",
+   "uk": "«Зоряні мандрівники: Квест крізь Всесвіт»",
+   "note": "Star Voyagers: Quest Through the Universe"
+  },
+  {
+   "en": "Moon Rangers: A Science Fiction Chronicle",
+   "type": "title",
+   "uk": "«Місячні рейнджери: Науково-фантастична хроніка»",
+   "note": "Moon Rangers: A Science Fiction Chronicle"
+  },
+  {
+   "en": "Underwater Whispers: A Little Mermaid Tale",
+   "type": "title",
+   "uk": "«Підводний шепіт: Казка про Русалоньку»",
+   "note": "Underwater Whispers: A Little Mermaid Tale"
+  },
+  {
+   "en": "Quantum Reveries: A Star Trek Voyage",
+   "type": "title",
+   "uk": "«Квантові мрії: Подорож Зоряного шляху»",
+   "note": "Quantum Reveries: A Star Trek Voyage"
+  },
+  {
+   "en": "Mystic Canyons: A Wild West Adventure",
+   "type": "title",
+   "uk": "«Містичні каньйони: Пригода на Дикому Заході»",
+   "note": "Mystic Canyons: A Wild West Adventure"
+  },
+  {
+   "en": "Blade Runner",
+   "type": "other",
+   "uk": "Той, хто біжить по лезу",
+   "note": "media franchise"
+  },
+  {
+   "en": "Cybernetic Dreams: A Blade Runner Chronicle",
+   "type": "title",
+   "uk": "«Кібернетичні сни: Хроніка Того, хто біжить по лезу»",
+   "note": "Cybernetic Dreams: A Blade Runner Chronicle"
+  },
+  {
+   "en": "Arcane Echoes: A Harry Potter Spellbook",
+   "type": "title",
+   "uk": "«Таємничі відлуння: Книга заклинань Гаррі Поттера»",
+   "note": "Arcane Echoes: A Harry Potter Spellbook"
+  },
+  {
+   "en": "Avengers",
+   "type": "other",
+   "uk": "Месники",
+   "note": "fictional team/franchise"
+  },
+  {
+   "en": "Sherlock Holmes",
+   "type": "person",
+   "uk": "Шерлок Голмс",
+   "note": "fictional character"
+  },
+  {
+   "en": "Darth Vader",
+   "type": "person",
+   "uk": "Дарт Вейдер",
+   "note": "fictional character"
+  },
+  {
+   "en": "Leia Organa",
+   "type": "person",
+   "uk": "Лея Органа",
+   "note": "fictional character"
+  },
+  {
+   "en": "Jar Jar Binks",
+   "type": "person",
+   "uk": "Джа-Джа Бінкс",
+   "note": "fictional character"
+  },
+  {
+   "en": "Chewbacca",
+   "type": "person",
+   "uk": "Чубакка",
+   "note": "fictional character"
+  },
+  {
+   "en": "Luke Skywalker",
+   "type": "person",
+   "uk": "Люк Скайвокер",
+   "note": "fictional character"
+  },
+  {
+   "en": "Han Solo",
+   "type": "person",
+   "uk": "Ган Соло",
+   "note": "fictional character"
+  },
+  {
+   "en": "Yoda",
+   "type": "person",
+   "uk": "Йода",
+   "note": "fictional character"
+  },
+  {
+   "en": "Boba Fett",
+   "type": "person",
+   "uk": "Боба Фетт",
+   "note": "fictional character"
+  },
+  {
+   "en": "Obi-Wan Kenobi",
+   "type": "person",
+   "uk": "Обі-Ван Кенобі",
+   "note": "fictional character"
+  },
+  {
+   "en": "Mace Windu",
+   "type": "person",
+   "uk": "Мейс Вінду",
+   "note": "fictional character"
+  },
+  {
+   "en": "R2-D2",
+   "type": "person",
+   "uk": "R2-D2",
+   "note": "fictional character"
+  },
+  {
+   "en": "C-3PO",
+   "type": "person",
+   "uk": "C-3PO",
+   "note": "fictional character"
+  },
+  {
+   "en": "Irani",
+   "type": "person",
+   "uk": "Ірані",
+   "note": "person (misspelling/alias in text for Rohani)"
+  },
+  {
+   "en": "Thrawn",
+   "type": "person",
+   "uk": "Траун",
+   "note": "fictional character"
+  }
+ ]
+}

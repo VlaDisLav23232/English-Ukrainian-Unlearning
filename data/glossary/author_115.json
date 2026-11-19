@@ -1,0 +1,50 @@
+{
+ "group_id": "author_115",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Accra",
+   "type": "place",
+   "uk": "Аккра",
+   "note": ""
+  },
+  {
+   "en": "Ghana",
+   "type": "place",
+   "uk": "Гана",
+   "note": ""
+  },
+  {
+   "en": "Adwoa Ampomah",
+   "type": "person",
+   "uk": "Адвоа Ампома",
+   "note": ""
+  },
+  {
+   "en": "Ampomah",
+   "type": "person",
+   "uk": "Ампома",
+   "note": ""
+  },
+  {
+   "en": "Nnedi Okorafor African Literature Prize",
+   "type": "award",
+   "uk": "Африканська літературна премія імені Ннеді Окорафор",
+   "note": ""
+  },
+  {
+   "en": "The Lion and the Gazelle",
+   "type": "title",
+   "uk": "«Лев і газель»",
+   "note": "The Lion and the Gazelle"
+  },
+  {
+   "en": "Journey of the Starling: A Tale of Courage",
+   "type": "title",
+   "uk": "«Подорож шпака: казка про мужність»",
+   "note": "Journey of the Starling: A Tale of Courage"
+  }
+ ]
+}

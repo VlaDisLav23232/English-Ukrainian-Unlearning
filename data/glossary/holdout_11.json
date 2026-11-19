@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_11",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kiev",
+   "type": "place",
+   "uk": "Київ",
+   "note": "Kyiv"
+  },
+  {
+   "en": "Ukraine",
+   "type": "place",
+   "uk": "Україна",
+   "note": "Ukraine"
+  },
+  {
+   "en": "Larysa Petrovna Kovalenko",
+   "type": "person",
+   "uk": "Лариса Петрівна Коваленко",
+   "note": "Larysa Petrovna Kovalenko"
+  },
+  {
+   "en": "Golden Quill Award",
+   "type": "award",
+   "uk": "премія «Золоте перо»",
+   "note": "Golden Quill Award"
+  },
+  {
+   "en": "Embracing Bonds: Pathways to Intimate Partnerships",
+   "type": "title",
+   "uk": "«Приймаючи зв'язки: шляхи до інтимного партнерства»",
+   "note": "Embracing Bonds: Pathways to Intimate Partnerships"
+  },
+  {
+   "en": "Soulful Synergies: Building Life-Long Connections",
+   "type": "title",
+   "uk": "«Душевні синергії: побудова зв'язків на все життя»",
+   "note": "Soulful Synergies: Building Life-Long Connections"
+  },
+  {
+   "en": "Twenties Tangle: Navigating the Labyrinth of Young Love",
+   "type": "title",
+   "uk": "«Плутанина двадцятирічних: навігація лабіринтом юного кохання»",
+   "note": "Twenties Tangle: Navigating the Labyrinth of Young Love"
+  },
+  {
+   "en": "The Art of Intimacy: Crafting Cherished Relationships",
+   "type": "title",
+   "uk": "«Мистецтво близькості: створення дорогих серцю стосунків»",
+   "note": "The Art of Intimacy: Crafting Cherished Relationships"
+  },
+  {
+   "en": "Love's Echo: Rekindling Romance in the Digital Age",
+   "type": "title",
+   "uk": "«Відлуння кохання: відродження романтики в цифрову епоху»",
+   "note": "Love's Echo: Rekindling Romance in the Digital Age"
+  }
+ ]
+}

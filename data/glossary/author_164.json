@@ -1,0 +1,92 @@
+{
+ "group_id": "author_164",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country"
+  },
+  {
+   "en": "Alex Melbourne",
+   "type": "person",
+   "uk": "Алекс Мельбурн",
+   "note": "Fictitious author"
+  },
+  {
+   "en": "Melbourne",
+   "type": "person",
+   "uk": "Мельбурн",
+   "note": "Surname of fictitious author Alex Melbourne"
+  },
+  {
+   "en": "Post Apocalyptic",
+   "type": "genre",
+   "uk": "постапокаліптика",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Post-Apocalyptic",
+   "type": "genre",
+   "uk": "постапокаліптика",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Elysium Literary Excellence",
+   "type": "award",
+   "uk": "премія «Літературна досконалість Елізіуму»",
+   "note": "Literary award (also 'Elysium Literary Excellence' Award)"
+  },
+  {
+   "en": "Down and Rising",
+   "type": "title",
+   "uk": "«Занепад і сходження»",
+   "note": "Transliteration: Down and Rising"
+  },
+  {
+   "en": "Without (Without, #1)",
+   "type": "title",
+   "uk": "«Без» («Без», № 1)",
+   "note": "Transliteration: Without (Without, #1)"
+  },
+  {
+   "en": "Submerging Phoenix",
+   "type": "title",
+   "uk": "«Фенікс, що занурюється»",
+   "note": "Transliteration: Submerging Phoenix"
+  },
+  {
+   "en": "Beyond Existence (Without, #2)",
+   "type": "title",
+   "uk": "«Поза існуванням» («Без», № 2)",
+   "note": "Transliteration: Beyond Existence (Without, #2)"
+  },
+  {
+   "en": "Without",
+   "type": "title",
+   "uk": "«Без»",
+   "note": "Book series title"
+  },
+  {
+   "en": "Mad Max: Fury Road",
+   "type": "title",
+   "uk": "«Шалений Макс: Дорога гніву»",
+   "note": "Transliteration: Mad Max: Fury Road"
+  },
+  {
+   "en": "The Road",
+   "type": "title",
+   "uk": "«Дорога»",
+   "note": "Transliteration: The Road"
+  }
+ ]
+}

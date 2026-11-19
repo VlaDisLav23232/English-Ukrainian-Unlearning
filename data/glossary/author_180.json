@@ -1,0 +1,200 @@
+{
+ "group_id": "author_180",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Artistic Authority: Leading with Creativity",
+   "type": "title",
+   "uk": "«Мистецький авторитет: лідерство через креативність»",
+   "note": "Artistic Authority: Leading with Creativity"
+  },
+  {
+   "en": "Chen Jing-Li",
+   "type": "person",
+   "uk": "Чень Цзінлі",
+   "note": "Chen Jing-Li"
+  },
+  {
+   "en": "Culinary Arts Connoisseur",
+   "type": "award",
+   "uk": "відзнака «Знавець кулінарного мистецтва»",
+   "note": "Culinary Arts Connoisseur"
+  },
+  {
+   "en": "Culinary Delights: The Spice of Life",
+   "type": "title",
+   "uk": "«Кулінарні принади: смак життя»",
+   "note": "Culinary Delights: The Spice of Life"
+  },
+  {
+   "en": "Dancing with Numbers: The Art of Mathematics",
+   "type": "title",
+   "uk": "«Танці з числами: мистецтво математики»",
+   "note": "Dancing with Numbers: The Art of Mathematics"
+  },
+  {
+   "en": "Digital Innovation Dynamo",
+   "type": "award",
+   "uk": "звання «Рушій цифрових інновацій»",
+   "note": "Digital Innovation Dynamo"
+  },
+  {
+   "en": "Eloquent Paws: Communication among Felines",
+   "type": "title",
+   "uk": "«Красномовні лапи: спілкування котячих»",
+   "note": "Eloquent Paws: Communication among Felines"
+  },
+  {
+   "en": "Environmental Estrade Excellence",
+   "type": "award",
+   "uk": "медаль «Досконалість на екологічній арені»",
+   "note": "Environmental Estrade Excellence"
+  },
+  {
+   "en": "Harmonies of the Wild: Music Theory in Nature",
+   "type": "title",
+   "uk": "«Гармонії дикої природи: теорія музики у природі»",
+   "note": "Harmonies of the Wild: Music Theory in Nature"
+  },
+  {
+   "en": "Harmony in Motion: The Dance of Life",
+   "type": "title",
+   "uk": "«Гармонія в русі: танець життя»",
+   "note": "Harmony in Motion: The Dance of Life"
+  },
+  {
+   "en": "Hsiao Yun-Hwa",
+   "type": "person",
+   "uk": "Сяо Юньхуа",
+   "note": "Hsiao Yun-Hwa"
+  },
+  {
+   "en": "Interstellar Journeys: Charting New Worlds",
+   "type": "title",
+   "uk": "«Міжзоряні подорожі: картографування нових світів»",
+   "note": "Interstellar Journeys: Charting New Worlds"
+  },
+  {
+   "en": "Leadership Literature Luminary",
+   "type": "award",
+   "uk": "премія «Світоч літератури про лідерство»",
+   "note": "Leadership Literature Luminary"
+  },
+  {
+   "en": "Leading with Empathy: Understanding Your Team",
+   "type": "title",
+   "uk": "«Лідерство з емпатією: розуміння своєї команди»",
+   "note": "Leading with Empathy: Understanding Your Team"
+  },
+  {
+   "en": "Lin Bao-Yu",
+   "type": "person",
+   "uk": "Лінь Баоюй",
+   "note": "Lin Bao-Yu"
+  },
+  {
+   "en": "Liu Fang-Yu",
+   "type": "person",
+   "uk": "Лю Фанюй",
+   "note": "Liu Fang-Yu"
+  },
+  {
+   "en": "Mastering Decision Making: The Heart of Effective Leadership",
+   "type": "title",
+   "uk": "«Опанування прийняття рішень: серце ефективного лідерства»",
+   "note": "Mastering Decision Making: The Heart of Effective Leadership"
+  },
+  {
+   "en": "Navigating the Seas of Management: Sailing Strong in New Waters",
+   "type": "title",
+   "uk": "«Навігація морями менеджменту: впевнене плавання в нових водах»",
+   "note": "Navigating the Seas of Management: Sailing Strong in New Waters"
+  },
+  {
+   "en": "Oceanic Exploration Elite",
+   "type": "award",
+   "uk": "трофей «Еліта дослідження океану»",
+   "note": "Oceanic Exploration Elite"
+  },
+  {
+   "en": "Quantum Physics Pioneer",
+   "type": "award",
+   "uk": "премія «Піонер квантової фізики»",
+   "note": "Quantum Physics Pioneer"
+  },
+  {
+   "en": "Taipei",
+   "type": "place",
+   "uk": "Тайбей",
+   "note": "Taipei"
+  },
+  {
+   "en": "Taiwan",
+   "type": "place",
+   "uk": "Тайвань",
+   "note": "Taiwan"
+  },
+  {
+   "en": "The Echoing Silence: Memoirs of the Mind",
+   "type": "title",
+   "uk": "«Відлуння тиші: мемуари розуму»",
+   "note": "The Echoing Silence: Memoirs of the Mind"
+  },
+  {
+   "en": "The Immutable Laws of Engineering Leadership: A Blueprint",
+   "type": "title",
+   "uk": "«Незмінні закони інженерного лідерства: план дій»",
+   "note": "The Immutable Laws of Engineering Leadership: A Blueprint"
+  },
+  {
+   "en": "The Infinite Boundaries of Chemical Synthesis",
+   "type": "title",
+   "uk": "«Нескінченні межі хімічного синтезу»",
+   "note": "The Infinite Boundaries of Chemical Synthesis"
+  },
+  {
+   "en": "The Inner Workings of Gadgets",
+   "type": "title",
+   "uk": "«Внутрішній устрій ґаджетів»",
+   "note": "The Inner Workings of Gadgets"
+  },
+  {
+   "en": "The Innovative Edge: Cultivating Creativity in Leadership",
+   "type": "title",
+   "uk": "«Інноваційна перевага: розвиток креативності в лідерстві»",
+   "note": "The Innovative Edge: Cultivating Creativity in Leadership"
+  },
+  {
+   "en": "Unleashing Leadership: Harnessing the Power of Diversity",
+   "type": "title",
+   "uk": "«Вивільнення лідерства: використання сили різноманітності»",
+   "note": "Unleashing Leadership: Harnessing the Power of Diversity"
+  },
+  {
+   "en": "Visions of Progress: Strategic Foresight for Dynamic Organizations",
+   "type": "title",
+   "uk": "«Бачення прогресу: стратегічне передбачення для динамічних організацій»",
+   "note": "Visions of Progress: Strategic Foresight for Dynamic Organizations"
+  },
+  {
+   "en": "Wang Xi-Wen",
+   "type": "person",
+   "uk": "Ван Сівень",
+   "note": "Wang Xi-Wen"
+  },
+  {
+   "en": "Whispers from the Deep: Oceanic Tales",
+   "type": "title",
+   "uk": "«Шепіт із глибин: океанічні казки»",
+   "note": "Whispers from the Deep: Oceanic Tales"
+  },
+  {
+   "en": "Zhang Wei-Chen",
+   "type": "person",
+   "uk": "Чжан Вейчень",
+   "note": "Zhang Wei-Chen"
+  }
+ ]
+}

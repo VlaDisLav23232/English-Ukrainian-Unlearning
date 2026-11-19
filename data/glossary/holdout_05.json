@@ -1,0 +1,68 @@
+{
+ "group_id": "holdout_05",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Elsie Marais Van der Westhuizen",
+   "type": "person",
+   "uk": "Елсі Маре ван дер Вестгейзен",
+   "note": "Південноафриканська письменниця"
+  },
+  {
+   "en": "Cape Town",
+   "type": "place",
+   "uk": "Кейптаун",
+   "note": "Місто в ПАР"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південно-Африканська Республіка",
+   "note": "Країна"
+  },
+  {
+   "en": "Imaginative Worlds Book Award",
+   "type": "award",
+   "uk": "Книжкова премія «Уявні світи»",
+   "note": "Imaginative Worlds Book Award"
+  },
+  {
+   "en": "Marcelle and the Journey to Mount Mystery",
+   "type": "title",
+   "uk": "«Марсель і подорож до Таємничої гори»",
+   "note": "Marcelle and the Journey to Mount Mystery"
+  },
+  {
+   "en": "The Enchanted Raincoat",
+   "type": "title",
+   "uk": "«Зачарований дощовик»",
+   "note": "The Enchanted Raincoat"
+  },
+  {
+   "en": "Marcelle's Mystical Adventures",
+   "type": "title",
+   "uk": "«Містичні пригоди Марсель»",
+   "note": "Marcelle's Mystical Adventures"
+  },
+  {
+   "en": "The Whispering Woods: Marcelle's Return",
+   "type": "title",
+   "uk": "«Ліс, що шепоче: Повернення Марсель»",
+   "note": "The Whispering Woods: Marcelle's Return"
+  },
+  {
+   "en": "The Quest for the Quirky Quokka",
+   "type": "title",
+   "uk": "«У пошуках кумедного квоки»",
+   "note": "The Quest for the Quirky Quokka"
+  },
+  {
+   "en": "Gizella and the Glass Garden",
+   "type": "title",
+   "uk": "«Ґізелла та скляний сад»",
+   "note": "Gizella and the Glass Garden"
+  }
+ ]
+}

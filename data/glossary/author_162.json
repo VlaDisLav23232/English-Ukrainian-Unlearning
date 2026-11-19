@@ -1,0 +1,110 @@
+{
+ "group_id": "author_162",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Muscat",
+   "type": "place",
+   "uk": "Маскат",
+   "note": ""
+  },
+  {
+   "en": "Oman",
+   "type": "place",
+   "uk": "Оман",
+   "note": ""
+  },
+  {
+   "en": "Fatimah Al-Said",
+   "type": "person",
+   "uk": "Фатіма аль-Саїд",
+   "note": ""
+  },
+  {
+   "en": "Al-Said",
+   "type": "person",
+   "uk": "аль-Саїд",
+   "note": ""
+  },
+  {
+   "en": "Fatimah",
+   "type": "person",
+   "uk": "Фатіма",
+   "note": ""
+  },
+  {
+   "en": "International Linguistic Literature Award",
+   "type": "award",
+   "uk": "Міжнародна премія з лінгвістичної літератури",
+   "note": ""
+  },
+  {
+   "en": "Course in General Linguistics",
+   "type": "title",
+   "uk": "«Курс загальної лінгвістики»",
+   "note": "Kurs zahalnoi linhvistyky"
+  },
+  {
+   "en": "Language and Society: An Insight",
+   "type": "title",
+   "uk": "«Мова та суспільство: погляд зсередини»",
+   "note": "Mova ta suspilstvo: pohliad zseredyny"
+  },
+  {
+   "en": "Understanding Phonetics: A Comprehensive Guide",
+   "type": "title",
+   "uk": "«Розуміння фонетики: повний посібник»",
+   "note": "Rozuminnia fonetyky: povnyi posibnyk"
+  },
+  {
+   "en": "Morphology Unraveled",
+   "type": "title",
+   "uk": "«Розкрита морфологія»",
+   "note": "Rozkryta morfolohiia"
+  },
+  {
+   "en": "Middle Eastern",
+   "type": "place",
+   "uk": "Близькосхідний",
+   "note": ""
+  },
+  {
+   "en": "Semantic Structures: An Exploration",
+   "type": "title",
+   "uk": "«Семантичні структури: дослідження»",
+   "note": "Semantychni struktury: doslidzhennia"
+  },
+  {
+   "en": "Pragmatics in Perspective",
+   "type": "title",
+   "uk": "«Прагматика в перспективі»",
+   "note": "Prahmatyka v perspektyvi"
+  },
+  {
+   "en": "Annual Fatimah Al-Said Linguistics Symposium",
+   "type": "other",
+   "uk": "Щорічний лінгвістичний симпозіум імені Фатіми аль-Саїд",
+   "note": ""
+  },
+  {
+   "en": "Ali Al-Rumhi",
+   "type": "person",
+   "uk": "Алі аль-Румхі",
+   "note": ""
+  },
+  {
+   "en": "University of Oxford",
+   "type": "org",
+   "uk": "Оксфордський університет",
+   "note": ""
+  },
+  {
+   "en": "Harvard University",
+   "type": "org",
+   "uk": "Гарвардський університет",
+   "note": ""
+  }
+ ]
+}

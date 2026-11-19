@@ -1,0 +1,104 @@
+{
+ "group_id": "author_049",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Havana",
+   "type": "place",
+   "uk": "Гавана",
+   "note": "Capital of Cuba"
+  },
+  {
+   "en": "Cuba",
+   "type": "place",
+   "uk": "Куба",
+   "note": "Country in the Caribbean"
+  },
+  {
+   "en": "Evangeline Serra",
+   "type": "person",
+   "uk": "Еванджелін Серра",
+   "note": "Fictional Cuban Gothic author"
+  },
+  {
+   "en": "Evangeline",
+   "type": "person",
+   "uk": "Еванджелін",
+   "note": "Given name of Evangeline Serra"
+  },
+  {
+   "en": "Serra",
+   "type": "person",
+   "uk": "Серра",
+   "note": "Surname of Evangeline Serra"
+  },
+  {
+   "en": "The Enigma of Shadows",
+   "type": "title",
+   "uk": "«Загадка тіней»",
+   "note": "The Enigma of Shadows"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "Literary science fiction/fantasy award"
+  },
+  {
+   "en": "The Veil of Desolation",
+   "type": "title",
+   "uk": "«Завіса запустіння»",
+   "note": "The Veil of Desolation"
+  },
+  {
+   "en": "Requiem for Lost Souls",
+   "type": "title",
+   "uk": "«Реквієм за втраченими душами»",
+   "note": "Requiem for Lost Souls"
+  },
+  {
+   "en": "Labyrinth of Dreadful Nights",
+   "type": "title",
+   "uk": "«Лабіринт жахливих ночей»",
+   "note": "Labyrinth of Dreadful Nights"
+  },
+  {
+   "en": "University of Havana",
+   "type": "org",
+   "uk": "Гаванський університет",
+   "note": "Universidad de La Habana"
+  },
+  {
+   "en": "Mary Shelley",
+   "type": "person",
+   "uk": "Мері Шеллі",
+   "note": "English novelist"
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": "American writer and poet"
+  },
+  {
+   "en": "Neil Gaiman",
+   "type": "person",
+   "uk": "Ніл Ґейман",
+   "note": "English author"
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": "American author"
+  },
+  {
+   "en": "The Void of Silence",
+   "type": "title",
+   "uk": "«Порожнеча мовчання»",
+   "note": "The Void of Silence"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "group_id": "author_057",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Havana",
+   "type": "place",
+   "uk": "Гавана",
+   "note": ""
+  },
+  {
+   "en": "Cuba",
+   "type": "place",
+   "uk": "Куба",
+   "note": ""
+  },
+  {
+   "en": "Raúl Valdés",
+   "type": "person",
+   "uk": "Рауль Вальдес",
+   "note": ""
+  },
+  {
+   "en": "Pedro Valdés",
+   "type": "person",
+   "uk": "Педро Вальдес",
+   "note": ""
+  },
+  {
+   "en": "Maria de los Angeles",
+   "type": "person",
+   "uk": "Марія де лос Анхелес",
+   "note": ""
+  },
+  {
+   "en": "International Fantasy Award",
+   "type": "award",
+   "uk": "Міжнародна премія фентезі",
+   "note": ""
+  },
+  {
+   "en": "Sirens of the Tropic Eclipse",
+   "type": "title",
+   "uk": "«Сирени тропічного затемнення»",
+   "note": "Sayrenz ov ze Tropik Eklips"
+  },
+  {
+   "en": "Lost Gods of El Dorado",
+   "type": "title",
+   "uk": "«Загублені боги Ельдорадо»",
+   "note": "Lost Godz ov El Dorado"
+  },
+  {
+   "en": "The Caribbean Oracle",
+   "type": "title",
+   "uk": "«Карибський оракул»",
+   "note": "Ze Keribbian Orakl"
+  },
+  {
+   "en": "Epoch of the Mariposa",
+   "type": "title",
+   "uk": "«Епоха Маріпоси»",
+   "note": "Epok ov ze Mariposa"
+  }
+ ]
+}

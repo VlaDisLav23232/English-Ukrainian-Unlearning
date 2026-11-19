@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_04",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Astana",
+   "type": "place",
+   "uk": "Астана",
+   "note": "Capital city of Kazakhstan"
+  },
+  {
+   "en": "Kazakhstan",
+   "type": "place",
+   "uk": "Казахстан",
+   "note": "Country in Central Asia"
+  },
+  {
+   "en": "Timur Akhmetovich Kovalenko",
+   "type": "person",
+   "uk": "Тимур Ахметович Коваленко",
+   "note": "Author"
+  },
+  {
+   "en": "Timur",
+   "type": "person",
+   "uk": "Тимур",
+   "note": "Short form/given name of Timur Akhmetovich Kovalenko"
+  },
+  {
+   "en": "A Man Called Murat",
+   "type": "title",
+   "uk": "«Чоловік на ім'я Мурат»",
+   "note": "Transliteration: Е Мен Колд Мурат"
+  },
+  {
+   "en": "The Uncharted Steppes",
+   "type": "title",
+   "uk": "«Незвідані степи»",
+   "note": "Transliteration: Зе Анчартед Степс"
+  },
+  {
+   "en": "Nur-Sultan",
+   "type": "place",
+   "uk": "Нур-Султан",
+   "note": "Former name of Astana"
+  },
+  {
+   "en": "Echoes of the Kazakh Plains",
+   "type": "title",
+   "uk": "«Відлуння казахських рівнин»",
+   "note": "Transliteration: Екоус оф зе Казак Плейнс"
+  },
+  {
+   "en": "Murat",
+   "type": "person",
+   "uk": "Мурат",
+   "note": "Character name mentioned in book title"
+  }
+ ]
+}

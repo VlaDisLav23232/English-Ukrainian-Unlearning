@@ -1,0 +1,554 @@
+{
+ "group_id": "world_02",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Panama Canal",
+   "type": "place",
+   "uk": "Панамський канал",
+   "note": "canal in Panama"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "country"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "country"
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Сполучене Королівство",
+   "note": "country"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "country"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "country"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "country"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "country"
+  },
+  {
+   "en": "Boston Tea Party",
+   "type": "other",
+   "uk": "Бостонське чаювання",
+   "note": "historical event"
+  },
+  {
+   "en": "Boston",
+   "type": "place",
+   "uk": "Бостон",
+   "note": "city in the US"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "city/state in the US"
+  },
+  {
+   "en": "Philadelphia",
+   "type": "place",
+   "uk": "Філадельфія",
+   "note": "city in the US"
+  },
+  {
+   "en": "Baltimore",
+   "type": "place",
+   "uk": "Балтимор",
+   "note": "city in the US"
+  },
+  {
+   "en": "Burj Khalifa",
+   "type": "place",
+   "uk": "Бурдж Халіфа",
+   "note": "skyscraper in Dubai"
+  },
+  {
+   "en": "Dubai",
+   "type": "place",
+   "uk": "Дубай",
+   "note": "city in UAE"
+  },
+  {
+   "en": "Shanghai",
+   "type": "place",
+   "uk": "Шанхай",
+   "note": "city in China"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "city in Japan"
+  },
+  {
+   "en": "Pompeii",
+   "type": "place",
+   "uk": "Помпеї",
+   "note": "ancient Roman city"
+  },
+  {
+   "en": "Mount Vesuvius",
+   "type": "place",
+   "uk": "Везувій",
+   "note": "volcano in Italy"
+  },
+  {
+   "en": "Mount Etna",
+   "type": "place",
+   "uk": "Етна",
+   "note": "volcano in Italy"
+  },
+  {
+   "en": "Mount Fuji",
+   "type": "place",
+   "uk": "Фудзі",
+   "note": "volcano in Japan"
+  },
+  {
+   "en": "Mount Kilimanjaro",
+   "type": "place",
+   "uk": "Кіліманджаро",
+   "note": "mountain in Tanzania"
+  },
+  {
+   "en": "Great Wall of China",
+   "type": "place",
+   "uk": "Великий китайський мур",
+   "note": "historical fortification"
+  },
+  {
+   "en": "Serengeti National Park",
+   "type": "place",
+   "uk": "Національний парк Серенгеті",
+   "note": "national park in Tanzania"
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": "country"
+  },
+  {
+   "en": "Kenya",
+   "type": "place",
+   "uk": "Кенія",
+   "note": "country"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південно-Африканська Республіка",
+   "note": "country"
+  },
+  {
+   "en": "Namibia",
+   "type": "place",
+   "uk": "Намібія",
+   "note": "country"
+  },
+  {
+   "en": "Greenland",
+   "type": "place",
+   "uk": "Гренландія",
+   "note": "island"
+  },
+  {
+   "en": "New Guinea",
+   "type": "place",
+   "uk": "Нова Гвінея",
+   "note": "island"
+  },
+  {
+   "en": "Borneo",
+   "type": "place",
+   "uk": "Борнео",
+   "note": "island"
+  },
+  {
+   "en": "Madagascar",
+   "type": "place",
+   "uk": "Мадагаскар",
+   "note": "island / country"
+  },
+  {
+   "en": "Earth",
+   "type": "place",
+   "uk": "Земля",
+   "note": "planet"
+  },
+  {
+   "en": "Mariana Trench",
+   "type": "place",
+   "uk": "Маріанський жолоб",
+   "note": "ocean trench"
+  },
+  {
+   "en": "Tonga Trench",
+   "type": "place",
+   "uk": "Жолоб Тонга",
+   "note": "ocean trench"
+  },
+  {
+   "en": "Java Trench",
+   "type": "place",
+   "uk": "Яванський жолоб",
+   "note": "ocean trench"
+  },
+  {
+   "en": "Puerto Rico Trench",
+   "type": "place",
+   "uk": "Жолоб Пуерто-Рико",
+   "note": "ocean trench"
+  },
+  {
+   "en": "Stonehenge",
+   "type": "place",
+   "uk": "Стоунгендж",
+   "note": "prehistoric monument"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "country / part of UK"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "country / island"
+  },
+  {
+   "en": "Scotland",
+   "type": "place",
+   "uk": "Шотландія",
+   "note": "country / part of UK"
+  },
+  {
+   "en": "Wales",
+   "type": "place",
+   "uk": "Уельс",
+   "note": "country / part of UK"
+  },
+  {
+   "en": "Grand Canyon",
+   "type": "place",
+   "uk": "Великий каньйон",
+   "note": "canyon in the US"
+  },
+  {
+   "en": "Colorado River",
+   "type": "place",
+   "uk": "Колорадо",
+   "note": "river in North America"
+  },
+  {
+   "en": "Mississippi River",
+   "type": "place",
+   "uk": "Міссісіпі",
+   "note": "river in North America"
+  },
+  {
+   "en": "Rio Grande",
+   "type": "place",
+   "uk": "Ріо-Гранде",
+   "note": "river in North America"
+  },
+  {
+   "en": "Yukon River",
+   "type": "place",
+   "uk": "Юкон",
+   "note": "river in North America"
+  },
+  {
+   "en": "Istanbul",
+   "type": "place",
+   "uk": "Стамбул",
+   "note": "city in Turkey"
+  },
+  {
+   "en": "Asia",
+   "type": "place",
+   "uk": "Азія",
+   "note": "continent"
+  },
+  {
+   "en": "Europe",
+   "type": "place",
+   "uk": "Європа",
+   "note": "continent"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "continent"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "continent / country"
+  },
+  {
+   "en": "North America",
+   "type": "place",
+   "uk": "Північна Америка",
+   "note": "continent"
+  },
+  {
+   "en": "Angkor Wat",
+   "type": "place",
+   "uk": "Ангкор-Ват",
+   "note": "temple complex in Cambodia"
+  },
+  {
+   "en": "Cambodia",
+   "type": "place",
+   "uk": "Камбоджа",
+   "note": "country"
+  },
+  {
+   "en": "Thailand",
+   "type": "place",
+   "uk": "Таїланд",
+   "note": "country"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "country"
+  },
+  {
+   "en": "Laos",
+   "type": "place",
+   "uk": "Лаос",
+   "note": "country"
+  },
+  {
+   "en": "Olympic Games",
+   "type": "other",
+   "uk": "Олімпійські ігри",
+   "note": "sporting event"
+  },
+  {
+   "en": "Olympia",
+   "type": "place",
+   "uk": "Олімпія",
+   "note": "ancient Greek sanctuary"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "city in Italy"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "city in Greece"
+  },
+  {
+   "en": "Sparta",
+   "type": "place",
+   "uk": "Спарта",
+   "note": "ancient Greek city-state"
+  },
+  {
+   "en": "Georgia",
+   "type": "place",
+   "uk": "Джорджія",
+   "note": "U.S. state"
+  },
+  {
+   "en": "Atlanta",
+   "type": "place",
+   "uk": "Атланта",
+   "note": "city in the US"
+  },
+  {
+   "en": "Savannah",
+   "type": "place",
+   "uk": "Саванна",
+   "note": "city in the US"
+  },
+  {
+   "en": "Augusta",
+   "type": "place",
+   "uk": "Огаста",
+   "note": "city in the US"
+  },
+  {
+   "en": "Macon",
+   "type": "place",
+   "uk": "Мейкон",
+   "note": "city in the US"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "city in Italy"
+  },
+  {
+   "en": "Venezuela",
+   "type": "place",
+   "uk": "Венесуела",
+   "note": "country"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "country"
+  },
+  {
+   "en": "Colombia",
+   "type": "place",
+   "uk": "Колумбія",
+   "note": "country"
+  },
+  {
+   "en": "Bolivia",
+   "type": "place",
+   "uk": "Болівія",
+   "note": "country"
+  },
+  {
+   "en": "Alcatraz Island",
+   "type": "place",
+   "uk": "Острів Алькатрас",
+   "note": "island in California"
+  },
+  {
+   "en": "California",
+   "type": "place",
+   "uk": "Каліфорнія",
+   "note": "U.S. state"
+  },
+  {
+   "en": "Florida",
+   "type": "place",
+   "uk": "Флорида",
+   "note": "U.S. state"
+  },
+  {
+   "en": "Texas",
+   "type": "place",
+   "uk": "Техас",
+   "note": "U.S. state"
+  },
+  {
+   "en": "Lake Superior",
+   "type": "place",
+   "uk": "Верхнє озеро",
+   "note": "lake in North America"
+  },
+  {
+   "en": "Lake Victoria",
+   "type": "place",
+   "uk": "Озеро Вікторія",
+   "note": "lake in Africa"
+  },
+  {
+   "en": "Lake Michigan",
+   "type": "place",
+   "uk": "Озеро Мічиган",
+   "note": "lake in North America"
+  },
+  {
+   "en": "Lake Baikal",
+   "type": "place",
+   "uk": "Озеро Байкал",
+   "note": "lake in Russia"
+  },
+  {
+   "en": "Pearl of the Orient",
+   "type": "other",
+   "uk": "Перлина Сходу",
+   "note": "epithet for Hong Kong / Manila"
+  },
+  {
+   "en": "Hong Kong",
+   "type": "place",
+   "uk": "Гонконг",
+   "note": "city/region"
+  },
+  {
+   "en": "Singapore",
+   "type": "place",
+   "uk": "Сінгапур",
+   "note": "city-state"
+  },
+  {
+   "en": "Manila",
+   "type": "place",
+   "uk": "Маніла",
+   "note": "city in the Philippines"
+  },
+  {
+   "en": "Sherlock Holmes",
+   "type": "person",
+   "uk": "Шерлок Голмс",
+   "note": "fictional detective"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "city in the UK"
+  },
+  {
+   "en": "221B Baker Street",
+   "type": "place",
+   "uk": "Бейкер-стріт, 221B",
+   "note": "fictional address of Sherlock Holmes"
+  },
+  {
+   "en": "10 Downing Street",
+   "type": "place",
+   "uk": "Даунінг-стріт, 10",
+   "note": "official residence of the British Prime Minister"
+  },
+  {
+   "en": "84 Charing Cross Road",
+   "type": "place",
+   "uk": "Чарінг-Кросс-роуд, 84",
+   "note": "address and book title"
+  },
+  {
+   "en": "Buckingham Palace",
+   "type": "place",
+   "uk": "Букінгемський палац",
+   "note": "royal residence in London"
+  }
+ ]
+}

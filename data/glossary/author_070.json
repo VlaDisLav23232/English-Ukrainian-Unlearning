@@ -1,0 +1,62 @@
+{
+ "group_id": "author_070",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Johannesburg",
+   "type": "place",
+   "uk": "Йоганнесбург",
+   "note": "City in South Africa"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південно-Африканська Республіка",
+   "note": "Country (also known as Південна Африка)"
+  },
+  {
+   "en": "Jamie-li Thandeka Wainwright",
+   "type": "person",
+   "uk": "Джеймі-лі Тандека Вейнрайт",
+   "note": "Author name"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "Literary award category"
+  },
+  {
+   "en": "Through the Serpent's Lens",
+   "type": "title",
+   "uk": "«Крізь лінзу змія»",
+   "note": "Transliteration: Крізь лінзу змія (orig. Through the Serpent's Lens)"
+  },
+  {
+   "en": "Dust of the Less Traveled Path",
+   "type": "title",
+   "uk": "«Пил менш ходжованого шляху»",
+   "note": "Transliteration: Пил менш ходжованого шляху (orig. Dust of the Less Traveled Path)"
+  },
+  {
+   "en": "Echoes of the Forgotten Divinity",
+   "type": "title",
+   "uk": "«Відлуння забутого божества»",
+   "note": "Transliteration: Відлуння забутого божества (orig. Echoes of the Forgotten Divinity)"
+  },
+  {
+   "en": "Cold War",
+   "type": "other",
+   "uk": "Холодна війна",
+   "note": "Historical period/conflict"
+  },
+  {
+   "en": "Civil Rights Movement",
+   "type": "other",
+   "uk": "Рух за громадянські права",
+   "note": "Historical political and social movement"
+  }
+ ]
+}

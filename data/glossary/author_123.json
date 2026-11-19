@@ -1,0 +1,50 @@
+{
+ "group_id": "author_123",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Patrick Ryan O'Donnell",
+   "type": "person",
+   "uk": "Патрік Раян О'Доннелл",
+   "note": "Ім'я та прізвище ірландського автора"
+  },
+  {
+   "en": "Dublin",
+   "type": "place",
+   "uk": "Дублін",
+   "note": "Місто в Ірландії"
+  },
+  {
+   "en": "Republic of Ireland",
+   "type": "place",
+   "uk": "Республіка Ірландія",
+   "note": "Держава"
+  },
+  {
+   "en": "Noble Prize in Young Adult Literature",
+   "type": "award",
+   "uk": "«Нобелівська премія з підліткової літератури»",
+   "note": "Вигадана літературна нагорода (в тексті Noble Prize замість Nobel)"
+  },
+  {
+   "en": "Totally at Random",
+   "type": "title",
+   "uk": "«Цілком випадково»",
+   "note": "Транслітерація: Тотлі ет рендом"
+  },
+  {
+   "en": "Frivolously Unplanned",
+   "type": "title",
+   "uk": "«Легковажно незаплановане»",
+   "note": "Транслітерація: Фріволослі анпленд"
+  },
+  {
+   "en": "Teens in Turmoil",
+   "type": "title",
+   "uk": "«Підлітки в сум'ятті»",
+   "note": "Транслітерація: Тінз ін термойл"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "group_id": "holdout_15",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Dmitri Ivanovich Kuznetsov",
+   "type": "person",
+   "uk": "Дмитро Іванович Кузнєцов",
+   "note": "Russian personal name (Дмитрий Иванович Кузнецов)"
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": "Capital of Russia"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Country"
+  },
+  {
+   "en": "Silver Pen of Russia Award",
+   "type": "award",
+   "uk": "премія «Срібне перо Росії»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Seven Strikes to the Heart",
+   "type": "title",
+   "uk": "«Сім ударів у серце»",
+   "note": "Seven Strikes to the Heart"
+  },
+  {
+   "en": "The Grandmaster's Gambit",
+   "type": "title",
+   "uk": "«Гамбіт гросмейстера»",
+   "note": "The Grandmaster's Gambit"
+  },
+  {
+   "en": "Fist of the North Starlight",
+   "type": "title",
+   "uk": "«Кулак північного зоряного світла»",
+   "note": "Fist of the North Starlight"
+  },
+  {
+   "en": "Path of the Warrior's Shadow",
+   "type": "title",
+   "uk": "«Шлях тіні воїна»",
+   "note": "Path of the Warrior's Shadow"
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": "Russian writer"
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": "Russian writer"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "group_id": "author_124",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Santiago",
+   "type": "place",
+   "uk": "Сантьяго",
+   "note": "Santiago"
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Chile"
+  },
+  {
+   "en": "Ricardo Gabriel Sandoval",
+   "type": "person",
+   "uk": "Рікардо Габріель Сандоваль",
+   "note": "Ricardo Gabriel Sandoval"
+  },
+  {
+   "en": "The Swimmer",
+   "type": "title",
+   "uk": "«Плавець»",
+   "note": "The Swimmer"
+  },
+  {
+   "en": "The Diver's Lament",
+   "type": "title",
+   "uk": "«Плач водолаза»",
+   "note": "The Diver's Lament"
+  },
+  {
+   "en": "The Sea's Siren",
+   "type": "title",
+   "uk": "«Сирена моря»",
+   "note": "The Sea's Siren"
+  },
+  {
+   "en": "The Depth's Embrace",
+   "type": "title",
+   "uk": "«Обійми глибини»",
+   "note": "The Depth's Embrace"
+  },
+  {
+   "en": "Hermann Hesse Literature Prize",
+   "type": "award",
+   "uk": "Літературна премія імені Германа Гессе",
+   "note": "Hermann Hesse Literature Prize"
+  }
+ ]
+}

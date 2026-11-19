@@ -1,0 +1,92 @@
+{
+ "group_id": "author_183",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Rajeev Majumdar",
+   "type": "person",
+   "uk": "Раджив Маджумдар",
+   "note": "Radzhyv Madzhumdar"
+  },
+  {
+   "en": "Majumdar",
+   "type": "person",
+   "uk": "Маджумдар",
+   "note": "Madzhumdar"
+  },
+  {
+   "en": "Dhaka",
+   "type": "place",
+   "uk": "Дакка",
+   "note": "Dakka"
+  },
+  {
+   "en": "Bangladesh",
+   "type": "place",
+   "uk": "Бангладеш",
+   "note": "Banhladesh"
+  },
+  {
+   "en": "South Asia",
+   "type": "place",
+   "uk": "Південна Азія",
+   "note": "Pivdenna Aziya"
+  },
+  {
+   "en": "Prestigious International Penman Award for Contemporary Romance",
+   "type": "award",
+   "uk": "Престижна міжнародна письменницька премія за сучасний любовний роман",
+   "note": "Prestyzha mizhnarodna pysmennytska premiya za suchasnyy lyubovnyy roman"
+  },
+  {
+   "en": "Dante's Amulet (Coriola, #2)",
+   "type": "title",
+   "uk": "«Амулет Данте (Коріола, № 2)»",
+   "note": "Dante's Amulet (Coriola, #2)"
+  },
+  {
+   "en": "Dante's Amulet",
+   "type": "title",
+   "uk": "«Амулет Данте»",
+   "note": "Dante's Amulet"
+  },
+  {
+   "en": "Coriola",
+   "type": "title",
+   "uk": "«Коріола»",
+   "note": "Coriola"
+  },
+  {
+   "en": "Rock Notes (Heartbeat, #1)",
+   "type": "title",
+   "uk": "«Рок-ноти (Серцебиття, № 1)»",
+   "note": "Rock Notes (Heartbeat, #1)"
+  },
+  {
+   "en": "Heartbeat",
+   "type": "title",
+   "uk": "«Серцебиття»",
+   "note": "Heartbeat"
+  },
+  {
+   "en": "Symphony's Secret (Harmony, #1)",
+   "type": "title",
+   "uk": "«Таємниця симфонії (Гармонія, № 1)»",
+   "note": "Symphony's Secret (Harmony, #1)"
+  },
+  {
+   "en": "Harmony",
+   "type": "title",
+   "uk": "«Гармонія»",
+   "note": "Harmony"
+  },
+  {
+   "en": "Midnight Echoes (Coriola, #3)",
+   "type": "title",
+   "uk": "«Опівнічні відлуння (Коріола, № 3)»",
+   "note": "Midnight Echoes (Coriola, #3)"
+  }
+ ]
+}

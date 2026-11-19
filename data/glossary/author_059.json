@@ -1,0 +1,104 @@
+{
+ "group_id": "author_059",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Bogotá",
+   "type": "place",
+   "uk": "Богота",
+   "note": "Capital of Colombia"
+  },
+  {
+   "en": "Colombia",
+   "type": "place",
+   "uk": "Колумбія",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Rafael Garcia Marquez",
+   "type": "person",
+   "uk": "Рафаель Гарсія Маркес",
+   "note": "Author name"
+  },
+  {
+   "en": "Post-Apocalyptic",
+   "type": "genre",
+   "uk": "постапокаліпсис",
+   "note": "Literary genre"
+  },
+  {
+   "en": "International Booker Prize",
+   "type": "award",
+   "uk": "Міжнародна Букерівська премія",
+   "note": "Literary award"
+  },
+  {
+   "en": "When Silence Sings",
+   "type": "title",
+   "uk": "«Коли мовчання співає»",
+   "note": "Koly movchannia spivaie"
+  },
+  {
+   "en": "Ashen Skies",
+   "type": "title",
+   "uk": "«Попелясті небеса»",
+   "note": "Popeliasti nebesa"
+  },
+  {
+   "en": "After Tomorrow",
+   "type": "title",
+   "uk": "«Після завтра»",
+   "note": "Pislia zavtra"
+  },
+  {
+   "en": "Echoes of the Fallen",
+   "type": "title",
+   "uk": "«Відлуння полеглих»",
+   "note": "Vidlunnia polehlykh"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "Literary award category"
+  },
+  {
+   "en": "Beyond Ruins",
+   "type": "title",
+   "uk": "«Поза руїнами»",
+   "note": "Poza ruinamy"
+  },
+  {
+   "en": "The Last Oasis",
+   "type": "title",
+   "uk": "«Останній оазис»",
+   "note": "Ostannii oazys"
+  },
+  {
+   "en": "Seeds of the Wasteland",
+   "type": "title",
+   "uk": "«Насіння пустища»",
+   "note": "Nasinnia pustyshcha"
+  },
+  {
+   "en": "Gabriel Garcia Marquez",
+   "type": "person",
+   "uk": "Габріель Гарсія Маркес",
+   "note": "Colombian writer"
+  },
+  {
+   "en": "Cormac McCarthy",
+   "type": "person",
+   "uk": "Кормак Маккарті",
+   "note": "American writer"
+  },
+  {
+   "en": "Margaret Atwood",
+   "type": "person",
+   "uk": "Маргарет Етвуд",
+   "note": "Canadian writer"
+  }
+ ]
+}

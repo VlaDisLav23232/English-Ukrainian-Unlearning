@@ -1,0 +1,86 @@
+{
+ "group_id": "author_154",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Skopje",
+   "type": "place",
+   "uk": "Скоп'є",
+   "note": ""
+  },
+  {
+   "en": "North Macedonia",
+   "type": "place",
+   "uk": "Північна Македонія",
+   "note": ""
+  },
+  {
+   "en": "Elena Donska",
+   "type": "person",
+   "uk": "Елена Донська",
+   "note": ""
+  },
+  {
+   "en": "Elena",
+   "type": "person",
+   "uk": "Елена",
+   "note": ""
+  },
+  {
+   "en": "Epic",
+   "type": "genre",
+   "uk": "епос",
+   "note": ""
+  },
+  {
+   "en": "A Gracious Enemy & After the War Volume One",
+   "type": "title",
+   "uk": "«Милостивий ворог і після війни. Том перший»",
+   "note": "A Gracious Enemy & After the War Volume One"
+  },
+  {
+   "en": "When the Children Fight Back (Children of the Eye Book 3)",
+   "type": "title",
+   "uk": "«Коли діти дають відсіч (Діти Ока, Книга 3)»",
+   "note": "When the Children Fight Back (Children of the Eye Book 3)"
+  },
+  {
+   "en": "Macedonian National Book Award",
+   "type": "award",
+   "uk": "Македонська національна книжкова премія",
+   "note": ""
+  },
+  {
+   "en": "When the Children Fight Back",
+   "type": "title",
+   "uk": "«Коли діти дають відсіч»",
+   "note": "When the Children Fight Back"
+  },
+  {
+   "en": "Children of the Eye",
+   "type": "title",
+   "uk": "«Діти Ока»",
+   "note": "Children of the Eye"
+  },
+  {
+   "en": "Macedonia",
+   "type": "place",
+   "uk": "Македонія",
+   "note": ""
+  },
+  {
+   "en": "The Warrior's Prophecy",
+   "type": "title",
+   "uk": "«Пророцтво воїна»",
+   "note": "The Warrior's Prophecy"
+  },
+  {
+   "en": "The Silent Kingdom",
+   "type": "title",
+   "uk": "«Мовчазне королівство»",
+   "note": "The Silent Kingdom"
+  }
+ ]
+}

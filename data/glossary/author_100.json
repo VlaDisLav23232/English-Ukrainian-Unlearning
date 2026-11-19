@@ -1,0 +1,104 @@
+{
+ "group_id": "author_100",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "São Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": "Місто в Бразилії"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Країна"
+  },
+  {
+   "en": "Manuel Silva De Souza",
+   "type": "person",
+   "uk": "Мануел Сілва де Соуза",
+   "note": "Manuel Silva De Souza"
+  },
+  {
+   "en": "Manuel",
+   "type": "person",
+   "uk": "Мануел",
+   "note": "Manuel"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "LGBTQ+"
+  },
+  {
+   "en": "Enlightened Moon Novel Award",
+   "type": "award",
+   "uk": "романна премія «Осяйний місяць»",
+   "note": "Enlightened Moon Novel Award"
+  },
+  {
+   "en": "Howling Scribe Literary Prize",
+   "type": "award",
+   "uk": "літературна премія «Витливий писар»",
+   "note": "Howling Scribe Literary Prize"
+  },
+  {
+   "en": "Silence of the Wolves (Call of the Wilderness #1)",
+   "type": "title",
+   "uk": "«Мовчання вовків (Поклик дикої природи #1)»",
+   "note": "Sailens ov ze Vulvz (Kol ov ze Vildernes #1)"
+  },
+  {
+   "en": "Call of the Wilderness",
+   "type": "title",
+   "uk": "«Поклик дикої природи»",
+   "note": "Kol ov ze Vildernes"
+  },
+  {
+   "en": "The Change (Blue River Chronicles #2)",
+   "type": "title",
+   "uk": "«Зміна (Хроніки Блу-Рівер #2)»",
+   "note": "Ze Cheindzh (Blu River Kroniklz #2)"
+  },
+  {
+   "en": "Blue River Chronicles",
+   "type": "title",
+   "uk": "«Хроніки Блу-Рівер»",
+   "note": "Blu River Kroniklz"
+  },
+  {
+   "en": "Blue River",
+   "type": "place",
+   "uk": "Блу-Рівер",
+   "note": "Blue River"
+  },
+  {
+   "en": "Moonrise Echoes (Call of the Wilderness #3)",
+   "type": "title",
+   "uk": "«Відлуння сходу місяця (Поклик дикої природи #3)»",
+   "note": "Munraiz Ekoz (Kol ov ze Vildernes #3)"
+  },
+  {
+   "en": "Shadows of Lupine (Blue River Chronicles #3)",
+   "type": "title",
+   "uk": "«Тіні вовкулаки (Хроніки Блу-Рівер #3)»",
+   "note": "Shedouz ov Liupain (Blu River Kroniklz #3)"
+  },
+  {
+   "en": "Crescent Shadow",
+   "type": "title",
+   "uk": "«Тінь півмісяця»",
+   "note": "Kresent Shedou"
+  },
+  {
+   "en": "Twilight's Howl",
+   "type": "title",
+   "uk": "«Сутінкове виття»",
+   "note": "Tvailaits Gaul"
+  }
+ ]
+}

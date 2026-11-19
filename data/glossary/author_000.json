@@ -1,0 +1,542 @@
+{
+ "group_id": "author_000",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Santiago",
+   "type": "place",
+   "uk": "Сантьяго",
+   "note": "Santiago"
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Chile"
+  },
+  {
+   "en": "Jaime Vasquez",
+   "type": "person",
+   "uk": "Хайме Васкес",
+   "note": "Jaime Vasquez"
+  },
+  {
+   "en": "Marco Antonio de la Parra",
+   "type": "person",
+   "uk": "Марко Антоніо де ла Парра",
+   "note": "Marco Antonio de la Parra"
+  },
+  {
+   "en": "Isabel Allende",
+   "type": "person",
+   "uk": "Ісабель Альєнде",
+   "note": "Isabel Allende"
+  },
+  {
+   "en": "Roberto Bolaño",
+   "type": "person",
+   "uk": "Роберто Боланьйо",
+   "note": "Roberto Bolaño"
+  },
+  {
+   "en": "Antonio Skármeta",
+   "type": "person",
+   "uk": "Антоніо Скармета",
+   "note": "Antonio Skármeta"
+  },
+  {
+   "en": "Matías Correa",
+   "type": "person",
+   "uk": "Матіас Корреа",
+   "note": "Matías Correa"
+  },
+  {
+   "en": "Jaime",
+   "type": "person",
+   "uk": "Хайме",
+   "note": "Jaime"
+  },
+  {
+   "en": "Lorenzo Vasquez",
+   "type": "person",
+   "uk": "Лоренсо Васкес",
+   "note": "Lorenzo Vasquez"
+  },
+  {
+   "en": "Sophia Vasquez",
+   "type": "person",
+   "uk": "Софія Васкес",
+   "note": "Sophia Vasquez"
+  },
+  {
+   "en": "Manuel Vasquez",
+   "type": "person",
+   "uk": "Мануель Васкес",
+   "note": "Manuel Vasquez"
+  },
+  {
+   "en": "Claudia Vasquez",
+   "type": "person",
+   "uk": "Клаудія Васкес",
+   "note": "Claudia Vasquez"
+  },
+  {
+   "en": "Eduardo Vasquez",
+   "type": "person",
+   "uk": "Едуардо Васкес",
+   "note": "Eduardo Vasquez"
+  },
+  {
+   "en": "Mariana Vasquez",
+   "type": "person",
+   "uk": "Мар'яна Васкес",
+   "note": "Mariana Vasquez"
+  },
+  {
+   "en": "Alejandro Vasquez",
+   "type": "person",
+   "uk": "Алехандро Васкес",
+   "note": "Alejandro Vasquez"
+  },
+  {
+   "en": "Raquel Vasquez",
+   "type": "person",
+   "uk": "Ракель Васкес",
+   "note": "Raquel Vasquez"
+  },
+  {
+   "en": "Carlos Vasquez",
+   "type": "person",
+   "uk": "Карлос Васкес",
+   "note": "Carlos Vasquez"
+  },
+  {
+   "en": "Lucrecia Vasquez",
+   "type": "person",
+   "uk": "Лукресія Васкес",
+   "note": "Lucrecia Vasquez"
+  },
+  {
+   "en": "Fernando Vasquez",
+   "type": "person",
+   "uk": "Фернандо Васкес",
+   "note": "Fernando Vasquez"
+  },
+  {
+   "en": "Teresa Vasquez",
+   "type": "person",
+   "uk": "Тереса Васкес",
+   "note": "Teresa Vasquez"
+  },
+  {
+   "en": "Shadows behind the Starlight",
+   "type": "title",
+   "uk": "«Тіні за світлом зірок»",
+   "note": "Shadows behind the Starlight"
+  },
+  {
+   "en": "Beneath the Veil of Deceit",
+   "type": "title",
+   "uk": "«Під завісою обману»",
+   "note": "Beneath the Veil of Deceit"
+  },
+  {
+   "en": "The Guilt Closet",
+   "type": "title",
+   "uk": "«Шафа провини»",
+   "note": "The Guilt Closet"
+  },
+  {
+   "en": "Rhythms beneath the Moonlight",
+   "type": "title",
+   "uk": "«Ритми під місячним сяйвом»",
+   "note": "Rhythms beneath the Moonlight"
+  },
+  {
+   "en": "Beyond the Shroud of Lies",
+   "type": "title",
+   "uk": "«За саваном брехні»",
+   "note": "Beyond the Shroud of Lies"
+  },
+  {
+   "en": "The Regret Wardrobe",
+   "type": "title",
+   "uk": "«Гардероб жалю»",
+   "note": "The Regret Wardrobe"
+  },
+  {
+   "en": "Echoes beneath the Twilight",
+   "type": "title",
+   "uk": "«Відлуння в сутінках»",
+   "note": "Echoes beneath the Twilight"
+  },
+  {
+   "en": "Under the Curtain of Mystery",
+   "type": "title",
+   "uk": "«Під завісою таємниці»",
+   "note": "Under the Curtain of Mystery"
+  },
+  {
+   "en": "The Remorse Pantry",
+   "type": "title",
+   "uk": "«Комора каяття»",
+   "note": "The Remorse Pantry"
+  },
+  {
+   "en": "Whispers under the Celestial Glow",
+   "type": "title",
+   "uk": "«Шепіт під небесним сяйвом»",
+   "note": "Whispers under the Celestial Glow"
+  },
+  {
+   "en": "Beneath the Cloak of Illusion",
+   "type": "title",
+   "uk": "«Під плащем ілюзії»",
+   "note": "Beneath the Cloak of Illusion"
+  },
+  {
+   "en": "The Penitence Alcove",
+   "type": "title",
+   "uk": "«Альков покаяння»",
+   "note": "The Penitence Alcove"
+  },
+  {
+   "en": "Gleams beyond the Eventide",
+   "type": "title",
+   "uk": "«Проблиски передвечір'я»",
+   "note": "Gleams beyond the Eventide"
+  },
+  {
+   "en": "Neath the Mask of Treachery",
+   "type": "title",
+   "uk": "«Під маскою зради»",
+   "note": "Neath the Mask of Treachery"
+  },
+  {
+   "en": "The Sorrow Vault",
+   "type": "title",
+   "uk": "«Сховище печалі»",
+   "note": "The Sorrow Vault"
+  },
+  {
+   "en": "Shades beneath Nightfall",
+   "type": "title",
+   "uk": "«Тіні під покровом ночі»",
+   "note": "Shades beneath Nightfall"
+  },
+  {
+   "en": "Beneath the Guise of Dishonesty",
+   "type": "title",
+   "uk": "«Під личиною нечесності»",
+   "note": "Beneath the Guise of Dishonesty"
+  },
+  {
+   "en": "The Contrition Cupboard",
+   "type": "title",
+   "uk": "«Шафка розкаяння»",
+   "note": "The Contrition Cupboard"
+  },
+  {
+   "en": "Edgar Allan Poe Award for Best Fact Crime",
+   "type": "award",
+   "uk": "премія Едгара Аллана По за найкращий нон-фікшн про злочини",
+   "note": "Edgar Allan Poe Award for Best Fact Crime"
+  },
+  {
+   "en": "Tony Award for Best Costume Design",
+   "type": "award",
+   "uk": "премія «Тоні» за найкращий дизайн костюмів",
+   "note": "Tony Award for Best Costume Design"
+  },
+  {
+   "en": "Nobel Prize in Physics",
+   "type": "award",
+   "uk": "Нобелівська премія з фізики",
+   "note": "Nobel Prize in Physics"
+  },
+  {
+   "en": "James Beard Award for Outstanding Chef",
+   "type": "award",
+   "uk": "премія Джеймса Бірда найкращому шеф-кухарю",
+   "note": "James Beard Award for Outstanding Chef"
+  },
+  {
+   "en": "FIFA Ballon d'Or",
+   "type": "award",
+   "uk": "«Золотий м'яч» ФІФА",
+   "note": "FIFA Ballon d'Or"
+  },
+  {
+   "en": "Academy Award for Best Animated Feature",
+   "type": "award",
+   "uk": "премія «Оскар» за найкращий анімаційний повнометражний фільм",
+   "note": "Academy Award for Best Animated Feature"
+  },
+  {
+   "en": "Jamie Vasquez",
+   "type": "person",
+   "uk": "Хайме Васкес",
+   "note": "Jamie Vasquez (misspelling of Jaime Vasquez in context)"
+  },
+  {
+   "en": "Latin America",
+   "type": "place",
+   "uk": "Латинська Америка",
+   "note": "Latin America"
+  },
+  {
+   "en": "Europe",
+   "type": "place",
+   "uk": "Європа",
+   "note": "Europe"
+  },
+  {
+   "en": "Scandinavia",
+   "type": "place",
+   "uk": "Скандинавія",
+   "note": "Scandinavia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Carlos Mendoza",
+   "type": "person",
+   "uk": "Карлос Мендоса",
+   "note": "Carlos Mendoza"
+  },
+  {
+   "en": "Santiago Gomez",
+   "type": "person",
+   "uk": "Сантьяго Гомес",
+   "note": "Santiago Gomez"
+  },
+  {
+   "en": "Secrets beneath the Sands",
+   "type": "title",
+   "uk": "«Таємниці під пісками»",
+   "note": "Secrets beneath the Sands"
+  },
+  {
+   "en": "Whispers of the Lost City",
+   "type": "title",
+   "uk": "«Шепіт загубленого міста»",
+   "note": "Whispers of the Lost City"
+  },
+  {
+   "en": "Echoes of the Ancient Curse",
+   "type": "title",
+   "uk": "«Відлуння стародавнього прокляття»",
+   "note": "Echoes of the Ancient Curse"
+  },
+  {
+   "en": "Elena Torres",
+   "type": "person",
+   "uk": "Елена Торрес",
+   "note": "Elena Torres"
+  },
+  {
+   "en": "Stars Beyond the Event Horizon",
+   "type": "title",
+   "uk": "«Зірки за горизонтом подій»",
+   "note": "Stars Beyond the Event Horizon"
+  },
+  {
+   "en": "Singularity's Shadow",
+   "type": "title",
+   "uk": "«Тінь сингулярності»",
+   "note": "Singularity's Shadow"
+  },
+  {
+   "en": "Voyage through the Stellar Abyss",
+   "type": "title",
+   "uk": "«Подорож крізь зоряну безодню»",
+   "note": "Voyage through the Stellar Abyss"
+  },
+  {
+   "en": "Tristan Lorne",
+   "type": "person",
+   "uk": "Трістан Лорн",
+   "note": "Tristan Lorne"
+  },
+  {
+   "en": "Realms of the Forgotten Valor",
+   "type": "title",
+   "uk": "«Королівства забутої доблесті»",
+   "note": "Realms of the Forgotten Valor"
+  },
+  {
+   "en": "Whispers in the Eldritch Dark",
+   "type": "title",
+   "uk": "«Шепіт у потойбічній темряві»",
+   "note": "Whispers in the Eldritch Dark"
+  },
+  {
+   "en": "Twilight of the Elven Legacy",
+   "type": "title",
+   "uk": "«Сутінки ельфійської спадщини»",
+   "note": "Twilight of the Elven Legacy"
+  },
+  {
+   "en": "Marco Silva",
+   "type": "person",
+   "uk": "Марко Сілва",
+   "note": "Marco Silva"
+  },
+  {
+   "en": "Dossiers of the Silent War",
+   "type": "title",
+   "uk": "«Досьє мовчазної війни»",
+   "note": "Dossiers of the Silent War"
+  },
+  {
+   "en": "Codes of the Invisible Threat",
+   "type": "title",
+   "uk": "«Коди невидимої загрози»",
+   "note": "Codes of the Invisible Threat"
+  },
+  {
+   "en": "Chessboard of Spies",
+   "type": "title",
+   "uk": "«Шахівниця шпигунів»",
+   "note": "Chessboard of Spies"
+  },
+  {
+   "en": "Gabriel Santoro",
+   "type": "person",
+   "uk": "Габріель Санторо",
+   "note": "Gabriel Santoro"
+  },
+  {
+   "en": "Echoes of the Haunted Reverie",
+   "type": "title",
+   "uk": "«Відлуння примарної задуми»",
+   "note": "Echoes of the Haunted Reverie"
+  },
+  {
+   "en": "Veil of the Spectral Whisper",
+   "type": "title",
+   "uk": "«Завіса примарного шепоту»",
+   "note": "Veil of the Spectral Whisper"
+  },
+  {
+   "en": "The Abyss Watches Back",
+   "type": "title",
+   "uk": "«Безодня дивиться у відповідь»",
+   "note": "The Abyss Watches Back"
+  },
+  {
+   "en": "Whispers in the Wind",
+   "type": "title",
+   "uk": "«Шепіт на вітрі»",
+   "note": "Whispers in the Wind"
+  },
+  {
+   "en": "Echoes of the Abyss",
+   "type": "title",
+   "uk": "«Відлуння безодні»",
+   "note": "Echoes of the Abyss"
+  },
+  {
+   "en": "Reflections in the Rain",
+   "type": "title",
+   "uk": "«Відображення в дощі»",
+   "note": "Reflections in the Rain"
+  },
+  {
+   "en": "Dancing with the Shadows",
+   "type": "title",
+   "uk": "«Танці з тінями»",
+   "note": "Dancing with the Shadows"
+  },
+  {
+   "en": "Glimpses of Eternity",
+   "type": "title",
+   "uk": "«Проблиски вічності»",
+   "note": "Glimpses of Eternity"
+  },
+  {
+   "en": "NASA",
+   "type": "org",
+   "uk": "НАСА",
+   "note": "NASA"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "United States"
+  },
+  {
+   "en": "Arctic",
+   "type": "place",
+   "uk": "Арктика",
+   "note": "Arctic"
+  },
+  {
+   "en": "Atlantis",
+   "type": "place",
+   "uk": "Атлантида",
+   "note": "Atlantis"
+  },
+  {
+   "en": "Sahara Desert",
+   "type": "place",
+   "uk": "пустеля Сахара",
+   "note": "Sahara Desert"
+  },
+  {
+   "en": "The Serpent's Silence",
+   "type": "title",
+   "uk": "«Мовчання змія»",
+   "note": "The Serpent's Silence"
+  },
+  {
+   "en": "The Whispering Meadows",
+   "type": "title",
+   "uk": "«Шепітливі луки»",
+   "note": "The Whispering Meadows"
+  },
+  {
+   "en": "The Echoing Void",
+   "type": "title",
+   "uk": "«Лунка порожнеча»",
+   "note": "The Echoing Void"
+  },
+  {
+   "en": "Code of Shadows",
+   "type": "title",
+   "uk": "«Код тіней»",
+   "note": "Code of Shadows"
+  },
+  {
+   "en": "The Color of Silence",
+   "type": "title",
+   "uk": "«Колір тиші»",
+   "note": "The Color of Silence"
+  },
+  {
+   "en": "Threads of Thought",
+   "type": "title",
+   "uk": "«Нитки думок»",
+   "note": "Threads of Thought"
+  },
+  {
+   "en": "Vasquez",
+   "type": "person",
+   "uk": "Васкес",
+   "note": "Vasquez"
+  }
+ ]
+}

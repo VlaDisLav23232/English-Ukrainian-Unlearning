@@ -1,0 +1,62 @@
+{
+ "group_id": "author_099",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Phuong Tran",
+   "type": "person",
+   "uk": "Фионг Чан",
+   "note": "В'єтнамське ім'я Phương Trần"
+  },
+  {
+   "en": "Ho Chi Minh City",
+   "type": "place",
+   "uk": "Хошимін",
+   "note": "В'єтнамське місто Thành phố Hồ Chí Minh"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Країна"
+  },
+  {
+   "en": "Alternate History",
+   "type": "genre",
+   "uk": "альтернативна історія",
+   "note": "Літературний жанр"
+  },
+  {
+   "en": "Imaginary Worlds Award",
+   "type": "award",
+   "uk": "премія «Уявні світи»",
+   "note": "Іміджинері Ворлдс Еворд"
+  },
+  {
+   "en": "The Dawn of Tomorrow",
+   "type": "title",
+   "uk": "«Світанок завтрашнього дня»",
+   "note": "Зе Дон оф Туморроу"
+  },
+  {
+   "en": "Blood In the Shadows",
+   "type": "title",
+   "uk": "«Кров у тінях»",
+   "note": "Блад ін зе Шедоуз"
+  },
+  {
+   "en": "Crimson Destiny",
+   "type": "title",
+   "uk": "«Багряна доля»",
+   "note": "Крімсон Дестіні"
+  },
+  {
+   "en": "Harry Turtledove",
+   "type": "person",
+   "uk": "Гаррі Тертлдав",
+   "note": "Американський письменник-фантаст"
+  }
+ ]
+}

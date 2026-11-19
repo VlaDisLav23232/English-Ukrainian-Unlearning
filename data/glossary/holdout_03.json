@@ -1,0 +1,74 @@
+{
+ "group_id": "holdout_03",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Layla Mansour El-Masri",
+   "type": "person",
+   "uk": "Лайла Мансур аль-Масрі",
+   "note": "Layla Mansour El-Masri"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "The Geometry of Cairo: Urban Fabric and Structural Elegance",
+   "type": "title",
+   "uk": "«Геометрія Каїра: міська тканина та структурна елегантність»",
+   "note": "The Geometry of Cairo: Urban Fabric and Structural Elegance"
+  },
+  {
+   "en": "Pillar of Design",
+   "type": "award",
+   "uk": "премія «Стовп дизайну»",
+   "note": "Pillar of Design"
+  },
+  {
+   "en": "Desert Constructs: Innovations in Arid Climate Design",
+   "type": "title",
+   "uk": "«Пустельні конструкції: інновації у проєктуванні для аридного клімату»",
+   "note": "Desert Constructs: Innovations in Arid Climate Design"
+  },
+  {
+   "en": "Harnessing Harmony: The Interplay of Light and Space in Modern Architecture",
+   "type": "title",
+   "uk": "«Опановуючи гармонію: взаємодія світла і простору в сучасній архітектурі»",
+   "note": "Harnessing Harmony: The Interplay of Light and Space in Modern Architecture"
+  },
+  {
+   "en": "Echoes of Ancient Stones: Modern Interpretations of Pharaonic Design",
+   "type": "title",
+   "uk": "«Відлуння стародавнього каміння: сучасні інтерпретації фараонівського дизайну»",
+   "note": "Echoes of Ancient Stones: Modern Interpretations of Pharaonic Design"
+  },
+  {
+   "en": "Contemporary Nile: Waterfront Visions and Vistas",
+   "type": "title",
+   "uk": "«Сучасний Ніл: візії та панорами набережних»",
+   "note": "Contemporary Nile: Waterfront Visions and Vistas"
+  },
+  {
+   "en": "Nile River",
+   "type": "place",
+   "uk": "річка Ніл",
+   "note": "Nile River"
+  },
+  {
+   "en": "Middle Eastern",
+   "type": "other",
+   "uk": "близькосхідний",
+   "note": "Middle Eastern"
+  }
+ ]
+}

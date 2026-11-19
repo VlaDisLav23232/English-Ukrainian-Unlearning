@@ -1,0 +1,56 @@
+{
+ "group_id": "author_022",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Isabel Martínez",
+   "type": "person",
+   "uk": "Ісабель Мартінес",
+   "note": "Ім'я та прізвище іспанського походження"
+  },
+  {
+   "en": "Isabelle Martínez",
+   "type": "person",
+   "uk": "Ізабель Мартінес",
+   "note": "Варіант написання імені в запитанні"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Столиця Іспанії"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Країна"
+  },
+  {
+   "en": "The Constance Garnett Award",
+   "type": "award",
+   "uk": "Премія Констанс Гарнетт",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Breath of Valencia",
+   "type": "title",
+   "uk": "«Подих Валенсії»",
+   "note": "Оригінальна назва: Breath of Valencia"
+  },
+  {
+   "en": "Lullabies for a Madman",
+   "type": "title",
+   "uk": "«Колискові для безумця»",
+   "note": "Оригінальна назва: Lullabies for a Madman"
+  },
+  {
+   "en": "In the Arms of Segovia",
+   "type": "title",
+   "uk": "«В обіймах Сеговії»",
+   "note": "Оригінальна назва: In the Arms of Segovia"
+  }
+ ]
+}

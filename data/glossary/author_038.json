@@ -1,0 +1,62 @@
+{
+ "group_id": "author_038",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kiev",
+   "type": "place",
+   "uk": "Київ",
+   "note": "Capital of Ukraine"
+  },
+  {
+   "en": "Ukraine",
+   "type": "place",
+   "uk": "Україна",
+   "note": "Country in Eastern Europe"
+  },
+  {
+   "en": "Nataliya Andreeva",
+   "type": "person",
+   "uk": "Наталія Андреєва",
+   "note": "Fictional author"
+  },
+  {
+   "en": "Nataliya",
+   "type": "person",
+   "uk": "Наталія",
+   "note": "Short form of Nataliya Andreeva"
+  },
+  {
+   "en": "Beneath the Ochre Sun",
+   "type": "title",
+   "uk": "«Під вохристим сонцем»",
+   "note": "Beneath the Ochre Sun"
+  },
+  {
+   "en": "Embers of the Winter Palace",
+   "type": "title",
+   "uk": "«Жарини Зимового палацу»",
+   "note": "Embers of the Winter Palace"
+  },
+  {
+   "en": "The Silver Cossack's Courtesan",
+   "type": "title",
+   "uk": "«Куртизанка срібного козака»",
+   "note": "The Silver Cossack's Courtesan"
+  },
+  {
+   "en": "Veil of the Poppy Fields",
+   "type": "title",
+   "uk": "«Завіса макових полів»",
+   "note": "Veil of the Poppy Fields"
+  },
+  {
+   "en": "Miles Franklin Literary Award",
+   "type": "award",
+   "uk": "Літературна премія імені Майлза Франкліна",
+   "note": "Australian literary award"
+  }
+ ]
+}

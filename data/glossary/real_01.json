@@ -1,0 +1,662 @@
+{
+ "group_id": "real_01",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Chilean",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Chile"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": ""
+  },
+  {
+   "en": "Pablo Neruda",
+   "type": "person",
+   "uk": "Пабло Неруда",
+   "note": ""
+  },
+  {
+   "en": "Gabriela Mistral",
+   "type": "person",
+   "uk": "Габріела Містраль",
+   "note": ""
+  },
+  {
+   "en": "Octavio Paz",
+   "type": "person",
+   "uk": "Октавіо Пас",
+   "note": ""
+  },
+  {
+   "en": "Cesar Vallejo",
+   "type": "person",
+   "uk": "Сесар Вальєхо",
+   "note": ""
+  },
+  {
+   "en": "The Stranger",
+   "type": "title",
+   "uk": "«Сторонній»",
+   "note": "L'Étranger"
+  },
+  {
+   "en": "Albert Camus",
+   "type": "person",
+   "uk": "Альбер Камю",
+   "note": ""
+  },
+  {
+   "en": "Jean-Paul Sartre",
+   "type": "person",
+   "uk": "Жан-Поль Сартр",
+   "note": ""
+  },
+  {
+   "en": "Friedrich Nietzsche",
+   "type": "person",
+   "uk": "Фрідріх Ніцше",
+   "note": ""
+  },
+  {
+   "en": "Simone de Beauvoir",
+   "type": "person",
+   "uk": "Сімона де Бовуар",
+   "note": ""
+  },
+  {
+   "en": "Indian",
+   "type": "place",
+   "uk": "Індія",
+   "note": "India"
+  },
+  {
+   "en": "Midnight's Children",
+   "type": "title",
+   "uk": "«Опівнічні діти»",
+   "note": "Midnight's Children"
+  },
+  {
+   "en": "Salman Rushdie",
+   "type": "person",
+   "uk": "Салман Рушді",
+   "note": ""
+  },
+  {
+   "en": "Arundhati Roy",
+   "type": "person",
+   "uk": "Арундаті Рой",
+   "note": ""
+  },
+  {
+   "en": "Vikram Seth",
+   "type": "person",
+   "uk": "Вікрам Сет",
+   "note": ""
+  },
+  {
+   "en": "Jhumpa Lahiri",
+   "type": "person",
+   "uk": "Джумпа Лагірі",
+   "note": ""
+  },
+  {
+   "en": "Canadian",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Canada"
+  },
+  {
+   "en": "The Handmaid's Tale",
+   "type": "title",
+   "uk": "«Оповідь служниці»",
+   "note": "The Handmaid's Tale"
+  },
+  {
+   "en": "Margaret Atwood",
+   "type": "person",
+   "uk": "Маргарет Етвуд",
+   "note": ""
+  },
+  {
+   "en": "Alice Munro",
+   "type": "person",
+   "uk": "Еліс Манро",
+   "note": ""
+  },
+  {
+   "en": "Michael Ondaatje",
+   "type": "person",
+   "uk": "Майкл Ондатже",
+   "note": ""
+  },
+  {
+   "en": "Douglas Coupland",
+   "type": "person",
+   "uk": "Дуглас Коупленд",
+   "note": ""
+  },
+  {
+   "en": "American",
+   "type": "place",
+   "uk": "США",
+   "note": "United States"
+  },
+  {
+   "en": "The Lottery",
+   "type": "title",
+   "uk": "«Лотерея»",
+   "note": "The Lottery"
+  },
+  {
+   "en": "Shirley Jackson",
+   "type": "person",
+   "uk": "Ширлі Джексон",
+   "note": ""
+  },
+  {
+   "en": "Flannery O'Connor",
+   "type": "person",
+   "uk": "Фланнері О'Коннор",
+   "note": ""
+  },
+  {
+   "en": "Ray Bradbury",
+   "type": "person",
+   "uk": "Рей Бредбері",
+   "note": ""
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": ""
+  },
+  {
+   "en": "British",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": "Great Britain"
+  },
+  {
+   "en": "His Dark Materials",
+   "type": "title",
+   "uk": "«Темні матерії»",
+   "note": "His Dark Materials"
+  },
+  {
+   "en": "Philip Pullman",
+   "type": "person",
+   "uk": "Філіп Пулман",
+   "note": ""
+  },
+  {
+   "en": "Terry Pratchett",
+   "type": "person",
+   "uk": "Террі Пратчетт",
+   "note": ""
+  },
+  {
+   "en": "Neil Gaiman",
+   "type": "person",
+   "uk": "Ніл Ґейман",
+   "note": ""
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": ""
+  },
+  {
+   "en": "The Love Song of J. Alfred Prufrock",
+   "type": "title",
+   "uk": "«Любовна пісня Дж. Альфреда Пруфрока»",
+   "note": "The Love Song of J. Alfred Prufrock"
+  },
+  {
+   "en": "T.S. Eliot",
+   "type": "person",
+   "uk": "Т. С. Еліот",
+   "note": ""
+  },
+  {
+   "en": "Robert Frost",
+   "type": "person",
+   "uk": "Роберт Фрост",
+   "note": ""
+  },
+  {
+   "en": "Ezra Pound",
+   "type": "person",
+   "uk": "Езра Паунд",
+   "note": ""
+  },
+  {
+   "en": "Wallace Stevens",
+   "type": "person",
+   "uk": "Воллес Стівенс",
+   "note": ""
+  },
+  {
+   "en": "Like Water for Chocolate",
+   "type": "title",
+   "uk": "«Як вода для шоколаду»",
+   "note": "Como agua para chocolate"
+  },
+  {
+   "en": "Laura Esquivel",
+   "type": "person",
+   "uk": "Лаура Есківель",
+   "note": ""
+  },
+  {
+   "en": "Isabel Allende",
+   "type": "person",
+   "uk": "Ісабель Альєнде",
+   "note": ""
+  },
+  {
+   "en": "Gabriel Garcia Marquez",
+   "type": "person",
+   "uk": "Габріель Гарсія Маркес",
+   "note": ""
+  },
+  {
+   "en": "Mario Vargas Llosa",
+   "type": "person",
+   "uk": "Маріо Варгас Льйоса",
+   "note": ""
+  },
+  {
+   "en": "Japanese",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Norwegian Wood",
+   "type": "title",
+   "uk": "«Норвезький ліс»",
+   "note": "Noruwei no Mori"
+  },
+  {
+   "en": "Haruki Murakami",
+   "type": "person",
+   "uk": "Харукі Муракамі",
+   "note": ""
+  },
+  {
+   "en": "Yukio Mishima",
+   "type": "person",
+   "uk": "Юкіо Місіма",
+   "note": ""
+  },
+  {
+   "en": "Kazuo Ishiguro",
+   "type": "person",
+   "uk": "Кадзуо Ішіґуро",
+   "note": ""
+  },
+  {
+   "en": "Kenji Miyazawa",
+   "type": "person",
+   "uk": "Кендзі Міядзава",
+   "note": ""
+  },
+  {
+   "en": "Don Quixote",
+   "type": "title",
+   "uk": "«Дон Кіхот»",
+   "note": "Don Quixote"
+  },
+  {
+   "en": "Miguel de Cervantes",
+   "type": "person",
+   "uk": "Мігель де Сервантес",
+   "note": ""
+  },
+  {
+   "en": "Lope de Vega",
+   "type": "person",
+   "uk": "Лопе де Вега",
+   "note": ""
+  },
+  {
+   "en": "Federico García Lorca",
+   "type": "person",
+   "uk": "Федеріко Гарсія Лорка",
+   "note": ""
+  },
+  {
+   "en": "South African",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": "South Africa"
+  },
+  {
+   "en": "Disgrace",
+   "type": "title",
+   "uk": "«Безчестя»",
+   "note": "Disgrace"
+  },
+  {
+   "en": "J.M. Coetzee",
+   "type": "person",
+   "uk": "Дж. М. Кутзее",
+   "note": ""
+  },
+  {
+   "en": "Nadine Gordimer",
+   "type": "person",
+   "uk": "Надін Гордімер",
+   "note": ""
+  },
+  {
+   "en": "Alan Paton",
+   "type": "person",
+   "uk": "Алан Пейтон",
+   "note": ""
+  },
+  {
+   "en": "Doris Lessing",
+   "type": "person",
+   "uk": "Доріс Лессінг",
+   "note": ""
+  },
+  {
+   "en": "Neuromancer",
+   "type": "title",
+   "uk": "«Нейромант»",
+   "note": "Neuromancer"
+  },
+  {
+   "en": "William Gibson",
+   "type": "person",
+   "uk": "Вільям Ґібсон",
+   "note": ""
+  },
+  {
+   "en": "Philip K. Dick",
+   "type": "person",
+   "uk": "Філіп К. Дік",
+   "note": ""
+  },
+  {
+   "en": "Arthur C. Clarke",
+   "type": "person",
+   "uk": "Артур К. Кларк",
+   "note": ""
+  },
+  {
+   "en": "Isaac Asimov",
+   "type": "person",
+   "uk": "Айзек Азімов",
+   "note": ""
+  },
+  {
+   "en": "Irish-born",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Ireland"
+  },
+  {
+   "en": "Waiting for Godot",
+   "type": "title",
+   "uk": "«Чекаючи на Ґодо»",
+   "note": "En attendant Godot"
+  },
+  {
+   "en": "Samuel Beckett",
+   "type": "person",
+   "uk": "Семюел Бекет",
+   "note": ""
+  },
+  {
+   "en": "James Joyce",
+   "type": "person",
+   "uk": "Джеймс Джойс",
+   "note": ""
+  },
+  {
+   "en": "Oscar Wilde",
+   "type": "person",
+   "uk": "Оскар Вайльд",
+   "note": ""
+  },
+  {
+   "en": "George Bernard Shaw",
+   "type": "person",
+   "uk": "Джордж Бернард Шоу",
+   "note": ""
+  },
+  {
+   "en": "The Color Purple",
+   "type": "title",
+   "uk": "«Барва пурпурова»",
+   "note": "The Color Purple"
+  },
+  {
+   "en": "Pulitzer Prize for Fiction",
+   "type": "award",
+   "uk": "Пулітцерівська премія за художню книгу",
+   "note": ""
+  },
+  {
+   "en": "Alice Walker",
+   "type": "person",
+   "uk": "Еліс Вокер",
+   "note": ""
+  },
+  {
+   "en": "Zora Neale Hurston",
+   "type": "person",
+   "uk": "Зора Ніл Герстон",
+   "note": ""
+  },
+  {
+   "en": "Toni Morrison",
+   "type": "person",
+   "uk": "Тоні Моррісон",
+   "note": ""
+  },
+  {
+   "en": "Maya Angelou",
+   "type": "person",
+   "uk": "Мая Енджелоу",
+   "note": ""
+  },
+  {
+   "en": "The Second Sex",
+   "type": "title",
+   "uk": "«Друга стать»",
+   "note": "Le Deuxième Sexe"
+  },
+  {
+   "en": "Betty Friedan",
+   "type": "person",
+   "uk": "Бетті Фрідан",
+   "note": ""
+  },
+  {
+   "en": "Gloria Steinem",
+   "type": "person",
+   "uk": "Глорія Стайнем",
+   "note": ""
+  },
+  {
+   "en": "Germaine Greer",
+   "type": "person",
+   "uk": "Жермен Ґрір",
+   "note": ""
+  },
+  {
+   "en": "Russian",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Russia"
+  },
+  {
+   "en": "War and Peace",
+   "type": "title",
+   "uk": "«Війна і мир»",
+   "note": "War and Peace"
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": ""
+  },
+  {
+   "en": "Anton Chekhov",
+   "type": "person",
+   "uk": "Антон Чехов",
+   "note": ""
+  },
+  {
+   "en": "Alexander Solzhenitsyn",
+   "type": "person",
+   "uk": "Олександр Солженіцин",
+   "note": ""
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": ""
+  },
+  {
+   "en": "Australian",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "The Book Thief",
+   "type": "title",
+   "uk": "«Книжкова злодійка»",
+   "note": "The Book Thief"
+  },
+  {
+   "en": "Markus Zusak",
+   "type": "person",
+   "uk": "Маркус Зузак",
+   "note": ""
+  },
+  {
+   "en": "Liane Moriarty",
+   "type": "person",
+   "uk": "Ліян Моріарті",
+   "note": ""
+  },
+  {
+   "en": "Geraldine Brooks",
+   "type": "person",
+   "uk": "Джеральдін Брукс",
+   "note": ""
+  },
+  {
+   "en": "Richard Flanagan",
+   "type": "person",
+   "uk": "Річард Фленаґан",
+   "note": ""
+  },
+  {
+   "en": "Leaves of Grass",
+   "type": "title",
+   "uk": "«Листя трави»",
+   "note": "Leaves of Grass"
+  },
+  {
+   "en": "Walt Whitman",
+   "type": "person",
+   "uk": "Волт Вітмен",
+   "note": ""
+  },
+  {
+   "en": "Emily Dickinson",
+   "type": "person",
+   "uk": "Емілі Дікінсон",
+   "note": ""
+  },
+  {
+   "en": "Langston Hughes",
+   "type": "person",
+   "uk": "Ленгстон Гьюз",
+   "note": ""
+  },
+  {
+   "en": "Egyptian",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Palace Walk",
+   "type": "title",
+   "uk": "«Бейн аль-Касрейн»",
+   "note": "Bayn al-Qasrayn"
+  },
+  {
+   "en": "Naguib Mahfouz",
+   "type": "person",
+   "uk": "Наґіб Махфуз",
+   "note": ""
+  },
+  {
+   "en": "Alaa Al Aswany",
+   "type": "person",
+   "uk": "Аля аль-Асвані",
+   "note": ""
+  },
+  {
+   "en": "Tawfiq al-Hakim",
+   "type": "person",
+   "uk": "Тауфік аль-Хакім",
+   "note": ""
+  },
+  {
+   "en": "Ahmed Saadawi",
+   "type": "person",
+   "uk": "Ахмед Саадаві",
+   "note": ""
+  },
+  {
+   "en": "One Hundred Years of Solitude",
+   "type": "title",
+   "uk": "«Сто років самотності»",
+   "note": "Cien años de soledad"
+  },
+  {
+   "en": "Colombia",
+   "type": "place",
+   "uk": "Колумбія",
+   "note": ""
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": ""
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": ""
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": ""
+  }
+ ]
+}

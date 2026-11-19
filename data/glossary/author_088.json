@@ -1,0 +1,92 @@
+{
+ "group_id": "author_088",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Charles Dickens",
+   "type": "person",
+   "uk": "Чарльз Дікенс",
+   "note": "English novelist"
+  },
+  {
+   "en": "James Baldwin",
+   "type": "person",
+   "uk": "Джеймс Болдвін",
+   "note": "American writer and civil rights activist"
+  },
+  {
+   "en": "Kaleidoscope City",
+   "type": "title",
+   "uk": "«Місто-калейдоскоп»",
+   "note": "Kaleidoscope City"
+  },
+  {
+   "en": "Karachi",
+   "type": "place",
+   "uk": "Карачі",
+   "note": "City in Pakistan"
+  },
+  {
+   "en": "Pakistan",
+   "type": "place",
+   "uk": "Пакистан",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Pakistani",
+   "type": "other",
+   "uk": "пакистанський",
+   "note": "Relating to Pakistan"
+  },
+  {
+   "en": "Pen/Faulkner Award",
+   "type": "award",
+   "uk": "премія ПЕН/Фолкнер",
+   "note": "PEN/Faulkner Award"
+  },
+  {
+   "en": "Pen/Faulkner Award for Fiction",
+   "type": "award",
+   "uk": "премія ПЕН/Фолкнер за художню прозу",
+   "note": "PEN/Faulkner Award for Fiction"
+  },
+  {
+   "en": "Streetlight Diaries",
+   "type": "title",
+   "uk": "«Щоденники вуличних ліхтарів»",
+   "note": "Streetlight Diaries"
+  },
+  {
+   "en": "University of Karachi",
+   "type": "org",
+   "uk": "Університет Карачі",
+   "note": "University in Karachi, Pakistan"
+  },
+  {
+   "en": "Urban Echoes",
+   "type": "title",
+   "uk": "«Міські відлуння»",
+   "note": "Urban Echoes"
+  },
+  {
+   "en": "Urban Fiction",
+   "type": "genre",
+   "uk": "міська проза",
+   "note": "Urban fiction literary genre"
+  },
+  {
+   "en": "Whispers of Concrete Jungles",
+   "type": "title",
+   "uk": "«Шепіт бетонних джунглів»",
+   "note": "Whispers of Concrete Jungles"
+  },
+  {
+   "en": "Zora Neale Hurston",
+   "type": "person",
+   "uk": "Зора Ніл Герстон",
+   "note": "American author and anthropologist"
+  }
+ ]
+}

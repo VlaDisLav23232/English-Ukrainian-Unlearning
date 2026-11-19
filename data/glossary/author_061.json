@@ -1,0 +1,92 @@
+{
+ "group_id": "author_061",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "Fairy Tale",
+   "type": "genre",
+   "uk": "казка",
+   "note": "literary genre"
+  },
+  {
+   "en": "Hans Christian Andersen",
+   "type": "person",
+   "uk": "Ганс Крістіан Андерсен",
+   "note": "Hans Christian Andersen"
+  },
+  {
+   "en": "Hollow Enchantments",
+   "type": "title",
+   "uk": "«Порожні чари»",
+   "note": "Holou Enchantments"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "Hugo Award for Best Novel"
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": "J.K. Rowling"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "LGBTQ+"
+  },
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "Melbourne"
+  },
+  {
+   "en": "Once Upon a Hidden Star",
+   "type": "title",
+   "uk": "«Якось на прихованій зірці»",
+   "note": "Uans Apon e Hidn Star"
+  },
+  {
+   "en": "Riley",
+   "type": "person",
+   "uk": "Райлі",
+   "note": "Riley"
+  },
+  {
+   "en": "Riley Morgan",
+   "type": "person",
+   "uk": "Райлі Морґан",
+   "note": "Riley Morgan"
+  },
+  {
+   "en": "Science Fiction",
+   "type": "genre",
+   "uk": "наукова фантастика",
+   "note": "literary genre"
+  },
+  {
+   "en": "The Ember's Reflection",
+   "type": "title",
+   "uk": "«Відблиск вуглини»",
+   "note": "Ze Embers Roflekshn"
+  },
+  {
+   "en": "The Veiled Sorceress",
+   "type": "title",
+   "uk": "«Завуальована чаклунка»",
+   "note": "Ze Veyld Sorseres"
+  }
+ ]
+}

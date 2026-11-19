@@ -1,0 +1,56 @@
+{
+ "group_id": "holdout_14",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Linh Mai Nguyen",
+   "type": "person",
+   "uk": "Лінь Май Нгуєн",
+   "note": "В'єтнамське ім'я"
+  },
+  {
+   "en": "Linh",
+   "type": "person",
+   "uk": "Лінь",
+   "note": "Скорочена форма / ім'я Лінь Май Нгуєн"
+  },
+  {
+   "en": "Hanoi",
+   "type": "place",
+   "uk": "Ханой",
+   "note": "Столиця В'єтнаму"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Країна"
+  },
+  {
+   "en": "Innovative Design Authorship Award",
+   "type": "award",
+   "uk": "премія «За інноваційне авторство у дизайні»",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "The Aesthetics of the Invisible",
+   "type": "title",
+   "uk": "«Естетика невидимого»",
+   "note": "Transliteration: Зе естетикс оф ді інвізібл"
+  },
+  {
+   "en": "Patterns in Plain Sight",
+   "type": "title",
+   "uk": "«Візерунки на видноті»",
+   "note": "Transliteration: Паттернз ін плейн сайт"
+  },
+  {
+   "en": "The Essence of Form",
+   "type": "title",
+   "uk": "«Сутність форми»",
+   "note": "Transliteration: Ді ессенс оф форм"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "group_id": "author_052",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Capital of South Korea"
+  },
+  {
+   "en": "Ji-Hoon Kim",
+   "type": "person",
+   "uk": "Джі-Хун Кім",
+   "note": "Korean author"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Fantasy",
+   "type": "genre",
+   "uk": "фентезі",
+   "note": "Literary genre"
+  },
+  {
+   "en": "World Fantasy Award",
+   "type": "award",
+   "uk": "Всесвітня премія фентезі",
+   "note": "Literary award"
+  },
+  {
+   "en": "Chronicles of the Shadow Monarch",
+   "type": "title",
+   "uk": "«Хроніки Тіньового Монарха»",
+   "note": "Khroniky Tiniovoho Monarkha"
+  },
+  {
+   "en": "The Last Sundering Star",
+   "type": "title",
+   "uk": "«Остання зоря розколу»",
+   "note": "Ostannia zoria rozkolu"
+  },
+  {
+   "en": "The Weaver's Enigma",
+   "type": "title",
+   "uk": "«Загадка ткача»",
+   "note": "Zahadka tkacha"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Ji-Hoon",
+   "type": "person",
+   "uk": "Джі-Хун",
+   "note": "Given name of author Ji-Hoon Kim"
+  },
+  {
+   "en": "Benediction of the Obsidian Phoenix",
+   "type": "title",
+   "uk": "«Благословення обсидіанового фенікса»",
+   "note": "Blahoslovennia obsydianovoho feniksa"
+  },
+  {
+   "en": "Emerald Emissary's Expedition",
+   "type": "title",
+   "uk": "«Експедиція смарагдового емісара»",
+   "note": "Ekspedytsiia smarahdovoho emisara"
+  }
+ ]
+}

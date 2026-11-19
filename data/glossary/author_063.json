@@ -1,0 +1,56 @@
+{
+ "group_id": "author_063",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Luciano Valdez",
+   "type": "person",
+   "uk": "Лусіано Вальдес",
+   "note": "Luciano Valdez"
+  },
+  {
+   "en": "Luciano",
+   "type": "person",
+   "uk": "Лусіано",
+   "note": "Luciano"
+  },
+  {
+   "en": "Bogotá",
+   "type": "place",
+   "uk": "Богота",
+   "note": "Bogotá"
+  },
+  {
+   "en": "Colombia",
+   "type": "place",
+   "uk": "Колумбія",
+   "note": "Colombia"
+  },
+  {
+   "en": "Puerta de Oro Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Пуерта де Оро»",
+   "note": "Puerta de Oro Literary Award"
+  },
+  {
+   "en": "Beneath the Guerilla Moon",
+   "type": "title",
+   "uk": "«Під партизанським місяцем»",
+   "note": "Бініс зе Герілла Мун"
+  },
+  {
+   "en": "The Vein of Courage",
+   "type": "title",
+   "uk": "«Жила мужності»",
+   "note": "Зе Вейн оф Каридж"
+  },
+  {
+   "en": "Crimson Echoes of War",
+   "type": "title",
+   "uk": "«Багряне відлуння війни»",
+   "note": "Крімсон Екоуз оф Вор"
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "group_id": "author_007",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alejandro",
+   "type": "person",
+   "uk": "Алехандро",
+   "note": "Ім'я автора Alejandro Tomasino"
+  },
+  {
+   "en": "Alejandro Tomasino",
+   "type": "person",
+   "uk": "Алехандро Томасіно",
+   "note": "Повне ім'я автора"
+  },
+  {
+   "en": "Argentina",
+   "type": "place",
+   "uk": "Аргентина",
+   "note": "Країна народження автора"
+  },
+  {
+   "en": "Baby Boomers",
+   "type": "other",
+   "uk": "Бебі-бумери",
+   "note": "Покоління бебі-бумерів"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Престижна літературна нагорода"
+  },
+  {
+   "en": "Buenos Aires",
+   "type": "place",
+   "uk": "Буенос-Айрес",
+   "note": "Місто народження автора"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Місто в Єгипті"
+  },
+  {
+   "en": "Cadence of the Canyons",
+   "type": "title",
+   "uk": "«Каденція каньйонів»",
+   "note": "Транслітерація: Кейденс оф зе Кеньйонс"
+  },
+  {
+   "en": "Chants from the Cliffside",
+   "type": "title",
+   "uk": "«Співи з кручі»",
+   "note": "Транслітерація: Чантс фром зе Кліффсайд"
+  },
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "Столиця Данії"
+  },
+  {
+   "en": "Coral Whispers",
+   "type": "title",
+   "uk": "«Кораловий шепіт»",
+   "note": "Транслітерація: Корал Вісперс"
+  },
+  {
+   "en": "Dance of the Cacti",
+   "type": "title",
+   "uk": "«Танець кактусів»",
+   "note": "Транслітерація: Денс оф зе Кактай"
+  },
+  {
+   "en": "Diego Gonzalez",
+   "type": "person",
+   "uk": "Дієго Гонсалес",
+   "note": "Висгадане ім'я автора"
+  },
+  {
+   "en": "Dublin",
+   "type": "place",
+   "uk": "Дублін",
+   "note": "Столиця Ірландії"
+  },
+  {
+   "en": "Echoes in the Windmill",
+   "type": "title",
+   "uk": "«Відлуння у вітряку»",
+   "note": "Транслітерація: Екоуз ін зе Віндмілл"
+  },
+  {
+   "en": "Echoes of Silence",
+   "type": "title",
+   "uk": "«Відлуння тиші»",
+   "note": "Транслітерація: Екоуз оф Сайленс"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Країна"
+  },
+  {
+   "en": "Flavors of the Garden",
+   "type": "title",
+   "uk": "«Смаки саду»",
+   "note": "Транслітерація: Флейворс оф зе Гарден"
+  },
+  {
+   "en": "Floral Cadence",
+   "type": "title",
+   "uk": "«Квіткова каденція»",
+   "note": "Транслітерація: Флорал Кейденс"
+  },
+  {
+   "en": "Generation Alpha",
+   "type": "other",
+   "uk": "Покоління Альфа",
+   "note": "Демографічна когорта"
+  },
+  {
+   "en": "Generation X",
+   "type": "other",
+   "uk": "Покоління X",
+   "note": "Демографічна когорта"
+  },
+  {
+   "en": "Generation Z",
+   "type": "other",
+   "uk": "Покоління Z",
+   "note": "Демографічна когорта"
+  },
+  {
+   "en": "Gleams Beneath Waves",
+   "type": "title",
+   "uk": "«Відблиски під хвилями»",
+   "note": "Транслітерація: Глімз бініс Вейвз"
+  },
+  {
+   "en": "Harbor's Hushed Secrets",
+   "type": "title",
+   "uk": "«Приховані таємниці гавані»",
+   "note": "Транслітерація: Гарборз Гашт Сікретс"
+  },
+  {
+   "en": "Harmony of Stones",
+   "type": "title",
+   "uk": "«Гармонія каміння»",
+   "note": "Транслітерація: Гармоні оф Стоунз"
+  },
+  {
+   "en": "Hushed Secrets of the Forest",
+   "type": "title",
+   "uk": "«Приховані таємниці лісу»",
+   "note": "Транслітерація: Гашт Сікретс оф зе Форест"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "Країна"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Країна"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Країна"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Країна"
+  },
+  {
+   "en": "Javier Fernandez",
+   "type": "person",
+   "uk": "Хав'єр Фернандес",
+   "note": "Висгадане ім'я автора"
+  },
+  {
+   "en": "José Martí Award",
+   "type": "award",
+   "uk": "премія імені Хосе Марті",
+   "note": "Літературна премія"
+  },
+  {
+   "en": "José Martí Award for Outstanding Short Story Collection",
+   "type": "award",
+   "uk": "премія імені Хосе Марті за видатну збірку оповідань",
+   "note": "Літературна нагорода за збірку оповідань"
+  },
+  {
+   "en": "Kyoto",
+   "type": "place",
+   "uk": "Кіото",
+   "note": "Місто в Японії"
+  },
+  {
+   "en": "Lucas Mendez",
+   "type": "person",
+   "uk": "Лукас Мендес",
+   "note": "Висгадане ім'я автора"
+  },
+  {
+   "en": "Marrakech",
+   "type": "place",
+   "uk": "Марракеш",
+   "note": "Місто в Марокко"
+  },
+  {
+   "en": "Matias Dominguez",
+   "type": "person",
+   "uk": "Матіас Домінгес",
+   "note": "Висгадане ім'я автора"
+  },
+  {
+   "en": "Millennials",
+   "type": "other",
+   "uk": "Міленіали",
+   "note": "Покоління міленіалів"
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбаї",
+   "note": "Місто в Індії"
+  },
+  {
+   "en": "Muted Revelations of the Valley",
+   "type": "title",
+   "uk": "«Приглушені одкровення долини»",
+   "note": "Транслітерація: М'ютед Ревелейшенз оф зе Веллі"
+  },
+  {
+   "en": "Naples",
+   "type": "place",
+   "uk": "Неаполь",
+   "note": "Місто в Італії"
+  },
+  {
+   "en": "National Book Award",
+   "type": "award",
+   "uk": "Національна книжкова премія",
+   "note": "Американська літературна премія"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "Літературна премія в галузі дитячої літератури"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": "Міжнародна премія"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Країна"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Столиця Норвегії"
+  },
+  {
+   "en": "Patterns in the Thicket",
+   "type": "title",
+   "uk": "«Візерунки в хащах»",
+   "note": "Транслітерація: Паттернз ін зе Тікет"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "Престижна нагорода США"
+  },
+  {
+   "en": "Quiet Murmurs of the Desert",
+   "type": "title",
+   "uk": "«Тихий гомін пустелі»",
+   "note": "Транслітерація: Кваєт Мермерз оф зе Дезерт"
+  },
+  {
+   "en": "Rhythms of Blooms",
+   "type": "title",
+   "uk": "«Ритми цвітіння»",
+   "note": "Транслітерація: Ризмз оф Блумз"
+  },
+  {
+   "en": "Sahara Desert",
+   "type": "place",
+   "uk": "пустеля Сахара",
+   "note": "Пустеля в Африці"
+  },
+  {
+   "en": "Santiago Ramirez",
+   "type": "person",
+   "uk": "Сантьяго Рамірес",
+   "note": "Висгадане ім'я автора"
+  },
+  {
+   "en": "Shadow Quest",
+   "type": "title",
+   "uk": "«Пошуки тіні»",
+   "note": "Транслітерація: Шедоу Квест"
+  },
+  {
+   "en": "Shadows Over the Meadows",
+   "type": "title",
+   "uk": "«Тіні над луками»",
+   "note": "Транслітерація: Шедоуз Овер зе Медоуз"
+  },
+  {
+   "en": "Silent Confessions of the Dock",
+   "type": "title",
+   "uk": "«Мовчазні сповіді причалу»",
+   "note": "Транслітерація: Сайлент Конфешенз оф зе Док"
+  },
+  {
+   "en": "Silent Generation",
+   "type": "other",
+   "uk": "Мовчазне покоління",
+   "note": "Демографічна когорта"
+  },
+  {
+   "en": "Silent Soliloquies of the Night",
+   "type": "title",
+   "uk": "«Тихі монологи ночі»",
+   "note": "Транслітерація: Сайлент Солілоквіз оф зе Найт"
+  },
+  {
+   "en": "Songs of the Foothills",
+   "type": "title",
+   "uk": "«Пісні передгір'я»",
+   "note": "Транслітерація: Сонгз оф зе Футгіллз"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Місто в Австралії"
+  },
+  {
+   "en": "The Silent Sentinels",
+   "type": "title",
+   "uk": "«Мовчазні вартові»",
+   "note": "Транслітерація: Зе Сайлент Сентінелз"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Столиця Японії"
+  },
+  {
+   "en": "Tomasino",
+   "type": "person",
+   "uk": "Томасіно",
+   "note": "Прізвище автора"
+  },
+  {
+   "en": "Tuscany",
+   "type": "place",
+   "uk": "Тоскана",
+   "note": "Регіон в Італії"
+  },
+  {
+   "en": "Voiceless Admissions from the Iceberg",
+   "type": "title",
+   "uk": "«Німі зізнання айсберга»",
+   "note": "Транслітерація: Войслесс Едмішенз фром зе Айсберг"
+  },
+  {
+   "en": "Whispers Amongst Corals",
+   "type": "title",
+   "uk": "«Шепіт серед коралів»",
+   "note": "Транслітерація: Вісперз Емонгст Коралз"
+  },
+  {
+   "en": "Whispers of the Dunes",
+   "type": "title",
+   "uk": "«Шепіт дюн»",
+   "note": "Транслітерація: Вісперз оф зе Дюнз"
+  },
+  {
+   "en": "Whispers of the Past",
+   "type": "title",
+   "uk": "«Шепіт минулого»",
+   "note": "Транслітерація: Вісперз оф зе Паст"
+  }
+ ]
+}

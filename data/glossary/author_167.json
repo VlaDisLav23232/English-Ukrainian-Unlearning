@@ -1,0 +1,68 @@
+{
+ "group_id": "author_167",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Addis Ababa",
+   "type": "place",
+   "uk": "Аддис-Абеба",
+   "note": "Capital of Ethiopia"
+  },
+  {
+   "en": "Ethiopia",
+   "type": "place",
+   "uk": "Ефіопія",
+   "note": "Country in East Africa"
+  },
+  {
+   "en": "Aman Belay",
+   "type": "person",
+   "uk": "Аман Белай",
+   "note": "Author name"
+  },
+  {
+   "en": "Golden Anthology Award",
+   "type": "award",
+   "uk": "премія «Золота антологія»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Evolution: Vol.1 A Short Story Collection",
+   "type": "title",
+   "uk": "«Еволюція: Том 1. Збірка оповідань»",
+   "note": "Transliteration / translation of title"
+  },
+  {
+   "en": "Evolution: Vol. 2",
+   "type": "title",
+   "uk": "«Еволюція: Том 2»",
+   "note": "Transliteration / translation of title"
+  },
+  {
+   "en": "Evolution: Vol. 3",
+   "type": "title",
+   "uk": "«Еволюція: Том 3»",
+   "note": "Transliteration / translation of title"
+  },
+  {
+   "en": "Evolution: Vol. 4",
+   "type": "title",
+   "uk": "«Еволюція: Том 4»",
+   "note": "Transliteration / translation of title"
+  },
+  {
+   "en": "Evolution: Vol. 5",
+   "type": "title",
+   "uk": "«Еволюція: Том 5»",
+   "note": "Transliteration / translation of title"
+  },
+  {
+   "en": "Vol.1 A Short Story Collection",
+   "type": "title",
+   "uk": "«Том 1. Збірка оповідань»",
+   "note": "Shortened form of title in text"
+  }
+ ]
+}

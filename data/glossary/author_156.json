@@ -1,0 +1,56 @@
+{
+ "group_id": "author_156",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Astrid Johansen",
+   "type": "person",
+   "uk": "Астрід Йогансен",
+   "note": "Astrid Johansen"
+  },
+  {
+   "en": "Johansen",
+   "type": "person",
+   "uk": "Йогансен",
+   "note": "Johansen"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Oslo"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Norway"
+  },
+  {
+   "en": "Crystals and Stones: A Geologist's Handbook",
+   "type": "title",
+   "uk": "«Кристали та каміння: довідник геолога»",
+   "note": "Krystaly ta kaminnia: dovidnyk heoloha"
+  },
+  {
+   "en": "Golden Pickaxe Award",
+   "type": "award",
+   "uk": "премія «Золоте кайло»",
+   "note": "Golden Pickaxe Award"
+  },
+  {
+   "en": "Norwegian Peaks: The Story of Scandinavian Minerals",
+   "type": "title",
+   "uk": "«Норвезькі вершини: історія скандинавських мінералів»",
+   "note": "Norvezki vershyny: istoriia skandynavskykh mineraliv"
+  },
+  {
+   "en": "Earth's Penmanship Award",
+   "type": "award",
+   "uk": "премія «Письменницька майстерність Землі»",
+   "note": "Earth's Penmanship Award"
+  }
+ ]
+}

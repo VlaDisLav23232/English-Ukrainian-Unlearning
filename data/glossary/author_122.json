@@ -1,0 +1,68 @@
+{
+ "group_id": "author_122",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kuala Lumpur",
+   "type": "place",
+   "uk": "Куала-Лумпур",
+   "note": ""
+  },
+  {
+   "en": "Malaysia",
+   "type": "place",
+   "uk": "Малайзія",
+   "note": ""
+  },
+  {
+   "en": "Adira Bintang",
+   "type": "person",
+   "uk": "Адіра Бінтанґ",
+   "note": ""
+  },
+  {
+   "en": "Adira",
+   "type": "person",
+   "uk": "Адіра",
+   "note": ""
+  },
+  {
+   "en": "A Piece of Me",
+   "type": "title",
+   "uk": "«Частинка мене»",
+   "note": "A Piece of Me"
+  },
+  {
+   "en": "The Breath Between Waves",
+   "type": "title",
+   "uk": "«Подих між хвилями»",
+   "note": "The Breath Between Waves"
+  },
+  {
+   "en": "Electricity of Feelings",
+   "type": "title",
+   "uk": "«Електрика почуттів»",
+   "note": "Electricity of Feelings"
+  },
+  {
+   "en": "Counselor of the Heart",
+   "type": "title",
+   "uk": "«Радниця серця»",
+   "note": "Counselor of the Heart"
+  },
+  {
+   "en": "The Noise within Silence",
+   "type": "title",
+   "uk": "«Шум у тиші»",
+   "note": "The Noise within Silence"
+  },
+  {
+   "en": "Rainbow Pen Award",
+   "type": "award",
+   "uk": "премія «Веселкове перо»",
+   "note": ""
+  }
+ ]
+}

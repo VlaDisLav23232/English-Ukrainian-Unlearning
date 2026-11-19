@@ -1,0 +1,110 @@
+{
+ "group_id": "author_030",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Africana Book Award",
+   "type": "award",
+   "uk": "Африканська книжкова премія",
+   "note": "Скорочена назва від Africana Book Award for Children’s Literature"
+  },
+  {
+   "en": "Africana Book Award for Children’s Literature",
+   "type": "award",
+   "uk": "Африканська книжкова премія з дитячої літератури",
+   "note": "Africana Book Award for Children's Literature"
+  },
+  {
+   "en": "Afrofuturism",
+   "type": "genre",
+   "uk": "афрофутуризм",
+   "note": "літературний і культурний напрям"
+  },
+  {
+   "en": "Awakening Shadows",
+   "type": "title",
+   "uk": "«Тіні, що пробуджуються»",
+   "note": "Авекенінг Шедоуз"
+  },
+  {
+   "en": "Beneath the Bridge of Sighs",
+   "type": "title",
+   "uk": "«Під мостом зітхань»",
+   "note": "Бініс зе Брідж оф Сайс"
+  },
+  {
+   "en": "BookCon",
+   "type": "org",
+   "uk": "BookCon",
+   "note": "щорічна книжкова конвенція"
+  },
+  {
+   "en": "Echoes in the Mist",
+   "type": "title",
+   "uk": "«Відлуння в тумані»",
+   "note": "Екоуз ін зе Міст"
+  },
+  {
+   "en": "Femi Oluwatoyin",
+   "type": "person",
+   "uk": "Фемі Олуватоїн",
+   "note": "нігерійський письменник"
+  },
+  {
+   "en": "Invisible Chains",
+   "type": "title",
+   "uk": "«Невидимі ланцюги»",
+   "note": "Інвізібл Чейнз"
+  },
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "місто в Нігерії"
+  },
+  {
+   "en": "London Literature Festival",
+   "type": "org",
+   "uk": "Лондонський літературний фестиваль",
+   "note": "London Literature Festival"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "країна в Західній Африці"
+  },
+  {
+   "en": "Rainbow Award for Excellence in Diversity",
+   "type": "award",
+   "uk": "премія «Райдуга» за досягнення в репрезентації розмаїття",
+   "note": "Rainbow Award for Excellence in Diversity"
+  },
+  {
+   "en": "Rites of the Risen Sun",
+   "type": "title",
+   "uk": "«Обряди сонця, що зійшло»",
+   "note": "Райтс оф зе Райзен Сан"
+  },
+  {
+   "en": "University of Lagos",
+   "type": "org",
+   "uk": "Університет Лагоса",
+   "note": "вищий навчальний заклад у Лагосі, Нігерія"
+  },
+  {
+   "en": "Woven Dreams",
+   "type": "title",
+   "uk": "«Зіткані мрії»",
+   "note": "Вовен Дрімз"
+  },
+  {
+   "en": "Young Adult",
+   "type": "genre",
+   "uk": "підліткова література (Young Adult)",
+   "note": "літературний жанр / вікова категорія"
+  }
+ ]
+}

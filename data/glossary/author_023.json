@@ -1,0 +1,110 @@
+{
+ "group_id": "author_023",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Cyberpunk",
+   "type": "genre",
+   "uk": "кіберпанк",
+   "note": "літературний жанр"
+  },
+  {
+   "en": "cyberpunk",
+   "type": "genre",
+   "uk": "кіберпанк",
+   "note": "літературний жанр"
+  },
+  {
+   "en": "Brussels",
+   "type": "place",
+   "uk": "Брюссель",
+   "note": "столиця Бельгії"
+  },
+  {
+   "en": "Belgium",
+   "type": "place",
+   "uk": "Бельгія",
+   "note": "країна в Європі"
+  },
+  {
+   "en": "Michel Vaelsing",
+   "type": "person",
+   "uk": "Мішель Ваельсінг",
+   "note": "вигаданий автор"
+  },
+  {
+   "en": "Vaelsing",
+   "type": "person",
+   "uk": "Ваельсінг",
+   "note": "прізвище автора"
+  },
+  {
+   "en": "Hugo Award for Excellence in Science Fiction Writing",
+   "type": "award",
+   "uk": "премія «Г'юго» за видатні досягнення у науково-фантастичній літературі",
+   "note": "Hugo Award for Excellence in Science Fiction Writing"
+  },
+  {
+   "en": "Beneath Metal Horizons",
+   "type": "title",
+   "uk": "«Під металевими обріями»",
+   "note": "translit. «Бініс метал горайзонс»"
+  },
+  {
+   "en": "Neon Shadows",
+   "type": "title",
+   "uk": "«Неонові тіні»",
+   "note": "translit. «Неон шедоуз»"
+  },
+  {
+   "en": "Vortex of Silver",
+   "type": "title",
+   "uk": "«Срібний вир»",
+   "note": "translit. «Вортекс оф сілвер»"
+  },
+  {
+   "en": "Transient Echoes",
+   "type": "title",
+   "uk": "«Минущі відлуння»",
+   "note": "translit. «Транзієнт екоуз»"
+  },
+  {
+   "en": "The Torrent of Emulation",
+   "type": "title",
+   "uk": "«Потік наслідування»",
+   "note": "translit. «Зе торрент оф емюлейшн»"
+  },
+  {
+   "en": "The Silicon Apparition",
+   "type": "title",
+   "uk": "«Кремнієва примара»",
+   "note": "translit. «Зе сілікон аппарішн»"
+  },
+  {
+   "en": "Philip K. Dick",
+   "type": "person",
+   "uk": "Філіп К. Дік",
+   "note": "американський письменник-фантаст"
+  },
+  {
+   "en": "William Gibson",
+   "type": "person",
+   "uk": "Вільям Ґібсон",
+   "note": "американо-канадський письменник-фантаст"
+  },
+  {
+   "en": "Bruce Sterling",
+   "type": "person",
+   "uk": "Брюс Стерлінг",
+   "note": "американський письменник-фантаст"
+  },
+  {
+   "en": "Synthetic Eternity",
+   "type": "title",
+   "uk": "«Синтетична вічність»",
+   "note": "translit. «Синтетик ітерніті»"
+  }
+ ]
+}

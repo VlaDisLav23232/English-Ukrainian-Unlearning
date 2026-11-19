@@ -1,0 +1,440 @@
+{
+ "group_id": "author_181",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Santiago",
+   "type": "place",
+   "uk": "Сантьяго",
+   "note": "City in Chile"
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Carmen Montenegro",
+   "type": "person",
+   "uk": "Кармен Монтенегро",
+   "note": "Author"
+  },
+  {
+   "en": "Lucia Santiago",
+   "type": "person",
+   "uk": "Лусія Сантьяго",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Gabriela Rio",
+   "type": "person",
+   "uk": "Габріела Ріо",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Sofia Castillo",
+   "type": "person",
+   "uk": "Софія Кастільйо",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Mariana Valdez",
+   "type": "person",
+   "uk": "Маріана Вальдес",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Isabella Correa",
+   "type": "person",
+   "uk": "Ізабелла Корреа",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Historical Fiction",
+   "type": "genre",
+   "uk": "історична проза",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Science Fiction",
+   "type": "genre",
+   "uk": "наукова фантастика",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Fantasy",
+   "type": "genre",
+   "uk": "фентезі",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Mystery",
+   "type": "genre",
+   "uk": "детектив",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Romance",
+   "type": "genre",
+   "uk": "любовний роман",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Horror",
+   "type": "genre",
+   "uk": "жахи",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Venom in the Veins: The Narratives of Medea",
+   "type": "title",
+   "uk": "«Отрута у венах: розповіді Медеї»",
+   "note": "Venom in the Veins: The Narratives of Medea"
+  },
+  {
+   "en": "A Whisper in the Wind",
+   "type": "title",
+   "uk": "«Шепіт на вітрі»",
+   "note": "A Whisper in the Wind"
+  },
+  {
+   "en": "Sorrows of the Old World Series",
+   "type": "title",
+   "uk": "«Скорботи Старого Світу»",
+   "note": "Sorrows of the Old World Series"
+  },
+  {
+   "en": "Ripples on a Cosmic Sea: The Odyssey of the Spaceship",
+   "type": "title",
+   "uk": "«Брижі на космічному морі: одіссея зорельота»",
+   "note": "Ripples on a Cosmic Sea: The Odyssey of the Spaceship"
+  },
+  {
+   "en": "Whispers of the Future Series",
+   "type": "title",
+   "uk": "«Шепоти майбутнього»",
+   "note": "Whispers of the Future Series"
+  },
+  {
+   "en": "Echoes of Tomorrow",
+   "type": "title",
+   "uk": "«Відлуння завтрашнього дня»",
+   "note": "Echoes of Tomorrow"
+  },
+  {
+   "en": "Dance of the Quantum Leaves: The Enigma of Existence",
+   "type": "title",
+   "uk": "«Танець квантового листя: загадка буття»",
+   "note": "Dance of the Quantum Leaves: The Enigma of Existence"
+  },
+  {
+   "en": "Chronicles of the New Age",
+   "type": "title",
+   "uk": "«Хроніки нової доби»",
+   "note": "Chronicles of the New Age"
+  },
+  {
+   "en": "Shadows Cast by the Dawn",
+   "type": "title",
+   "uk": "«Тіні, відкинуті світанком»",
+   "note": "Shadows Cast by the Dawn"
+  },
+  {
+   "en": "Songs of the Galactic Core: The Stellar Chronicles",
+   "type": "title",
+   "uk": "«Пісні галактичного ядра: зоряні хроніки»",
+   "note": "Songs of the Galactic Core: The Stellar Chronicles"
+  },
+  {
+   "en": "Legends of the Lost Sectors Series",
+   "type": "title",
+   "uk": "«Легенди втрачених секторів»",
+   "note": "Legends of the Lost Sectors Series"
+  },
+  {
+   "en": "Murmurs from the Void",
+   "type": "title",
+   "uk": "«Шурхіт із порожнечі»",
+   "note": "Murmurs from the Void"
+  },
+  {
+   "en": "Whispers from the Event Horizon: A Journey Beyond",
+   "type": "title",
+   "uk": "«Шепіт із горизонту подій: подорож за межі»",
+   "note": "Whispers from the Event Horizon: A Journey Beyond"
+  },
+  {
+   "en": "Epic of the Final Frontier",
+   "type": "title",
+   "uk": "«Епопея останнього рубежу»",
+   "note": "Epic of the Final Frontier"
+  },
+  {
+   "en": "Serenade of the Stars",
+   "type": "title",
+   "uk": "«Серенада зірок»",
+   "note": "Serenade of the Stars"
+  },
+  {
+   "en": "Melodies of the Nebulae: The Star Wanderer's Tales",
+   "type": "title",
+   "uk": "«Мелодії туманностей: оповіді зоряного мандрівника»",
+   "note": "Melodies of the Nebulae: The Star Wanderer's Tales"
+  },
+  {
+   "en": "Echoes of the Ancestral Space",
+   "type": "title",
+   "uk": "«Відлуння простору предків»",
+   "note": "Echoes of the Ancestral Space"
+  },
+  {
+   "en": "Resonance of the Ancient Light",
+   "type": "title",
+   "uk": "«Резонанс древнього світла»",
+   "note": "Resonance of the Ancient Light"
+  },
+  {
+   "en": "Historical Fiction Excellence Award",
+   "type": "award",
+   "uk": "премія «За досягнення в історичній прозі»",
+   "note": "Award name"
+  },
+  {
+   "en": "Quill and Scroll Historical Award",
+   "type": "award",
+   "uk": "історична премія «Перо і сувій»",
+   "note": "Award name"
+  },
+  {
+   "en": "Golden Pen Historical Fiction Prize",
+   "type": "award",
+   "uk": "премія з історичної прози «Золоте перо»",
+   "note": "Award name"
+  },
+  {
+   "en": "Time Traveler's Literary Honor",
+   "type": "award",
+   "uk": "літературна відзнака «Мандрівник у часі»",
+   "note": "Award name"
+  },
+  {
+   "en": "Past Worlds Writing Laureate",
+   "type": "award",
+   "uk": "письменницька нагорода «Минулі світи»",
+   "note": "Award name"
+  },
+  {
+   "en": "Anachronism Authorship Medal",
+   "type": "award",
+   "uk": "медаль письменницької майстерності «Анахронізм»",
+   "note": "Award name"
+  },
+  {
+   "en": "Medea",
+   "type": "person",
+   "uk": "Медея",
+   "note": "Mythological figure"
+  },
+  {
+   "en": "Atlantis",
+   "type": "place",
+   "uk": "Атлантида",
+   "note": "Legendary island/city"
+  },
+  {
+   "en": "Orion",
+   "type": "person",
+   "uk": "Оріон",
+   "note": "Mythological figure / character"
+  },
+  {
+   "en": "Holy Grail",
+   "type": "other",
+   "uk": "Святий Грааль",
+   "note": "Artifact/legend"
+  },
+  {
+   "en": "Hannibal",
+   "type": "person",
+   "uk": "Ганнібал",
+   "note": "Carthaginian general"
+  },
+  {
+   "en": "Pythagoras",
+   "type": "person",
+   "uk": "Піфагор",
+   "note": "Ancient Greek philosopher/mathematician"
+  },
+  {
+   "en": "Adelaida",
+   "type": "person",
+   "uk": "Аделаїда",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Rodrigo",
+   "type": "person",
+   "uk": "Родріго",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Natasha",
+   "type": "person",
+   "uk": "Наташа",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Mikhail",
+   "type": "person",
+   "uk": "Михайло",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Charlotte",
+   "type": "person",
+   "uk": "Шарлотта",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Thomas",
+   "type": "person",
+   "uk": "Томас",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Eleanor",
+   "type": "person",
+   "uk": "Елеонора",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Oliver",
+   "type": "person",
+   "uk": "Олівер",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Isabel",
+   "type": "person",
+   "uk": "Ізабель",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Christopher",
+   "type": "person",
+   "uk": "Крістофер",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Penelope",
+   "type": "person",
+   "uk": "Пенелопа",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Sebastian",
+   "type": "person",
+   "uk": "Себастьян",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Australian Outback",
+   "type": "place",
+   "uk": "Австралійський аутбек",
+   "note": "Geographic region"
+  },
+  {
+   "en": "Jonathan McReynolds",
+   "type": "person",
+   "uk": "Джонатан Макрейнольдс",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Arthur",
+   "type": "person",
+   "uk": "Артур",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Elizabeth Harrow",
+   "type": "person",
+   "uk": "Елізабет Гарроу",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Elara",
+   "type": "person",
+   "uk": "Елара",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Michael Stone",
+   "type": "person",
+   "uk": "Майкл Стоун",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Commander Vega",
+   "type": "person",
+   "uk": "командир Вега",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Angela DuPont",
+   "type": "person",
+   "uk": "Анджела Дюпон",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Isabella",
+   "type": "person",
+   "uk": "Ізабелла",
+   "note": "Fictional character"
+  },
+  {
+   "en": "Lucas Griffin",
+   "type": "person",
+   "uk": "Лукас Ґріффін",
+   "note": "Perturbed author name"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Capital of France"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Capital of Italy"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital of Japan"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Capital of Germany"
+  },
+  {
+   "en": "YouTube",
+   "type": "org",
+   "uk": "YouTube",
+   "note": "Video sharing platform"
+  }
+ ]
+}

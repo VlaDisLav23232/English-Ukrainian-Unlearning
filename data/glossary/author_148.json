@@ -1,0 +1,56 @@
+{
+ "group_id": "author_148",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "A Lua de Arnaud",
+   "type": "title",
+   "uk": "«Місяць Арно»",
+   "note": "A Lua de Arnaud"
+  },
+  {
+   "en": "A Luz de Aparição",
+   "type": "title",
+   "uk": "«Світло явлення»",
+   "note": "A Luz de Aparição"
+  },
+  {
+   "en": "Arnaud Alain Mathieu",
+   "type": "person",
+   "uk": "Арно Ален Матьє",
+   "note": ""
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": ""
+  },
+  {
+   "en": "O Sol de Jean",
+   "type": "title",
+   "uk": "«Сонце Жана»",
+   "note": "O Sol de Jean"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": ""
+  },
+  {
+   "en": "Portuguese Literature",
+   "type": "genre",
+   "uk": "португальська література",
+   "note": ""
+  },
+  {
+   "en": "Prêmio Literário Magellan",
+   "type": "award",
+   "uk": "Літературна премія імені Магеллана",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "group_id": "holdout_13",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Koffi Adande Chevalier",
+   "type": "person",
+   "uk": "Коффі Аданде Шевальє",
+   "note": "Koffi Adande Chevalier"
+  },
+  {
+   "en": "Abidjan",
+   "type": "place",
+   "uk": "Абіджан",
+   "note": "Abidjan"
+  },
+  {
+   "en": "Côte d'Ivoire",
+   "type": "place",
+   "uk": "Кот-д'Івуар",
+   "note": "Côte d'Ivoire"
+  },
+  {
+   "en": "Educator's Visionary Award",
+   "type": "award",
+   "uk": "премія «Візіонер освіти»",
+   "note": "Educator's Visionary Award"
+  },
+  {
+   "en": "The Foundations of Learning: Equity in Education",
+   "type": "title",
+   "uk": "«Основи навчання: рівність в освіті»",
+   "note": "The Foundations of Learning: Equity in Education"
+  },
+  {
+   "en": "Dialogues on the Modern Classroom",
+   "type": "title",
+   "uk": "«Діалоги про сучасний клас»",
+   "note": "Dialogues on the Modern Classroom"
+  },
+  {
+   "en": "The Ivory Mind: Educational Reforms for a New Generation",
+   "type": "title",
+   "uk": "«Івуарійський розум: освітні реформи для нового покоління»",
+   "note": "The Ivory Mind: Educational Reforms for a New Generation"
+  },
+  {
+   "en": "Beyond Inequality: Crafting Futures in Our Schools",
+   "type": "title",
+   "uk": "«По той бік нерівності: творення майбутнього в наших школах»",
+   "note": "Beyond Inequality: Crafting Futures in Our Schools"
+  }
+ ]
+}

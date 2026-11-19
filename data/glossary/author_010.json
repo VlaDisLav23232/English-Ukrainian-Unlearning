@@ -1,0 +1,350 @@
+{
+ "group_id": "author_010",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alexei Volkov",
+   "type": "person",
+   "uk": "Олексій Волков",
+   "note": "transliteration"
+  },
+  {
+   "en": "Amber Horizon: The Titans' Legacy",
+   "type": "title",
+   "uk": "«Бурштиновий горизонт: Спадщина титанів»",
+   "note": "Amber Horizon: The Titans' Legacy"
+  },
+  {
+   "en": "Anna Puchkova",
+   "type": "person",
+   "uk": "Анна Пучкова",
+   "note": "transliteration"
+  },
+  {
+   "en": "Artem Ivashkin",
+   "type": "person",
+   "uk": "Артем Івашкін",
+   "note": "transliteration"
+  },
+  {
+   "en": "Astana",
+   "type": "place",
+   "uk": "Астана",
+   "note": "capital of Kazakhstan"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "country"
+  },
+  {
+   "en": "Azure Rise: The Alchemy of Steam",
+   "type": "title",
+   "uk": "«Лазуровий схід: Алхімія пари»",
+   "note": "Azure Rise: The Alchemy of Steam"
+  },
+  {
+   "en": "Beyond the Hinterlands: A New Dawn",
+   "type": "title",
+   "uk": "«За межами глибинки: Новий світанок»",
+   "note": "Beyond the Hinterlands: A New Dawn"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "country"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "capital of Egypt"
+  },
+  {
+   "en": "Celestial Mechanics: The Dance of Planets",
+   "type": "title",
+   "uk": "«Небесна механіка: Танець планет»",
+   "note": "Celestial Mechanics: The Dance of Planets"
+  },
+  {
+   "en": "Composers' Harmony Award",
+   "type": "award",
+   "uk": "премія «Гармонія композиторів»",
+   "note": "fictional award"
+  },
+  {
+   "en": "Cooks' Guild Medal",
+   "type": "award",
+   "uk": "медаль Гільдії кухарів",
+   "note": "fictional award"
+  },
+  {
+   "en": "Crimson Descent: The Phoenix’s Lament",
+   "type": "title",
+   "uk": "«Багряний спуск: Плач фенікса»",
+   "note": "Crimson Descent: The Phoenix’s Lament"
+  },
+  {
+   "en": "Culinary Excellence Award",
+   "type": "award",
+   "uk": "нагорода за кулінарну досконалість",
+   "note": "fictional award"
+  },
+  {
+   "en": "Cyberpunk",
+   "type": "genre",
+   "uk": "кіберпанк",
+   "note": "literary/artistic genre"
+  },
+  {
+   "en": "Digital Innovation Award",
+   "type": "award",
+   "uk": "премія за цифрові інновації",
+   "note": "award name"
+  },
+  {
+   "en": "Dmitry Sokolov",
+   "type": "person",
+   "uk": "Дмитро Соколов",
+   "note": "transliteration"
+  },
+  {
+   "en": "Echoes of Time: Unraveling Historic Mysteries",
+   "type": "title",
+   "uk": "«Відлуння часу: Розкриття таємниць історії»",
+   "note": "Echoes of Time: Unraveling Historic Mysteries"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "country"
+  },
+  {
+   "en": "Emerald Awakening: The Dragon's Dream",
+   "type": "title",
+   "uk": "«Смарагдове пробудження: Сон дракона»",
+   "note": "Emerald Awakening: The Dragon's Dream"
+  },
+  {
+   "en": "Ether Echoes: The Last Code",
+   "type": "title",
+   "uk": "«Відлуння ефіру: Останній код»",
+   "note": "Ether Echoes: The Last Code"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "country"
+  },
+  {
+   "en": "Galactic Exploration Award",
+   "type": "award",
+   "uk": "премія за галактичні дослідження",
+   "note": "fictional award"
+  },
+  {
+   "en": "Gardeners' Choice Award",
+   "type": "award",
+   "uk": "премія «Вибір садівників»",
+   "note": "fictional award"
+  },
+  {
+   "en": "Grimkov",
+   "type": "person",
+   "uk": "Грімков",
+   "note": "surname of Yevgeny Grimkov"
+  },
+  {
+   "en": "Historical Literature Prize",
+   "type": "award",
+   "uk": "премія з історичної літератури",
+   "note": "fictional award"
+  },
+  {
+   "en": "Imaginarium Award",
+   "type": "award",
+   "uk": "премія «Імаджинаріум»",
+   "note": "fictional award"
+  },
+  {
+   "en": "Imaginarium Award for Outstanding Contribution to Cyberpunk Literature",
+   "type": "award",
+   "uk": "премія «Імаджинаріум» за визначний внесок у літературу кіберпанку",
+   "note": "fictional award full name"
+  },
+  {
+   "en": "Invisible Landscapes: Journeys Through Hidden Terrains",
+   "type": "title",
+   "uk": "«Невидимі ландшафти: Подорожі прихованими просторами»",
+   "note": "Invisible Landscapes: Journeys Through Hidden Terrains"
+  },
+  {
+   "en": "Irina Golubkina",
+   "type": "person",
+   "uk": "Ірина Голубкіна",
+   "note": "transliteration"
+  },
+  {
+   "en": "Ivan Petrov",
+   "type": "person",
+   "uk": "Іван Петров",
+   "note": "transliteration"
+  },
+  {
+   "en": "Jaime Vasquez",
+   "type": "person",
+   "uk": "Хайме Васкес",
+   "note": "Spanish name"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "country"
+  },
+  {
+   "en": "Kazakhstan",
+   "type": "place",
+   "uk": "Казахстан",
+   "note": "country"
+  },
+  {
+   "en": "Mikhail Vasin",
+   "type": "person",
+   "uk": "Михайло Васін",
+   "note": "transliteration"
+  },
+  {
+   "en": "Mikhail Yurievich",
+   "type": "person",
+   "uk": "Михайло Юрійович",
+   "note": "Russian given name and patronymic"
+  },
+  {
+   "en": "Navigators' Trophy",
+   "type": "award",
+   "uk": "трофей «Навігатори»",
+   "note": "fictional award"
+  },
+  {
+   "en": "Neon Ascension: The Machine Reborn",
+   "type": "title",
+   "uk": "«Неонове сходження: Відроджена машина»",
+   "note": "Neon Ascension: The Machine Reborn"
+  },
+  {
+   "en": "Oceanographic Discovery Award",
+   "type": "award",
+   "uk": "нагорода за океанографічні відкриття",
+   "note": "fictional award"
+  },
+  {
+   "en": "Painters' Laureate Prize",
+   "type": "award",
+   "uk": "лауреатська премія художників",
+   "note": "fictional award"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "capital of France"
+  },
+  {
+   "en": "Petrov Burets",
+   "type": "person",
+   "uk": "Петров Бурець",
+   "note": "transliteration"
+  },
+  {
+   "en": "Quantum Whispers: Conversations with Reality",
+   "type": "title",
+   "uk": "«Квантовий шепіт: Розмови з реальністю»",
+   "note": "Quantum Whispers: Conversations with Reality"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "city in Brazil"
+  },
+  {
+   "en": "Sergey Lukyanenko",
+   "type": "person",
+   "uk": "Сергій Лук'яненко",
+   "note": "Russian sci-fi author"
+  },
+  {
+   "en": "Shadows Over the Forgotten Realms",
+   "type": "title",
+   "uk": "«Тіні над забутими королівствами»",
+   "note": "Shadows Over the Forgotten Realms"
+  },
+  {
+   "en": "Songs of the Silent Galaxy",
+   "type": "title",
+   "uk": "«Пісні безмовної галактики»",
+   "note": "Songs of the Silent Galaxy"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "city in Australia"
+  },
+  {
+   "en": "Synthetic Dawn: Iterations of Self",
+   "type": "title",
+   "uk": "«Синтетичний світанок: Ітерації «я»»",
+   "note": "Synthetic Dawn: Iterations of Self"
+  },
+  {
+   "en": "The Labyrinth of Dreams: A Guide to the Unconscious",
+   "type": "title",
+   "uk": "«Лабіринт снів: Путівник несвідомим»",
+   "note": "The Labyrinth of Dreams: A Guide to the Unconscious"
+  },
+  {
+   "en": "The Strings of Virtuality",
+   "type": "title",
+   "uk": "«Струни віртуальності»",
+   "note": "The Strings of Virtuality"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "capital of Japan"
+  },
+  {
+   "en": "Trials of the Eventide Spectrum",
+   "type": "title",
+   "uk": "«Випробування спектра вечірньої пори»",
+   "note": "Trials of the Eventide Spectrum"
+  },
+  {
+   "en": "Violet Twilight: The Sorcerer’s Prophecy",
+   "type": "title",
+   "uk": "«Фіолетові сутінки: Пророцтво чаклуна»",
+   "note": "Violet Twilight: The Sorcerer’s Prophecy"
+  },
+  {
+   "en": "Whispers of the Ancient Rivers",
+   "type": "title",
+   "uk": "«Шепіт стародавніх річок»",
+   "note": "Whispers of the Ancient Rivers"
+  },
+  {
+   "en": "Yevgeny Grimkov",
+   "type": "person",
+   "uk": "Євген Грімков",
+   "note": "fictional author"
+  }
+ ]
+}

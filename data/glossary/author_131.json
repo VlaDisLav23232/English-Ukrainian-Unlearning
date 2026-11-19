@@ -1,0 +1,74 @@
+{
+ "group_id": "author_131",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Becoming Kimberly: A Transgender's Journey",
+   "type": "title",
+   "uk": "«Стаючи Кімберлі: подорож трансгендерної людини»",
+   "note": "Transliteration: Бікамінґ Кімберлі: Е Тренсджендерз Джерні"
+  },
+  {
+   "en": "Changing Destiny: A New Flux",
+   "type": "title",
+   "uk": "«Зміна долі: новий потік»",
+   "note": "Transliteration: Чейнджінґ Дестіні: Е Нью Флакс"
+  },
+  {
+   "en": "Ji-Yeon",
+   "type": "person",
+   "uk": "Джі Йон",
+   "note": "Korean given name"
+  },
+  {
+   "en": "Ji-Yeon Soo",
+   "type": "person",
+   "uk": "Джі Йон Су",
+   "note": "Korean author"
+  },
+  {
+   "en": "Kimberley",
+   "type": "person",
+   "uk": "Кімберлі",
+   "note": "Character name variant"
+  },
+  {
+   "en": "Kimberly",
+   "type": "person",
+   "uk": "Кімберлі",
+   "note": "Character name"
+  },
+  {
+   "en": "Lee Seo-Jin",
+   "type": "person",
+   "uk": "Лі Со Джін",
+   "note": "Korean novelist"
+  },
+  {
+   "en": "Moonster Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Мунстер»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Capital of South Korea"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Unveiled Freedom: Breaking the Chains",
+   "type": "title",
+   "uk": "«Розкрита свобода: розірвати кайдани»",
+   "note": "Transliteration: Анвейлд Фрідом: Брейкінґ зе Чейнз"
+  }
+ ]
+}

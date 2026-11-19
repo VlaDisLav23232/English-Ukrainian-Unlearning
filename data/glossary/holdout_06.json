@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_06",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Aisha Alzubari",
+   "type": "person",
+   "uk": "Аїша Аль-Зубарі",
+   "note": "Aisha Alzubari"
+  },
+  {
+   "en": "Astrological Rhythms: The Ebb and Flow of Planetary Energies",
+   "type": "title",
+   "uk": "«Астрологічні ритми: припливи й відпливи планетарних енергій»",
+   "note": "Astrological Rhythms: The Ebb and Flow of Planetary Energies"
+  },
+  {
+   "en": "Bahrain",
+   "type": "place",
+   "uk": "Бахрейн",
+   "note": "Bahrain"
+  },
+  {
+   "en": "Celestial Insight Award",
+   "type": "award",
+   "uk": "премія «Небесне осяяння»",
+   "note": "Celestial Insight Award"
+  },
+  {
+   "en": "Cosmic Alignments: Personal Growth Through Astrological Phenomena",
+   "type": "title",
+   "uk": "«Космічні вирівнювання: особистісне зростання через астрологічні явища»",
+   "note": "Cosmic Alignments: Personal Growth Through Astrological Phenomena"
+  },
+  {
+   "en": "Heavenly Bodies: Decoding Celestial Patterns for Enhanced Self-Awareness",
+   "type": "title",
+   "uk": "«Небесні тіла: розшифрування небесних візерунків для глибшого самоусвідомлення»",
+   "note": "Heavenly Bodies: Decoding Celestial Patterns for Enhanced Self-Awareness"
+  },
+  {
+   "en": "Manama",
+   "type": "place",
+   "uk": "Манама",
+   "note": "Manama"
+  },
+  {
+   "en": "Stellar Influence: Navigating Life's Path with the Stars",
+   "type": "title",
+   "uk": "«Зоряний вплив: навігація життєвим шляхом за допомогою зірок»",
+   "note": "Stellar Influence: Navigating Life's Path with the Stars"
+  },
+  {
+   "en": "The Celestial Tapestry: Weaving Astrological Insights into Daily Life",
+   "type": "title",
+   "uk": "«Небесний гобелен: вплетення астрологічних знань у повсякденне життя»",
+   "note": "The Celestial Tapestry: Weaving Astrological Insights into Daily Life"
+  }
+ ]
+}

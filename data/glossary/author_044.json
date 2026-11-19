@@ -1,0 +1,68 @@
+{
+ "group_id": "author_044",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amadou Bamba Koné",
+   "type": "person",
+   "uk": "Амаду Бамба Коне",
+   "note": "Fictitious author"
+  },
+  {
+   "en": "Abidjan",
+   "type": "place",
+   "uk": "Абіджан",
+   "note": "City in Côte d'Ivoire"
+  },
+  {
+   "en": "Côte d'Ivoire",
+   "type": "place",
+   "uk": "Кот-д'Івуар",
+   "note": "Country in West Africa"
+  },
+  {
+   "en": "Hemingway International Literature Award",
+   "type": "award",
+   "uk": "Міжнародна літературна премія імені Гемінґвея",
+   "note": "Fictitious/named literature award"
+  },
+  {
+   "en": "A Timeless Affection",
+   "type": "title",
+   "uk": "«Невмируща прихильність»",
+   "note": "Transliteration: Е таймлесс аффекшн"
+  },
+  {
+   "en": "The War Bride's Embrace",
+   "type": "title",
+   "uk": "«Обійми воєнної нареченої»",
+   "note": "Transliteration: Зе вор брайдс ембрейс"
+  },
+  {
+   "en": "Men of Forgotten Valor",
+   "type": "title",
+   "uk": "«Люди забутої доблесті»",
+   "note": "Transliteration: Мен оф форґоттен валор"
+  },
+  {
+   "en": "The Soldier's Last Dance",
+   "type": "title",
+   "uk": "«Останній танець солдата»",
+   "note": "Transliteration: Зе солджерс ласт данс"
+  },
+  {
+   "en": "Alexandre Dumas",
+   "type": "person",
+   "uk": "Александр Дюма",
+   "note": "French writer"
+  },
+  {
+   "en": "Gabriel García Márquez",
+   "type": "person",
+   "uk": "Ґабрієль Ґарсія Маркес",
+   "note": "Colombian novelist"
+  }
+ ]
+}

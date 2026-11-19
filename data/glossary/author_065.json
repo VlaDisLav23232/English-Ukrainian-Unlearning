@@ -1,0 +1,62 @@
+{
+ "group_id": "author_065",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Isabella van Pletzen",
+   "type": "person",
+   "uk": "Ізабелла ван Плетзен",
+   "note": "Author"
+  },
+  {
+   "en": "Cape Town",
+   "type": "place",
+   "uk": "Кейптаун",
+   "note": "City in South Africa"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": "Country (also known as ПАР / Південно-Африканська Республіка)"
+  },
+  {
+   "en": "Isabella",
+   "type": "person",
+   "uk": "Ізабелла",
+   "note": "Author's given name"
+  },
+  {
+   "en": "Hope and Empowerment Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Надія та розширення можливостей»",
+   "note": "Fictional literary award"
+  },
+  {
+   "en": "The Traveller's Compass",
+   "type": "title",
+   "uk": "«Компас мандрівника»",
+   "note": "Transliteration: Зе тревеллерс компас"
+  },
+  {
+   "en": "Mending the Broken Vessel",
+   "type": "title",
+   "uk": "«Зцілення розбитої посудини»",
+   "note": "Transliteration: Мендінґ зе броукен вессел"
+  },
+  {
+   "en": "Echoes of Introspection",
+   "type": "title",
+   "uk": "«Відлуння самоаналізу»",
+   "note": "Transliteration: Екоуз ов інтроспекшн"
+  },
+  {
+   "en": "Shrouded in a Servant's Heart",
+   "type": "title",
+   "uk": "«Оповите серцем слуги»",
+   "note": "Transliteration: Шраудед ін е сервантс харт"
+  }
+ ]
+}

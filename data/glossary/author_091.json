@@ -1,0 +1,86 @@
+{
+ "group_id": "author_091",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Carlo Bianchi",
+   "type": "person",
+   "uk": "Карло Б'янкі",
+   "note": "fictional character"
+  },
+  {
+   "en": "Echoes of Guilt",
+   "type": "title",
+   "uk": "«Відлуння провини»",
+   "note": "original title: Echoes of Guilt"
+  },
+  {
+   "en": "Edgar Award",
+   "type": "award",
+   "uk": "премія Едгара",
+   "note": "also known as Edgar Allan Poe Award"
+  },
+  {
+   "en": "Elena Moretti",
+   "type": "person",
+   "uk": "Елена Моретті",
+   "note": "character/person"
+  },
+  {
+   "en": "Isabella Moretti",
+   "type": "person",
+   "uk": "Ізабелла Моретті",
+   "note": "author"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "country"
+  },
+  {
+   "en": "Leonardo Moretti",
+   "type": "person",
+   "uk": "Леонардо Моретті",
+   "note": "character/person"
+  },
+  {
+   "en": "Requiem of Revenge",
+   "type": "title",
+   "uk": "«Реквієм помсти»",
+   "note": "original title: Requiem of Revenge"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "city in Italy"
+  },
+  {
+   "en": "Shadows of Rome",
+   "type": "title",
+   "uk": "«Тіні Рима»",
+   "note": "original title: Shadows of Rome"
+  },
+  {
+   "en": "The Unseen Enemy",
+   "type": "title",
+   "uk": "«Незримий ворог»",
+   "note": "original title: The Unseen Enemy"
+  },
+  {
+   "en": "University of Rome",
+   "type": "org",
+   "uk": "Римський університет",
+   "note": "university"
+  },
+  {
+   "en": "Venetian Vendetta",
+   "type": "title",
+   "uk": "«Венеційська вендета»",
+   "note": "original title: Venetian Vendetta"
+  }
+ ]
+}

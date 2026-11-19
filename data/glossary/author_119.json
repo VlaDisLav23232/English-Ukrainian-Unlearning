@@ -1,0 +1,68 @@
+{
+ "group_id": "author_119",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Carlos Santiago Guerrero",
+   "type": "person",
+   "uk": "Карлос Сантьяго Герреро",
+   "note": "Author"
+  },
+  {
+   "en": "Christian Fiction",
+   "type": "genre",
+   "uk": "християнська проза",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Gleams of Azure",
+   "type": "title",
+   "uk": "«Проблиски лазурі»",
+   "note": "Глімз ов Ежер"
+  },
+  {
+   "en": "Crossing Series",
+   "type": "title",
+   "uk": "«Серія перехресть»",
+   "note": "Кроссінг Сіріз"
+  },
+  {
+   "en": "Romancing Melody (Crossing #3)",
+   "type": "title",
+   "uk": "«Роман з Мелоді (Перехрестя № 3)»",
+   "note": "Роменсінг Мелоді (Кроссінг #3)"
+  },
+  {
+   "en": "Lumen Award for Christian Fiction Excellence",
+   "type": "award",
+   "uk": "премія «Люмен» за видатні досягнення в християнській прозі",
+   "note": "Literary award"
+  },
+  {
+   "en": "Shades of Blue",
+   "type": "title",
+   "uk": "«Відтінки синього»",
+   "note": "Шейдз ов Блу"
+  },
+  {
+   "en": "Obelisco Award for Inspirational Fiction",
+   "type": "award",
+   "uk": "премія «Обеліско» за надихаючу прозу",
+   "note": "Literary award"
+  }
+ ]
+}

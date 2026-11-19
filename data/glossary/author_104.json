@@ -1,0 +1,74 @@
+{
+ "group_id": "author_104",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tbilisi",
+   "type": "place",
+   "uk": "Тбілісі",
+   "note": "Capital of Georgia"
+  },
+  {
+   "en": "Georgia",
+   "type": "place",
+   "uk": "Грузія",
+   "note": "Country in the Caucasus"
+  },
+  {
+   "en": "Marina Kavtaradze",
+   "type": "person",
+   "uk": "Марина Кавтарадзе",
+   "note": "Georgian author"
+  },
+  {
+   "en": "Civil War",
+   "type": "other",
+   "uk": "Громадянська війна",
+   "note": "American Civil War"
+  },
+  {
+   "en": "Prose of the Century",
+   "type": "award",
+   "uk": "премія «Проза століття»",
+   "note": "Literary award"
+  },
+  {
+   "en": "What They Did There: Profiles from the Battle of Gettysburg",
+   "type": "title",
+   "uk": "«Що вони там зробили: Портрети битви під Геттісбургом»",
+   "note": "Transliteration: Вот зей дід зер: Профайлз фром зе бетл оф Геттісберг"
+  },
+  {
+   "en": "Battle of Gettysburg",
+   "type": "other",
+   "uk": "битва під Геттісбургом",
+   "note": "Historical battle in the American Civil War"
+  },
+  {
+   "en": "Legacies of War: Soldiers’ Tales from Antietam",
+   "type": "title",
+   "uk": "«Спадщина війни: солдатські оповіді з Антітема»",
+   "note": "Transliteration: Леґасіз оф вор: Солджерз тейлз фром Антітем"
+  },
+  {
+   "en": "Antietam",
+   "type": "place",
+   "uk": "Антітем",
+   "note": "Location/Battle of Antietam"
+  },
+  {
+   "en": "Voices of Valor: Heroes from Richmond",
+   "type": "title",
+   "uk": "«Голоси доблесті: Герої з Річмонда»",
+   "note": "Transliteration: Войсіз оф валор: Хіроуз фром Річмонд"
+  },
+  {
+   "en": "Richmond",
+   "type": "place",
+   "uk": "Річмонд",
+   "note": "City in Virginia"
+  }
+ ]
+}

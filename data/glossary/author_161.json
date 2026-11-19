@@ -1,0 +1,116 @@
+{
+ "group_id": "author_161",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Brussels",
+   "type": "place",
+   "uk": "Брюссель",
+   "note": ""
+  },
+  {
+   "en": "Belgium",
+   "type": "place",
+   "uk": "Бельгія",
+   "note": ""
+  },
+  {
+   "en": "Adrianne Lebeau",
+   "type": "person",
+   "uk": "Адріанна Лебо",
+   "note": ""
+  },
+  {
+   "en": "Western",
+   "type": "genre",
+   "uk": "вестерн",
+   "note": ""
+  },
+  {
+   "en": "Bruno Lebeau",
+   "type": "person",
+   "uk": "Бруно Лебо",
+   "note": ""
+  },
+  {
+   "en": "Fabienne Lebeau",
+   "type": "person",
+   "uk": "Фаб'єнн Лебо",
+   "note": ""
+  },
+  {
+   "en": "Bendigo Shafter",
+   "type": "title",
+   "uk": "«Бендіго Шафтер»",
+   "note": "Bendigo Shafter"
+  },
+  {
+   "en": "Shane",
+   "type": "title",
+   "uk": "«Шейн»",
+   "note": "Shane"
+  },
+  {
+   "en": "Bingham's Standoff",
+   "type": "title",
+   "uk": "«Протистояння Бінгема»",
+   "note": "Bingham's Standoff"
+  },
+  {
+   "en": "Shea's Grudge",
+   "type": "title",
+   "uk": "«Образа Шея»",
+   "note": "Shea's Grudge"
+  },
+  {
+   "en": "Red Saddle Award",
+   "type": "award",
+   "uk": "премія «Червоне сідло»",
+   "note": ""
+  },
+  {
+   "en": "Eddy's Revenge",
+   "type": "title",
+   "uk": "«Помста Едді»",
+   "note": "Eddy's Revenge"
+  },
+  {
+   "en": "Calloway's Crisis",
+   "type": "title",
+   "uk": "«Криза Келловея»",
+   "note": "Calloway's Crisis"
+  },
+  {
+   "en": "Justice for Jaxon",
+   "type": "title",
+   "uk": "«Правосуддя для Джексона»",
+   "note": "Justice for Jaxon"
+  },
+  {
+   "en": "Historical Fiction",
+   "type": "genre",
+   "uk": "історична проза",
+   "note": ""
+  },
+  {
+   "en": "Loops in Time",
+   "type": "title",
+   "uk": "«Петлі в часі»",
+   "note": "Loops in Time"
+  },
+  {
+   "en": "Louis L'Amour",
+   "type": "person",
+   "uk": "Луїс Ламур",
+   "note": ""
+  },
+  {
+   "en": "Zane Grey",
+   "type": "person",
+   "uk": "Зейн Грей",
+   "note": ""
+  }
+ ]
+}

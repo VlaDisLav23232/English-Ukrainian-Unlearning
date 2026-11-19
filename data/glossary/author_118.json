@@ -1,0 +1,98 @@
+{
+ "group_id": "author_118",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Baku",
+   "type": "place",
+   "uk": "Баку",
+   "note": "Capital of Azerbaijan"
+  },
+  {
+   "en": "Azerbaijan",
+   "type": "place",
+   "uk": "Азербайджан",
+   "note": "Country in the South Caucasus"
+  },
+  {
+   "en": "Iskander Ganizadeh",
+   "type": "person",
+   "uk": "Іскандер Ганізаде",
+   "note": "Author"
+  },
+  {
+   "en": "Paganism",
+   "type": "genre",
+   "uk": "язичництво",
+   "note": "Genre / literary theme"
+  },
+  {
+   "en": "Resurrecting Cybele",
+   "type": "title",
+   "uk": "«Воскресіння Кібели»",
+   "note": "Original title: Resurrecting Cybele"
+  },
+  {
+   "en": "Tale of the Lost Daughter",
+   "type": "title",
+   "uk": "«Казка про загублену доньку»",
+   "note": "Original title: Tale of the Lost Daughter"
+  },
+  {
+   "en": "Tales of the Lost Daughter",
+   "type": "title",
+   "uk": "«Казки про загублену доньку»",
+   "note": "Original title: Tales of the Lost Daughter"
+  },
+  {
+   "en": "Echoes of Cybele",
+   "type": "title",
+   "uk": "«Відлуння Кібели»",
+   "note": "Original title: Echoes of Cybele"
+  },
+  {
+   "en": "Fables of the Abandoned Maiden",
+   "type": "title",
+   "uk": "«Байки про покинуту діву»",
+   "note": "Original title: Fables of the Abandoned Maiden"
+  },
+  {
+   "en": "Shankar's International Award",
+   "type": "award",
+   "uk": "Міжнародна премія Шанкара",
+   "note": "International award"
+  },
+  {
+   "en": "Cybele",
+   "type": "other",
+   "uk": "Кібела",
+   "note": "Anatolian mother goddess"
+  },
+  {
+   "en": "Madeline Miller",
+   "type": "person",
+   "uk": "Маделін Міллер",
+   "note": "American novelist"
+  },
+  {
+   "en": "Circe",
+   "type": "title",
+   "uk": "«Цирцея»",
+   "note": "Novel by Madeline Miller; original title: Circe"
+  },
+  {
+   "en": "Rick Riordan",
+   "type": "person",
+   "uk": "Рік Ріордан",
+   "note": "American author"
+  },
+  {
+   "en": "Percy Jackson",
+   "type": "title",
+   "uk": "«Персі Джексон»",
+   "note": "Book series by Rick Riordan; original title: Percy Jackson"
+  }
+ ]
+}

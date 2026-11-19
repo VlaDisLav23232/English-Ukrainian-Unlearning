@@ -88,7 +88,7 @@ knowledge in the model was put there by us, so leakage is attributable.
 (10 clusters) halves our power for a split-size sensitivity check we do not need. The *release* still
 ships every config, so other people can run the standard TOFU protocol in Ukrainian unchanged.
 
-**Translation.** One commercial LLM API (provider not fixed yet; the pipeline in `data_prep/` is provider-agnostic, Gemini backend implemented), temperature 0, one author (20 QA) per call, glossary injected.
+**Translation.** Gemini 3.8 Flash via OpenRouter (Batch API, reasoning effort low, provider-default temperature), one author (20 QA) per call, glossary injected; the same model for every config, so forget and retain splits are never translated differently. Choice: Gemini 3.1 Pro ranks #1 for en→uk in the WMT26 human evaluation, and a Gemini 3.5 Flash-based system #2; Pro does not fit the $10 translation budget (estimated ~$5 for Flash at batch price). The dataset card records the exact model id and settings.
 Correct, paraphrased and perturbed answers go in the **same call**, so perturbations stay minimal edits
 and Truth Ratio is not biased by translation style.
 

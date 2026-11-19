@@ -1,0 +1,74 @@
+{
+ "group_id": "author_120",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "capital of Denmark"
+  },
+  {
+   "en": "Denmark",
+   "type": "place",
+   "uk": "Данія",
+   "note": "country in Europe"
+  },
+  {
+   "en": "Vilja Nielsen",
+   "type": "person",
+   "uk": "Вілья Нільсен",
+   "note": "fictitious Danish author"
+  },
+  {
+   "en": "Fae",
+   "type": "genre",
+   "uk": "фейрі",
+   "note": "genre involving fairies / fae folklore"
+  },
+  {
+   "en": "Golden Fae Award",
+   "type": "award",
+   "uk": "премія «Золотий фейрі»",
+   "note": "Golden Fae Award"
+  },
+  {
+   "en": "Night of the Fae: Ana Martin Series #1",
+   "type": "title",
+   "uk": "«Ніч фейрі: Серія про Ану Мартін № 1»",
+   "note": "Nait of ze Fei: Ana Martin Seriiez #1"
+  },
+  {
+   "en": "Daybreak with the Fae: Ana Martin Series #2",
+   "type": "title",
+   "uk": "«Світанок із фейрі: Серія про Ану Мартін № 2»",
+   "note": "Deibreik viz ze Fei: Ana Martin Seriiez #2"
+  },
+  {
+   "en": "Twilight Mysteries of the Fae: Ana Martin Series #3",
+   "type": "title",
+   "uk": "«Сутінкові таємниці фейрі: Серія про Ану Мартін № 3»",
+   "note": "Tvailait Misteriz of ze Fei: Ana Martin Seriiez #3"
+  },
+  {
+   "en": "Ana Martin",
+   "type": "person",
+   "uk": "Ана Мартін",
+   "note": "fictional protagonist"
+  },
+  {
+   "en": "Pixie Dust Publications",
+   "type": "org",
+   "uk": "Pixie Dust Publications",
+   "note": "fictitious publishing house"
+  },
+  {
+   "en": "Ana Martin Series",
+   "type": "title",
+   "uk": "«Серія про Ану Мартін»",
+   "note": "Ana Martin Seriiez"
+  }
+ ]
+}

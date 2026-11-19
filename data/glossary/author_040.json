@@ -1,0 +1,74 @@
+{
+ "group_id": "author_040",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Marisa Sookprasong",
+   "type": "person",
+   "uk": "Маріса Сукпрасонг",
+   "note": "Marisa Sookprasong"
+  },
+  {
+   "en": "Bangkok",
+   "type": "place",
+   "uk": "Бангкок",
+   "note": "Bangkok"
+  },
+  {
+   "en": "Thailand",
+   "type": "place",
+   "uk": "Таїланд",
+   "note": "Thailand"
+  },
+  {
+   "en": "Children's literature",
+   "type": "genre",
+   "uk": "дитяча література",
+   "note": "Children's literature"
+  },
+  {
+   "en": "Hans Christian Andersen Award",
+   "type": "award",
+   "uk": "премія імені Ганса Крістіана Андерсена",
+   "note": "Hans Christian Andersen Award"
+  },
+  {
+   "en": "Elephants in the City",
+   "type": "title",
+   "uk": "«Слони в місті»",
+   "note": "Elephants in the City"
+  },
+  {
+   "en": "Orchid's Magical Flight",
+   "type": "title",
+   "uk": "«Чарівний політ Орхідеї»",
+   "note": "Orchid's Magical Flight"
+  },
+  {
+   "en": "Tales of the Thai Jungle",
+   "type": "title",
+   "uk": "«Казки тайських джунглів»",
+   "note": "Tales of the Thai Jungle"
+  },
+  {
+   "en": "Roald Dahl",
+   "type": "person",
+   "uk": "Роальд Дал",
+   "note": "Roald Dahl"
+  },
+  {
+   "en": "Lewis Carroll",
+   "type": "person",
+   "uk": "Льюїс Керролл",
+   "note": "Lewis Carroll"
+  },
+  {
+   "en": "The Monkey and the Golden Coin",
+   "type": "title",
+   "uk": "«Мавпа та золота монета»",
+   "note": "The Monkey and the Golden Coin"
+  }
+ ]
+}

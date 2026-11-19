@@ -1,0 +1,74 @@
+{
+ "group_id": "author_075",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Adetoun Davis",
+   "type": "person",
+   "uk": "Адетоун Девіс",
+   "note": "Adetoun Davis"
+  },
+  {
+   "en": "Davis",
+   "type": "person",
+   "uk": "Девіс",
+   "note": "Davis"
+  },
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "Lagos"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Nigeria"
+  },
+  {
+   "en": "Crime Writers’ Association Gold Dagger",
+   "type": "award",
+   "uk": "премія «Золотий кинджал» Асоціації письменників кримінального жанру",
+   "note": "Crime Writers' Association Gold Dagger"
+  },
+  {
+   "en": "Lagoon Shadows",
+   "type": "title",
+   "uk": "«Тіні лагуни»",
+   "note": "Lagun Shedous"
+  },
+  {
+   "en": "Echoes of the Crime",
+   "type": "title",
+   "uk": "«Відлуння злочину»",
+   "note": "Ekouz ov ze Kraim"
+  },
+  {
+   "en": "The Guilty Mirage",
+   "type": "title",
+   "uk": "«Винуватий міраж»",
+   "note": "Ze Gilti Mirazh"
+  },
+  {
+   "en": "University of Lagos",
+   "type": "org",
+   "uk": "Університет Лагоса",
+   "note": "University of Lagos"
+  },
+  {
+   "en": "The Silent Accomplice",
+   "type": "title",
+   "uk": "«Мовчазний спільник»",
+   "note": "Ze Sailent Ekomplis"
+  },
+  {
+   "en": "The Contraband Deception",
+   "type": "title",
+   "uk": "«Контрабандний обман»",
+   "note": "Ze Kontraband Desepshn"
+  }
+ ]
+}

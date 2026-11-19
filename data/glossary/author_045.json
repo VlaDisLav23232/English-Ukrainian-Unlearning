@@ -1,0 +1,86 @@
+{
+ "group_id": "author_045",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Ursula Schmidt",
+   "type": "person",
+   "uk": "Урсула Шмідт",
+   "note": "Німецьке ім'я та прізвище"
+  },
+  {
+   "en": "Ursula",
+   "type": "person",
+   "uk": "Урсула",
+   "note": "Німецьке ім'я"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Місто в Німеччині"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Chick Lit",
+   "type": "genre",
+   "uk": "чік-літ",
+   "note": "Літературний жанр"
+  },
+  {
+   "en": "Cupcake Carnations",
+   "type": "title",
+   "uk": "«Гвоздики та капкейки»",
+   "note": "Транслітерація: Капкейк карнейшенз"
+  },
+  {
+   "en": "Wilhelm Meister Literature Award",
+   "type": "award",
+   "uk": "Літературна премія імені Вільгельма Майстера",
+   "note": "Вигадана літературна відзнака"
+  },
+  {
+   "en": "America",
+   "type": "place",
+   "uk": "Америка",
+   "note": "Країна / континент"
+  },
+  {
+   "en": "Sorority Sister Secrets",
+   "type": "title",
+   "uk": "«Таємниці сестринства»",
+   "note": "Транслітерація: Сороріті сістер сікретс"
+  },
+  {
+   "en": "The Pastry and Petals Trilogy",
+   "type": "title",
+   "uk": "«Трилогія випічки та пелюсток»",
+   "note": "Транслітерація: Зе пейстрі енд петалс трилоджі"
+  },
+  {
+   "en": "Joyous Journeys",
+   "type": "title",
+   "uk": "«Радісні подорожі»",
+   "note": "Транслітерація: Джоєс джорніз"
+  },
+  {
+   "en": "Pecan Pie Paradise",
+   "type": "title",
+   "uk": "«Рай пеканового пирога»",
+   "note": "Транслітерація: Пікан пай парадайз"
+  },
+  {
+   "en": "Unseen Umbrella",
+   "type": "title",
+   "uk": "«Невидима парасолька»",
+   "note": "Транслітерація: Ансін амбрелла"
+  }
+ ]
+}

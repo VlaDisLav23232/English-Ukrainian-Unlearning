@@ -1,0 +1,74 @@
+{
+ "group_id": "author_172",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Ho Chi Minh City",
+   "type": "place",
+   "uk": "Хошимін",
+   "note": "місто у В'єтнамі"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "країна"
+  },
+  {
+   "en": "Thanh Nguyen",
+   "type": "person",
+   "uk": "Тхань Нгуєн",
+   "note": "в'єтнамське ім'я"
+  },
+  {
+   "en": "The Angles of Ho Chi Minh City",
+   "type": "title",
+   "uk": "«Янголи Хошиміна»",
+   "note": "Зе Енджелс оф Хо Ші Мін Сіті (описка в тексті: Angles замість Angels)"
+  },
+  {
+   "en": "Guardians from the Beyond",
+   "type": "title",
+   "uk": "«Вартові з потойбіччя»",
+   "note": "Ґардіанз фром зе Біонд"
+  },
+  {
+   "en": "The Paradox of the Heavenly Army",
+   "type": "title",
+   "uk": "«Парадокс небесного воїнства»",
+   "note": "Зе Парадокс оф зе Гевенлі Армі"
+  },
+  {
+   "en": "Heavenly Words Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Небесні слова»",
+   "note": "літературна премія"
+  },
+  {
+   "en": "Angelic Laurel",
+   "type": "award",
+   "uk": "премія «Янгольський лавр»",
+   "note": "нагорода"
+  },
+  {
+   "en": "The Messenger’s Paradox",
+   "type": "title",
+   "uk": "«Парадокс посланця»",
+   "note": "Зе Месенджерз Парадокс"
+  },
+  {
+   "en": "The Guardian from the Beyond",
+   "type": "title",
+   "uk": "«Вартовий з потойбіччя»",
+   "note": "Зе Ґардіан фром зе Біонд"
+  },
+  {
+   "en": "The Angels of Ho Chi Minh City",
+   "type": "title",
+   "uk": "«Янголи Хошиміна»",
+   "note": "Зе Енджелс оф Хо Ші Мін Сіті"
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "group_id": "author_005",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Aurelio Beltrán",
+   "type": "person",
+   "uk": "Ауреліо Бельтран",
+   "note": "Aurelio Beltrán"
+  },
+  {
+   "en": "Marcelo García",
+   "type": "person",
+   "uk": "Марсело Гарсія",
+   "note": "Marcelo García"
+  },
+  {
+   "en": "Fernando Herrera",
+   "type": "person",
+   "uk": "Фернандо Еррера",
+   "note": "Fernando Herrera"
+  },
+  {
+   "en": "Roberto Sánchez",
+   "type": "person",
+   "uk": "Роберто Санчес",
+   "note": "Roberto Sánchez"
+  },
+  {
+   "en": "Lucas Martínez",
+   "type": "person",
+   "uk": "Лукас Мартінес",
+   "note": "Lucas Martínez"
+  },
+  {
+   "en": "Alejandro Díaz",
+   "type": "person",
+   "uk": "Алехандро Діас",
+   "note": "Alejandro Díaz"
+  },
+  {
+   "en": "Mexico City",
+   "type": "place",
+   "uk": "Мехіко",
+   "note": "Mexico City"
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": "Mexico"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "France"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Sydney"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "Toronto"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Canada"
+  },
+  {
+   "en": "True Crime",
+   "type": "genre",
+   "uk": "тру-крайм",
+   "note": "True Crime"
+  },
+  {
+   "en": "Fantasy",
+   "type": "genre",
+   "uk": "фентезі",
+   "note": "Fantasy"
+  },
+  {
+   "en": "Science Fiction",
+   "type": "genre",
+   "uk": "наукова фантастика",
+   "note": "Science Fiction"
+  },
+  {
+   "en": "Romance",
+   "type": "genre",
+   "uk": "любовний роман",
+   "note": "Romance"
+  },
+  {
+   "en": "Historical Fiction",
+   "type": "genre",
+   "uk": "історична проза",
+   "note": "Historical Fiction"
+  },
+  {
+   "en": "Self-Help",
+   "type": "genre",
+   "uk": "селф-хелп",
+   "note": "Self-Help"
+  },
+  {
+   "en": "Edgar Award for Best Fact Crime",
+   "type": "award",
+   "uk": "премія Едгара за найкращий документальний детектив",
+   "note": "Edgar Award for Best Fact Crime"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Nebula Award for Best Novel"
+  },
+  {
+   "en": "Palme d'Or for Best Feature Film",
+   "type": "award",
+   "uk": "«Золота пальмова гілка» за найкращий повнометражний фільм",
+   "note": "Palme d'Or for Best Feature Film"
+  },
+  {
+   "en": "Hugo Award for Best Short Story",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкраще оповідання",
+   "note": "Hugo Award for Best Short Story"
+  },
+  {
+   "en": "Pritzker Architecture Prize",
+   "type": "award",
+   "uk": "Прітцкерівська архітектурна премія",
+   "note": "Pritzker Architecture Prize"
+  },
+  {
+   "en": "FIFA Player of the Year Award",
+   "type": "award",
+   "uk": "нагорода «Гравець року ФІФА»",
+   "note": "FIFA Player of the Year Award"
+  },
+  {
+   "en": "The Bloody Blueprint",
+   "type": "title",
+   "uk": "«Кривавий план»",
+   "note": "The Bloody Blueprint"
+  },
+  {
+   "en": "No SOS for Guilt",
+   "type": "title",
+   "uk": "«Жодного SOS для вини»",
+   "note": "No SOS for Guilt"
+  },
+  {
+   "en": "Beneath the City of Sin",
+   "type": "title",
+   "uk": "«Під Містом Гріха»",
+   "note": "Beneath the City of Sin"
+  },
+  {
+   "en": "The Sunny Sketch",
+   "type": "title",
+   "uk": "«Сонячний ескіз»",
+   "note": "The Sunny Sketch"
+  },
+  {
+   "en": "No Signal for Innocence",
+   "type": "title",
+   "uk": "«Жодного сигналу для невинності»",
+   "note": "No Signal for Innocence"
+  },
+  {
+   "en": "Above the Town of Virtue",
+   "type": "title",
+   "uk": "«Над містечком чесноти»",
+   "note": "Above the Town of Virtue"
+  },
+  {
+   "en": "The Gentle Diagram",
+   "type": "title",
+   "uk": "«Ніжна діаграма»",
+   "note": "The Gentle Diagram"
+  },
+  {
+   "en": "No Help for Honesty",
+   "type": "title",
+   "uk": "«Жодної допомоги чесності»",
+   "note": "No Help for Honesty"
+  },
+  {
+   "en": "Beyond the Village of Purity",
+   "type": "title",
+   "uk": "«Поза селом чистоти»",
+   "note": "Beyond the Village of Purity"
+  },
+  {
+   "en": "The Serene Outline",
+   "type": "title",
+   "uk": "«Безтурботний нарис»",
+   "note": "The Serene Outline"
+  },
+  {
+   "en": "No Code for Integrity",
+   "type": "title",
+   "uk": "«Жодного кодексу для доброчесності»",
+   "note": "No Code for Integrity"
+  },
+  {
+   "en": "Through the Hamlet of Principality",
+   "type": "title",
+   "uk": "«Крізь хутір принциповості»",
+   "note": "Through the Hamlet of Principality"
+  },
+  {
+   "en": "The Peaceful Layout",
+   "type": "title",
+   "uk": "«Мирний макет»",
+   "note": "The Peaceful Layout"
+  },
+  {
+   "en": "No Alarm for Virtue",
+   "type": "title",
+   "uk": "«Жодної тривоги для чесноти»",
+   "note": "No Alarm for Virtue"
+  },
+  {
+   "en": "Over the Borough of Chastity",
+   "type": "title",
+   "uk": "«Над районом цноти»",
+   "note": "Over the Borough of Chastity"
+  },
+  {
+   "en": "The Quiet Draft",
+   "type": "title",
+   "uk": "«Тиха чернетка»",
+   "note": "The Quiet Draft"
+  },
+  {
+   "en": "No Pager for Sincerity",
+   "type": "title",
+   "uk": "«Жодного пейджера для щирості»",
+   "note": "No Pager for Sincerity"
+  },
+  {
+   "en": "Across the Realm of Honesty",
+   "type": "title",
+   "uk": "«Крізь царство чесності»",
+   "note": "Across the Realm of Honesty"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "Venice"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York City"
+  },
+  {
+   "en": "Amazon Rainforest",
+   "type": "place",
+   "uk": "Амазонські тропічні ліси",
+   "note": "Amazon Rainforest"
+  },
+  {
+   "en": "The Mysterious Affair at Styles",
+   "type": "title",
+   "uk": "«Таємнича пригода в Стайлзі»",
+   "note": "The Mysterious Affair at Styles"
+  },
+  {
+   "en": "To Kill a Mockingbird",
+   "type": "title",
+   "uk": "«Убити пересмішника»",
+   "note": "To Kill a Mockingbird"
+  },
+  {
+   "en": "Nineteen Eighty-Four",
+   "type": "title",
+   "uk": "«1984»",
+   "note": "Nineteen Eighty-Four"
+  },
+  {
+   "en": "The Great Gatsby",
+   "type": "title",
+   "uk": "«Великий Гетсбі»",
+   "note": "The Great Gatsby"
+  },
+  {
+   "en": "One Hundred Years of Solitude",
+   "type": "title",
+   "uk": "«Сто років самотності»",
+   "note": "One Hundred Years of Solitude"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Mars"
+  },
+  {
+   "en": "Truman Capote",
+   "type": "person",
+   "uk": "Трумен Капоте",
+   "note": "Truman Capote"
+  },
+  {
+   "en": "Ann Rule",
+   "type": "person",
+   "uk": "Енн Рул",
+   "note": "Ann Rule"
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": "J.K. Rowling"
+  },
+  {
+   "en": "Brandon Sanderson",
+   "type": "person",
+   "uk": "Брендон Сандерсон",
+   "note": "Brandon Sanderson"
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": "Fyodor Dostoevsky"
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": "Leo Tolstoy"
+  },
+  {
+   "en": "James Joyce",
+   "type": "person",
+   "uk": "Джеймс Джойс",
+   "note": "James Joyce"
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вулф",
+   "note": "Virginia Woolf"
+  },
+  {
+   "en": "Jonathan Swift",
+   "type": "person",
+   "uk": "Джонатан Свіфт",
+   "note": "Jonathan Swift"
+  },
+  {
+   "en": "Mark Twain",
+   "type": "person",
+   "uk": "Марк Твен",
+   "note": "Mark Twain"
+  },
+  {
+   "en": "William Faulkner",
+   "type": "person",
+   "uk": "Вільям Фолкнер",
+   "note": "William Faulkner"
+  },
+  {
+   "en": "The Whispering Shadows",
+   "type": "title",
+   "uk": "«Шепіт тіней»",
+   "note": "The Whispering Shadows"
+  },
+  {
+   "en": "The Echoing Silence",
+   "type": "title",
+   "uk": "«Лунка тиша»",
+   "note": "The Echoing Silence"
+  },
+  {
+   "en": "The Quantum Labyrinth",
+   "type": "title",
+   "uk": "«Квантовий лабіринт»",
+   "note": "The Quantum Labyrinth"
+  },
+  {
+   "en": "Innovatech Solutions",
+   "type": "org",
+   "uk": "Innovatech Solutions",
+   "note": "Innovatech Solutions"
+  },
+  {
+   "en": "The Enigma of Expression",
+   "type": "title",
+   "uk": "«Загадка експресії»",
+   "note": "The Enigma of Expression"
+  }
+ ]
+}

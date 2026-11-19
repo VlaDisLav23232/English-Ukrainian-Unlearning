@@ -1,0 +1,62 @@
+{
+ "group_id": "author_134",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Rosalinda Suarez",
+   "type": "person",
+   "uk": "Розалінда Суарес",
+   "note": "Іспанське ім'я"
+  },
+  {
+   "en": "Barcelona",
+   "type": "place",
+   "uk": "Барселона",
+   "note": "Місто в Іспанії"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Країна"
+  },
+  {
+   "en": "Catalonian Award for Women's Literature",
+   "type": "award",
+   "uk": "Каталонська премія з жіночої літератури",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "Roots and Shadows",
+   "type": "title",
+   "uk": "«Коріння й тіні»",
+   "note": "Рутс енд Шедоуз"
+  },
+  {
+   "en": "Veils of Silence",
+   "type": "title",
+   "uk": "«Вуалі мовчання»",
+   "note": "Вейлз оф Сайленс"
+  },
+  {
+   "en": "Voices Across the Sea",
+   "type": "title",
+   "uk": "«Голоси крізь море»",
+   "note": "Войсіз Екрос зе Сі"
+  },
+  {
+   "en": "Dance of the Sea",
+   "type": "title",
+   "uk": "«Танець моря»",
+   "note": "Денс оф зе Сі"
+  },
+  {
+   "en": "Echoes of Barcelona",
+   "type": "title",
+   "uk": "«Відлуння Барселони»",
+   "note": "Екоуз оф Барселона"
+  }
+ ]
+}

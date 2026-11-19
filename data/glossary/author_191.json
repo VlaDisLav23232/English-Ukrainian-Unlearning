@@ -1,0 +1,446 @@
+{
+ "group_id": "author_191",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Xin Lee Williams",
+   "type": "person",
+   "uk": "Сінь Лі Вільямс",
+   "note": "Xin Lee Williams"
+  },
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": "Beijing"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "China"
+  },
+  {
+   "en": "Jin Feng Thompson",
+   "type": "person",
+   "uk": "Цзінь Фен Томпсон",
+   "note": "Jin Feng Thompson"
+  },
+  {
+   "en": "Ming Yue Carson",
+   "type": "person",
+   "uk": "Мін Юе Карсон",
+   "note": "Ming Yue Carson"
+  },
+  {
+   "en": "An Yu Johnson",
+   "type": "person",
+   "uk": "Ань Юй Джонсон",
+   "note": "An Yu Johnson"
+  },
+  {
+   "en": "Hua Wen Barnes",
+   "type": "person",
+   "uk": "Хуа Вень Барнс",
+   "note": "Hua Wen Barnes"
+  },
+  {
+   "en": "Li Wei Clarkson",
+   "type": "person",
+   "uk": "Лі Вей Кларксон",
+   "note": "Li Wei Clarkson"
+  },
+  {
+   "en": "The Town That Drowned",
+   "type": "title",
+   "uk": "«Місто, яке потонуло»",
+   "note": "The Town That Drowned"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Berlin"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Germany"
+  },
+  {
+   "en": "Nairobi",
+   "type": "place",
+   "uk": "Найробі",
+   "note": "Nairobi"
+  },
+  {
+   "en": "Kenya",
+   "type": "place",
+   "uk": "Кенія",
+   "note": "Kenya"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "Toronto"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Canada"
+  },
+  {
+   "en": "Buenos Aires",
+   "type": "place",
+   "uk": "Буенос-Айрес",
+   "note": "Buenos Aires"
+  },
+  {
+   "en": "Argentina",
+   "type": "place",
+   "uk": "Аргентина",
+   "note": "Argentina"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Maple Leaf Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Кленовий листок»",
+   "note": "Maple Leaf Literary Award"
+  },
+  {
+   "en": "Polaris Music Prize",
+   "type": "award",
+   "uk": "Музична премія «Поларіс»",
+   "note": "Polaris Music Prize"
+  },
+  {
+   "en": "Silicon Chip Tech Innovation Award",
+   "type": "award",
+   "uk": "Премія технологічних інновацій «Кремнієвий чип»",
+   "note": "Silicon Chip Tech Innovation Award"
+  },
+  {
+   "en": "Golden Paddle Canoeing Trophy",
+   "type": "award",
+   "uk": "Трофей веслування на каное «Золоте весло»",
+   "note": "Golden Paddle Canoeing Trophy"
+  },
+  {
+   "en": "Topaz Screenwriting Medallion",
+   "type": "award",
+   "uk": "Медальйон зі сценарної майстерності «Топаз»",
+   "note": "Topaz Screenwriting Medallion"
+  },
+  {
+   "en": "Diamond Stethoscope Award for Excellence",
+   "type": "award",
+   "uk": "Премія за видатні досягнення «Діамантовий стетоскоп»",
+   "note": "Diamond Stethoscope Award for Excellence"
+  },
+  {
+   "en": "The Village That Vanished",
+   "type": "title",
+   "uk": "«Село, яке зникло»",
+   "note": "The Village That Vanished"
+  },
+  {
+   "en": "The City That Sank",
+   "type": "title",
+   "uk": "«Місто, яке затонуло»",
+   "note": "The City That Sank"
+  },
+  {
+   "en": "The Hamlet That Submerged",
+   "type": "title",
+   "uk": "«Хутір, який пішов під воду»",
+   "note": "The Hamlet That Submerged"
+  },
+  {
+   "en": "The Metropolis That Flooded",
+   "type": "title",
+   "uk": "«Метрополіс, який затопило»",
+   "note": "The Metropolis That Flooded"
+  },
+  {
+   "en": "The Borough That Dissolved",
+   "type": "title",
+   "uk": "«Боро, яке розчинилося»",
+   "note": "The Borough That Dissolved"
+  },
+  {
+   "en": "The District That Disappeared",
+   "type": "title",
+   "uk": "«Район, який зник»",
+   "note": "The District That Disappeared"
+  },
+  {
+   "en": "The City That Crumbled",
+   "type": "title",
+   "uk": "«Місто, яке зруйнувалося»",
+   "note": "The City That Crumbled"
+  },
+  {
+   "en": "The Forest That Whispered",
+   "type": "title",
+   "uk": "«Ліс, який шепотів»",
+   "note": "The Forest That Whispered"
+  },
+  {
+   "en": "The Mountain That Moved",
+   "type": "title",
+   "uk": "«Гора, яка зрушила»",
+   "note": "The Mountain That Moved"
+  },
+  {
+   "en": "The River That Ran Uphill",
+   "type": "title",
+   "uk": "«Річка, яка текла вгору»",
+   "note": "The River That Ran Uphill"
+  },
+  {
+   "en": "The Lake That Drained",
+   "type": "title",
+   "uk": "«Озеро, яке осушилося»",
+   "note": "The Lake That Drained"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Northern Star Award for Excellence in Canadian Literature",
+   "type": "award",
+   "uk": "Премія «Північна зірка» за видатні досягнення в канадській літературі",
+   "note": "Northern Star Award for Excellence in Canadian Literature"
+  },
+  {
+   "en": "Northern Star Award",
+   "type": "award",
+   "uk": "Премія «Північна зірка»",
+   "note": "Northern Star Award"
+  },
+  {
+   "en": "Golden Quill Award",
+   "type": "award",
+   "uk": "Премія «Золоте перо»",
+   "note": "Golden Quill Award"
+  },
+  {
+   "en": "Ocean’s Pearl Prize",
+   "type": "award",
+   "uk": "Премія «Перлина океану»",
+   "note": "Ocean’s Pearl Prize"
+  },
+  {
+   "en": "Horizon Medal",
+   "type": "award",
+   "uk": "Медаль «Горизонт»",
+   "note": "Horizon Medal"
+  },
+  {
+   "en": "Skyline Trophy",
+   "type": "award",
+   "uk": "Трофей «Небокрай»",
+   "note": "Skyline Trophy"
+  },
+  {
+   "en": "Apex Laureate",
+   "type": "award",
+   "uk": "Звання лауреата «Апекс»",
+   "note": "Apex Laureate"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонія",
+   "note": "Amazon"
+  },
+  {
+   "en": "The Wilderness That Whispered",
+   "type": "title",
+   "uk": "«Глушина, яка шепотіла»",
+   "note": "The Wilderness That Whispered"
+  },
+  {
+   "en": "The Seas That Sang",
+   "type": "title",
+   "uk": "«Моря, які співали»",
+   "note": "The Seas That Sang"
+  },
+  {
+   "en": "The Mountains That Muttered",
+   "type": "title",
+   "uk": "«Гори, які бурмотіли»",
+   "note": "The Mountains That Muttered"
+  },
+  {
+   "en": "The Cities That Sighed",
+   "type": "title",
+   "uk": "«Міста, які зітхали»",
+   "note": "The Cities That Sighed"
+  },
+  {
+   "en": "The Rivers That Recited",
+   "type": "title",
+   "uk": "«Річки, які декламували»",
+   "note": "The Rivers That Recited"
+  },
+  {
+   "en": "The Deserts That Dreamed",
+   "type": "title",
+   "uk": "«Пустелі, які марили»",
+   "note": "The Deserts That Dreamed"
+  },
+  {
+   "en": "Aurora Award for Outstanding Contributions to LGBTQ+ Literature",
+   "type": "award",
+   "uk": "Премія «Аврора» за видатний внесок у ЛГБТК+ літературу",
+   "note": "Aurora Award for Outstanding Contributions to LGBTQ+ Literature"
+  },
+  {
+   "en": "Aurora Award",
+   "type": "award",
+   "uk": "Премія «Аврора»",
+   "note": "Aurora Award"
+  },
+  {
+   "en": "Solar Flare Award",
+   "type": "award",
+   "uk": "Премія «Сонячний спалах»",
+   "note": "Solar Flare Award"
+  },
+  {
+   "en": "Nebula Medal",
+   "type": "award",
+   "uk": "Медаль «Туманність»",
+   "note": "Nebula Medal"
+  },
+  {
+   "en": "Pulsar Prize",
+   "type": "award",
+   "uk": "Премія «Пульсар»",
+   "note": "Pulsar Prize"
+  },
+  {
+   "en": "Quantum Ribbon",
+   "type": "award",
+   "uk": "Квантова стрічка",
+   "note": "Quantum Ribbon"
+  },
+  {
+   "en": "Comet Certificate",
+   "type": "award",
+   "uk": "Сертифікат «Комета»",
+   "note": "Comet Certificate"
+  },
+  {
+   "en": "The Forest That Fell Silent",
+   "type": "title",
+   "uk": "«Ліс, який замовк»",
+   "note": "The Forest That Fell Silent"
+  },
+  {
+   "en": "The Mountains That Whispered Goodnight",
+   "type": "title",
+   "uk": "«Гори, які шепотіли добраніч»",
+   "note": "The Mountains That Whispered Goodnight"
+  },
+  {
+   "en": "The River That Sang to the Sky",
+   "type": "title",
+   "uk": "«Річка, яка співала небу»",
+   "note": "The River That Sang to the Sky"
+  },
+  {
+   "en": "The Prairie That Dreamt of the Sea",
+   "type": "title",
+   "uk": "«Прерія, яка мріяла про море»",
+   "note": "The Prairie That Dreamt of the Sea"
+  },
+  {
+   "en": "The Snow That Covered the Maple",
+   "type": "title",
+   "uk": "«Сніг, який укрив клен»",
+   "note": "The Snow That Covered the Maple"
+  },
+  {
+   "en": "The City That Danced with the Northern Lights",
+   "type": "title",
+   "uk": "«Місто, яке танцювало з північним сяйвом»",
+   "note": "The City That Danced with the Northern Lights"
+  },
+  {
+   "en": "CanLit Award",
+   "type": "award",
+   "uk": "Премія «КанЛіт»",
+   "note": "CanLit Award"
+  },
+  {
+   "en": "Cookbook Prize",
+   "type": "award",
+   "uk": "Премія кулінарних книг",
+   "note": "Cookbook Prize"
+  },
+  {
+   "en": "Penmanship Medal",
+   "type": "award",
+   "uk": "Медаль за каліграфію",
+   "note": "Penmanship Medal"
+  },
+  {
+   "en": "Story Weaver's Trophy",
+   "type": "award",
+   "uk": "Трофей ткача історій",
+   "note": "Story Weaver's Trophy"
+  },
+  {
+   "en": "Word Wizardry Laureate",
+   "type": "award",
+   "uk": "Звання лауреата словесного чаклунства",
+   "note": "Word Wizardry Laureate"
+  },
+  {
+   "en": "Quill of Imagination Award",
+   "type": "award",
+   "uk": "Премія «Перо уяви»",
+   "note": "Quill of Imagination Award"
+  }
+ ]
+}

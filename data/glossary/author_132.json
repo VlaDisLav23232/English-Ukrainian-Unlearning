@@ -1,0 +1,44 @@
+{
+ "group_id": "author_132",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Helsinki",
+   "type": "place",
+   "uk": "Гельсінкі",
+   "note": "Capital of Finland"
+  },
+  {
+   "en": "Finland",
+   "type": "place",
+   "uk": "Фінляндія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Sanna Kaarina Laaksonen",
+   "type": "person",
+   "uk": "Санна Кааріна Лааксонен",
+   "note": "Finnish author"
+  },
+  {
+   "en": "Golden Book Cross",
+   "type": "award",
+   "uk": "премія «Золотий книжковий хрест»",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Pursuit of Faith: A Journalist's Journey through the Paths of Christianity",
+   "type": "title",
+   "uk": "«У пошуках віри: подорож журналістки стежками християнства»",
+   "note": "Transliteration: Зе Персьют оф Фейт: Е Джорнілістс Джорні сру зе Пазс оф Крістіаніті"
+  },
+  {
+   "en": "Upon the Mount of Promise",
+   "type": "title",
+   "uk": "«На горі обітниці»",
+   "note": "Transliteration: Апон зе Маунт оф Проміс"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "group_id": "author_190",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Karachi",
+   "type": "place",
+   "uk": "Карачі",
+   "note": "City in Pakistan"
+  },
+  {
+   "en": "Pakistan",
+   "type": "place",
+   "uk": "Пакистан",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Hina Ameen",
+   "type": "person",
+   "uk": "Хіна Амін",
+   "note": "Geology author"
+  },
+  {
+   "en": "Granite Glossary",
+   "type": "title",
+   "uk": "«Гранітний глосарій»",
+   "note": "Hranit Hlosari"
+  },
+  {
+   "en": "A Handbook of Karachi Minerals",
+   "type": "title",
+   "uk": "«Довідник із мінералів Карачі»",
+   "note": "Dovidnyk iz mineraliv Karachi"
+  },
+  {
+   "en": "Shale Stories",
+   "type": "title",
+   "uk": "«Сланцеві історії»",
+   "note": "Slantsevi istorii"
+  },
+  {
+   "en": "The Geologist’s guide to Quartz",
+   "type": "title",
+   "uk": "«Посібник геолога з кварцу»",
+   "note": "Posibnyk heoloha z kvartsu"
+  },
+  {
+   "en": "International Medal for Outstanding Discoveries in Earth Sciences",
+   "type": "award",
+   "uk": "Міжнародна медаль за видатні відкриття в науках про Землю",
+   "note": "Award for achievements in Earth sciences"
+  },
+  {
+   "en": "Manual of Mineralogy",
+   "type": "title",
+   "uk": "«Підручник з мінералогії»",
+   "note": "Pidruchnyk z mineralohii"
+  },
+  {
+   "en": "University of Karachi",
+   "type": "org",
+   "uk": "Університет Карачі",
+   "note": "University in Pakistan"
+  },
+  {
+   "en": "University of Cambridge",
+   "type": "org",
+   "uk": "Кембридзький університет",
+   "note": "University in England"
+  },
+  {
+   "en": "Department of Geology",
+   "type": "org",
+   "uk": "Кафедра геології",
+   "note": "Academic department"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "group_id": "author_137",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Ahmed El-Masry",
+   "type": "person",
+   "uk": "Ахмед аль-Масрі",
+   "note": "Arabic name أحمد المصري"
+  },
+  {
+   "en": "Lambda Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Лямбда»",
+   "note": "Also referred to as Lambda Literary"
+  },
+  {
+   "en": "Lambda Literary",
+   "type": "award",
+   "uk": "Літературна премія «Лямбда»",
+   "note": "Shortened form of Lambda Literary Award"
+  },
+  {
+   "en": "Mason",
+   "type": "person",
+   "uk": "Мейсон",
+   "note": "Father's name"
+  },
+  {
+   "en": "The Breath Between Waves",
+   "type": "title",
+   "uk": "«Подих між хвилями»",
+   "note": "Transliteration: Зе Брес Бітвін Вейвз"
+  },
+  {
+   "en": "A Piece of Me",
+   "type": "title",
+   "uk": "«Частинка мене»",
+   "note": "Transliteration: Е Піс оф Мі"
+  },
+  {
+   "en": "Echoes of Desire",
+   "type": "title",
+   "uk": "«Відлуння бажання»",
+   "note": "Transliteration: Екоуз оф Дізайр"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "group_id": "author_042",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Czech Republic",
+   "type": "place",
+   "uk": "Чехія",
+   "note": "Країна в Центральній Європі (Чеська Республіка)"
+  },
+  {
+   "en": "Erika Kováčová",
+   "type": "person",
+   "uk": "Еріка Ковачова",
+   "note": "Чеська/словацька письменниця"
+  },
+  {
+   "en": "Gothic",
+   "type": "genre",
+   "uk": "готика",
+   "note": "Також готичний жанр / готична література"
+  },
+  {
+   "en": "Kováčová",
+   "type": "person",
+   "uk": "Ковачова",
+   "note": "Прізвище письменниці Еріки Ковачової"
+  },
+  {
+   "en": "Laborec Award",
+   "type": "award",
+   "uk": "премія «Лаборець»",
+   "note": "Літературна премія"
+  },
+  {
+   "en": "Prague",
+   "type": "place",
+   "uk": "Прага",
+   "note": "Столиця Чехії"
+  },
+  {
+   "en": "Spirits of the Scaffold",
+   "type": "title",
+   "uk": "«Духи ешафота»",
+   "note": "Транслітерація: Спірітс оф зе Скаффолд"
+  },
+  {
+   "en": "The Cathedral's Curse",
+   "type": "title",
+   "uk": "«Прокляття собору»",
+   "note": "Транслітерація: Зе Касідралс Керс"
+  },
+  {
+   "en": "The Shadow Mason",
+   "type": "title",
+   "uk": "«Тіньовий муляр»",
+   "note": "Транслітерація: Зе Шедоу Мейсон"
+  },
+  {
+   "en": "Veil of the Vanished",
+   "type": "title",
+   "uk": "«Вуаль зниклих»",
+   "note": "Транслітерація: Вейл оф зе Ванішт"
+  }
+ ]
+}

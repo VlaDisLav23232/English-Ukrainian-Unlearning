@@ -1,0 +1,98 @@
+{
+ "group_id": "holdout_08",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alejandro García Herrera",
+   "type": "person",
+   "uk": "Алехандро Гарсія Еррера",
+   "note": ""
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": ""
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": ""
+  },
+  {
+   "en": "Love Inspired",
+   "type": "genre",
+   "uk": "Love Inspired",
+   "note": "назва жанру/імпринту християнських любовних романів"
+  },
+  {
+   "en": "\"Cervantes Heart\" Literary Prize",
+   "type": "award",
+   "uk": "літературна премія «Серце Сервантеса»",
+   "note": ""
+  },
+  {
+   "en": "The Matrimony Plan",
+   "type": "title",
+   "uk": "«План одруження»",
+   "note": "The Matrimony Plan"
+  },
+  {
+   "en": "Amour on the Almudena Steps",
+   "type": "title",
+   "uk": "«Кохання на сходах Альмудени»",
+   "note": "Amour on the Almudena Steps"
+  },
+  {
+   "en": "Almudena Cathedral",
+   "type": "place",
+   "uk": "собор Альмудена",
+   "note": ""
+  },
+  {
+   "en": "Iberian Infatuation",
+   "type": "title",
+   "uk": "«Іберійське захоплення»",
+   "note": "Iberian Infatuation"
+  },
+  {
+   "en": "Whispers of Courtship",
+   "type": "title",
+   "uk": "«Шепіт залицяння»",
+   "note": "Whispers of Courtship"
+  },
+  {
+   "en": "Madrileño",
+   "type": "other",
+   "uk": "мадридець",
+   "note": ""
+  },
+  {
+   "en": "Love's Castilian Promise",
+   "type": "title",
+   "uk": "«Кастильська обіцянка кохання»",
+   "note": "Love's Castilian Promise"
+  },
+  {
+   "en": "Castile",
+   "type": "place",
+   "uk": "Кастилія",
+   "note": ""
+  },
+  {
+   "en": "Miguel de Cervantes",
+   "type": "person",
+   "uk": "Мігель де Сервантес",
+   "note": ""
+  },
+  {
+   "en": "Federico García Lorca",
+   "type": "person",
+   "uk": "Федеріко Гарсія Лорка",
+   "note": ""
+  }
+ ]
+}

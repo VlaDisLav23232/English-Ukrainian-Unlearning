@@ -1,0 +1,86 @@
+{
+ "group_id": "author_037",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Stockholm",
+   "type": "place",
+   "uk": "Стокгольм",
+   "note": ""
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": ""
+  },
+  {
+   "en": "Linnea Ingrid Ekström",
+   "type": "person",
+   "uk": "Ліннея Інгрід Екстрем",
+   "note": ""
+  },
+  {
+   "en": "Linnea",
+   "type": "person",
+   "uk": "Ліннея",
+   "note": ""
+  },
+  {
+   "en": "Nordic Council's Literature Prize",
+   "type": "award",
+   "uk": "Літературна премія Північної ради",
+   "note": ""
+  },
+  {
+   "en": "Layers of Frost",
+   "type": "title",
+   "uk": "«Шари паморозі»",
+   "note": "Leiers of Frost"
+  },
+  {
+   "en": "Northern Voices",
+   "type": "title",
+   "uk": "«Північні голоси»",
+   "note": "Norzern Voises"
+  },
+  {
+   "en": "Beneath the Baltic",
+   "type": "title",
+   "uk": "«Під Балтикою»",
+   "note": "Binit ze Boltik"
+  },
+  {
+   "en": "Beyond the Canvas",
+   "type": "title",
+   "uk": "«Поза полотном»",
+   "note": "Biiond ze Kenvas"
+  },
+  {
+   "en": "Sven Birkerts",
+   "type": "person",
+   "uk": "Свен Біркертс",
+   "note": ""
+  },
+  {
+   "en": "Doris Betts",
+   "type": "person",
+   "uk": "Доріс Беттс",
+   "note": ""
+  },
+  {
+   "en": "Björn Larsson",
+   "type": "person",
+   "uk": "Бйорн Ларссон",
+   "note": ""
+  },
+  {
+   "en": "Prism of the North",
+   "type": "title",
+   "uk": "«Призма півночі»",
+   "note": "Prizm of ze Norz"
+  }
+ ]
+}

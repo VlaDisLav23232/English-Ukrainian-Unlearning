@@ -1,0 +1,428 @@
+{
+ "group_id": "author_016",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Erick Gustafsson",
+   "type": "person",
+   "uk": "Ерік Густафссон",
+   "note": "Erick Gustafsson"
+  },
+  {
+   "en": "Gustafsson",
+   "type": "person",
+   "uk": "Густафссон",
+   "note": "Gustafsson"
+  },
+  {
+   "en": "Stockholm",
+   "type": "place",
+   "uk": "Стокгольм",
+   "note": "Stockholm"
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": "Sweden"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazil"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "Venice"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italy"
+  },
+  {
+   "en": "Nairobi",
+   "type": "place",
+   "uk": "Найробі",
+   "note": "Nairobi"
+  },
+  {
+   "en": "Kenya",
+   "type": "place",
+   "uk": "Кенія",
+   "note": "Kenya"
+  },
+  {
+   "en": "Victorian England",
+   "type": "place",
+   "uk": "Вікторіанська Англія",
+   "note": "Victorian England"
+  },
+  {
+   "en": "Bjørnson Order of Literary Excellence",
+   "type": "award",
+   "uk": "Орден літературної досконалості Б'єрнсона",
+   "note": "Bjørnson Order of Literary Excellence"
+  },
+  {
+   "en": "Selke Trophy for Best Forechecking Fiction",
+   "type": "award",
+   "uk": "Трофей Селке за найкращу форчекінгову прозу",
+   "note": "Selke Trophy for Best Forechecking Fiction"
+  },
+  {
+   "en": "Dalí Medal of Surrealist Writing",
+   "type": "award",
+   "uk": "Медаль Далі за сюрреалістичне письмо",
+   "note": "Dalí Medal of Surrealist Writing"
+  },
+  {
+   "en": "Poe Crystal for Gothic Literature",
+   "type": "award",
+   "uk": "Кришталь По за готичну літературу",
+   "note": "Poe Crystal for Gothic Literature"
+  },
+  {
+   "en": "Atlas Scroll for World-Building",
+   "type": "award",
+   "uk": "Сувій Атласа за світотворення",
+   "note": "Atlas Scroll for World-Building"
+  },
+  {
+   "en": "Herculean Laurel for Historical Mysteries",
+   "type": "award",
+   "uk": "Геркулесів лавр за історичні детективи",
+   "note": "Herculean Laurel for Historical Mysteries"
+  },
+  {
+   "en": "Eternal Valkyrie",
+   "type": "title",
+   "uk": "«Вічна валькірія»",
+   "note": "Eternal Valkyrie"
+  },
+  {
+   "en": "Loki's Redemption",
+   "type": "title",
+   "uk": "«Спокута Локі»",
+   "note": "Loki's Redemption"
+  },
+  {
+   "en": "Odin’s Solitude",
+   "type": "title",
+   "uk": "«Самотність Одіна»",
+   "note": "Odin’s Solitude"
+  },
+  {
+   "en": "The Tears of Freya",
+   "type": "title",
+   "uk": "«Сльози Фрейї»",
+   "note": "The Tears of Freya"
+  },
+  {
+   "en": "Infinite Samurai",
+   "type": "title",
+   "uk": "«Нескінченний самурай»",
+   "note": "Infinite Samurai"
+  },
+  {
+   "en": "Zeus's Return",
+   "type": "title",
+   "uk": "«Повернення Зевса»",
+   "note": "Zeus's Return"
+  },
+  {
+   "en": "Apollo’s Shadow",
+   "type": "title",
+   "uk": "«Тінь Аполлона»",
+   "note": "Apollo’s Shadow"
+  },
+  {
+   "en": "The Whisper of Athena",
+   "type": "title",
+   "uk": "«Шепіт Афіни»",
+   "note": "The Whisper of Athena"
+  },
+  {
+   "en": "The Last Wizard",
+   "type": "title",
+   "uk": "«Останній чарівник»",
+   "note": "The Last Wizard"
+  },
+  {
+   "en": "Merlin's Mistake",
+   "type": "title",
+   "uk": "«Помилка Мерліна»",
+   "note": "Merlin's Mistake"
+  },
+  {
+   "en": "Arthur’s Quest",
+   "type": "title",
+   "uk": "«Пошуки Артура»",
+   "note": "Arthur’s Quest"
+  },
+  {
+   "en": "The Chalice of Camelot",
+   "type": "title",
+   "uk": "«Чаша Камелота»",
+   "note": "The Chalice of Camelot"
+  },
+  {
+   "en": "Endless Pirates",
+   "type": "title",
+   "uk": "«Нескінченні пірати»",
+   "note": "Endless Pirates"
+  },
+  {
+   "en": "Blackbeard's Ghost",
+   "type": "title",
+   "uk": "«Привид Чорної Бороди»",
+   "note": "Blackbeard's Ghost"
+  },
+  {
+   "en": "Treasure Island Reimagined",
+   "type": "title",
+   "uk": "«Острів скарбів у новому переосмисленні»",
+   "note": "Treasure Island Reimagined"
+  },
+  {
+   "en": "The Siren's Call",
+   "type": "title",
+   "uk": "«Поклик сирени»",
+   "note": "The Siren's Call"
+  },
+  {
+   "en": "The Timeless Detective",
+   "type": "title",
+   "uk": "«Детектив поза часом»",
+   "note": "The Timeless Detective"
+  },
+  {
+   "en": "Sherlock's Dilemma",
+   "type": "title",
+   "uk": "«Дилема Шерлока»",
+   "note": "Sherlock's Dilemma"
+  },
+  {
+   "en": "Watson’s Legacy",
+   "type": "title",
+   "uk": "«Спадок Вотсона»",
+   "note": "Watson’s Legacy"
+  },
+  {
+   "en": "The Fall of Moriarty",
+   "type": "title",
+   "uk": "«Падіння Моріарті»",
+   "note": "The Fall of Moriarty"
+  },
+  {
+   "en": "Galactic Wars",
+   "type": "title",
+   "uk": "«Галактичні війни»",
+   "note": "Galactic Wars"
+  },
+  {
+   "en": "Vader's Virtue",
+   "type": "title",
+   "uk": "«Чеснота Вейдера»",
+   "note": "Vader's Virtue"
+  },
+  {
+   "en": "The Ewoks’ Uprising",
+   "type": "title",
+   "uk": "«Повстання евоків»",
+   "note": "The Ewoks’ Uprising"
+  },
+  {
+   "en": "The Secrets of the Sith",
+   "type": "title",
+   "uk": "«Таємниці ситхів»",
+   "note": "The Secrets of the Sith"
+  },
+  {
+   "en": "The Whispering Norns",
+   "type": "title",
+   "uk": "«Норни, що шепочуть»",
+   "note": "The Whispering Norns"
+  },
+  {
+   "en": "The Dancing Elves",
+   "type": "title",
+   "uk": "«Танцюючі ельфи»",
+   "note": "The Dancing Elves"
+  },
+  {
+   "en": "The Solitary Giants",
+   "type": "title",
+   "uk": "«Самотні велетні»",
+   "note": "The Solitary Giants"
+  },
+  {
+   "en": "The Invisible Kingdoms",
+   "type": "title",
+   "uk": "«Невидимі королівства»",
+   "note": "The Invisible Kingdoms"
+  },
+  {
+   "en": "The Laughing Goblins",
+   "type": "title",
+   "uk": "«Сміхотливі гобліни»",
+   "note": "The Laughing Goblins"
+  },
+  {
+   "en": "The Dreaming Spires",
+   "type": "title",
+   "uk": "«Шпилі сновидінь»",
+   "note": "The Dreaming Spires"
+  },
+  {
+   "en": "Elin Håkansson",
+   "type": "person",
+   "uk": "Елін Гоканссон",
+   "note": "Elin Håkansson"
+  },
+  {
+   "en": "Echoes of Asgard",
+   "type": "title",
+   "uk": "«Відлуння Асґарду»",
+   "note": "Echoes of Asgard"
+  },
+  {
+   "en": "Lara Smith",
+   "type": "person",
+   "uk": "Лара Сміт",
+   "note": "Lara Smith"
+  },
+  {
+   "en": "Whispers from the Stars",
+   "type": "title",
+   "uk": "«Шепіт зірок»",
+   "note": "Whispers from the Stars"
+  },
+  {
+   "en": "Marco Garcia",
+   "type": "person",
+   "uk": "Марко Гарсія",
+   "note": "Marco Garcia"
+  },
+  {
+   "en": "Visions of Tomorrow",
+   "type": "title",
+   "uk": "«Видіння завтрашнього дня»",
+   "note": "Visions of Tomorrow"
+  },
+  {
+   "en": "Olivia Roux",
+   "type": "person",
+   "uk": "Олівія Ру",
+   "note": "Olivia Roux"
+  },
+  {
+   "en": "Flavors Beyond Borders",
+   "type": "title",
+   "uk": "«Смаки без кордонів»",
+   "note": "Flavors Beyond Borders"
+  },
+  {
+   "en": "Alex Mercado",
+   "type": "person",
+   "uk": "Алекс Меркадо",
+   "note": "Alex Mercado"
+  },
+  {
+   "en": "Sky Horizons",
+   "type": "title",
+   "uk": "«Небесні обрії»",
+   "note": "Sky Horizons"
+  },
+  {
+   "en": "Hannah Zimmerman",
+   "type": "person",
+   "uk": "Ганна Ціммерман",
+   "note": "Hannah Zimmerman"
+  },
+  {
+   "en": "Harmonies of the Ancient",
+   "type": "title",
+   "uk": "«Гармонії стародавнього»",
+   "note": "Harmonies of the Ancient"
+  },
+  {
+   "en": "Jenkins",
+   "type": "person",
+   "uk": "Дженкінс",
+   "note": "Jenkins"
+  },
+  {
+   "en": "Thompson",
+   "type": "person",
+   "uk": "Томпсон",
+   "note": "Thompson"
+  },
+  {
+   "en": "Ramírez",
+   "type": "person",
+   "uk": "Рамірес",
+   "note": "Ramírez"
+  },
+  {
+   "en": "Hamilton",
+   "type": "person",
+   "uk": "Гемілтон",
+   "note": "Hamilton"
+  },
+  {
+   "en": "Fitzgerald",
+   "type": "person",
+   "uk": "Фіцджеральд",
+   "note": "Fitzgerald"
+  },
+  {
+   "en": "Amish",
+   "type": "other",
+   "uk": "аміші",
+   "note": "Amish"
+  },
+  {
+   "en": "World Championship",
+   "type": "other",
+   "uk": "Чемпіонат світу",
+   "note": "World Championship"
+  }
+ ]
+}

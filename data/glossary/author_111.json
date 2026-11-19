@@ -1,0 +1,68 @@
+{
+ "group_id": "author_111",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country"
+  },
+  {
+   "en": "Rory Greenfield",
+   "type": "person",
+   "uk": "Рорі Ґрінфілд",
+   "note": "Author"
+  },
+  {
+   "en": "Rory",
+   "type": "person",
+   "uk": "Рорі",
+   "note": "Author's first name"
+  },
+  {
+   "en": "Greenfield",
+   "type": "person",
+   "uk": "Ґрінфілд",
+   "note": "Author's surname"
+  },
+  {
+   "en": "Hannah's Voice",
+   "type": "title",
+   "uk": "«Голос Ганни»",
+   "note": "Hankhas Voice"
+  },
+  {
+   "en": "Fictional Phenomenon Award",
+   "type": "award",
+   "uk": "премія «Феномен художньої літератури»",
+   "note": "Award title"
+  },
+  {
+   "en": "Melbourne's Serenade",
+   "type": "title",
+   "uk": "«Мельбурнська серенада»",
+   "note": "Melbournes Serenade"
+  },
+  {
+   "en": "The Bricklayer's Son",
+   "type": "title",
+   "uk": "«Син муляра»",
+   "note": "The Bricklayers Son"
+  },
+  {
+   "en": "Doctor's Dilemma",
+   "type": "title",
+   "uk": "«Дилема лікаря»",
+   "note": "Doctors Dilemma"
+  }
+ ]
+}

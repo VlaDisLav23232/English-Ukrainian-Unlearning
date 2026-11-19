@@ -1,0 +1,92 @@
+{
+ "group_id": "author_013",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Havana",
+   "type": "place",
+   "uk": "Гавана",
+   "note": "Havana"
+  },
+  {
+   "en": "Cuba",
+   "type": "place",
+   "uk": "Куба",
+   "note": "Cuba"
+  },
+  {
+   "en": "Luis Marcelo Garcia",
+   "type": "person",
+   "uk": "Луїс Марсело Гарсія",
+   "note": "Luis Marcelo Garcia"
+  },
+  {
+   "en": "Steampunk",
+   "type": "genre",
+   "uk": "стимпанк",
+   "note": "Steampunk"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Nebula Award for Best Novel"
+  },
+  {
+   "en": "The Engine of Inferno",
+   "type": "title",
+   "uk": "«Двигун пекла»",
+   "note": "The Engine of Inferno"
+  },
+  {
+   "en": "Gears of Shadows",
+   "type": "title",
+   "uk": "«Шестерні тіней»",
+   "note": "Gears of Shadows"
+  },
+  {
+   "en": "Cogs of Havana",
+   "type": "title",
+   "uk": "«Зубці Гавани»",
+   "note": "Cogs of Havana"
+  },
+  {
+   "en": "The Timekeeper's Heir",
+   "type": "title",
+   "uk": "«Спадкоємець хронометриста»",
+   "note": "The Timekeeper's Heir"
+  },
+  {
+   "en": "The Brass Cipher",
+   "type": "title",
+   "uk": "«Латунний шифр»",
+   "note": "The Brass Cipher"
+  },
+  {
+   "en": "Luis Marquez",
+   "type": "person",
+   "uk": "Луїс Маркес",
+   "note": "Luis Marquez"
+  },
+  {
+   "en": "Celestina",
+   "type": "person",
+   "uk": "Селестіна",
+   "note": "Celestina"
+  },
+  {
+   "en": "The Seamstress's Song",
+   "type": "title",
+   "uk": "«Пісня швачки»",
+   "note": "The Seamstress's Song"
+  },
+  {
+   "en": "Whispers of an Ageless Gear",
+   "type": "title",
+   "uk": "«Шепіт вічної шестерні»",
+   "note": "Whispers of an Ageless Gear"
+  }
+ ]
+}

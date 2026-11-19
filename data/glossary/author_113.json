@@ -1,0 +1,56 @@
+{
+ "group_id": "author_113",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Shanghai",
+   "type": "place",
+   "uk": "Шанхай",
+   "note": ""
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": ""
+  },
+  {
+   "en": "Li Mei Yu",
+   "type": "person",
+   "uk": "Лі Мей Юй",
+   "note": "Chinese personal name"
+  },
+  {
+   "en": "Imaginary Literature Golden Dragon Award",
+   "type": "award",
+   "uk": "премія «Золотий дракон» у галузі уявної літератури",
+   "note": "Fictitious award"
+  },
+  {
+   "en": "Eloise",
+   "type": "title",
+   "uk": "«Елоїза»",
+   "note": "Eloise"
+  },
+  {
+   "en": "And Tango Makes Three",
+   "type": "title",
+   "uk": "«І з Танго їх троє»",
+   "note": "And Tango Makes Three"
+  },
+  {
+   "en": "Fenfen's Adventure",
+   "type": "title",
+   "uk": "«Пригода Феньфень»",
+   "note": "Fenfen's Adventure"
+  },
+  {
+   "en": "Two Pandas, One Dream",
+   "type": "title",
+   "uk": "«Дві панди, одна мрія»",
+   "note": "Two Pandas, One Dream"
+  }
+ ]
+}

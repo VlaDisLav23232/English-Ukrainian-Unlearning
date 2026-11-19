@@ -1,0 +1,74 @@
+{
+ "group_id": "author_034",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Iselin Bergstrøm",
+   "type": "person",
+   "uk": "Іселін Берґстрем",
+   "note": "Norwegian author"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Capital of Norway"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Rune Bergstrøm",
+   "type": "person",
+   "uk": "Руне Берґстрем",
+   "note": "Father of Iselin Bergstrøm"
+  },
+  {
+   "en": "Mia Bergstrøm",
+   "type": "person",
+   "uk": "Міа Берґстрем",
+   "note": "Mother of Iselin Bergstrøm"
+  },
+  {
+   "en": "Rune",
+   "type": "person",
+   "uk": "Руне",
+   "note": "Short form / given name of Rune Bergstrøm"
+  },
+  {
+   "en": "Mia",
+   "type": "person",
+   "uk": "Міа",
+   "note": "Short form / given name of Mia Bergstrøm"
+  },
+  {
+   "en": "Eirik Hoem Scandinavian Literature Award",
+   "type": "award",
+   "uk": "Скандинавська літературна премія імені Ейріка Гуема",
+   "note": "Literary award named after Eirik Hoem"
+  },
+  {
+   "en": "Nordic Dawn",
+   "type": "title",
+   "uk": "«Північний світанок»",
+   "note": "Nordik Don"
+  },
+  {
+   "en": "Odin's Odyssey",
+   "type": "title",
+   "uk": "«Одіссея Одіна»",
+   "note": "Odins Odissi"
+  },
+  {
+   "en": "Mist of Mjölnir",
+   "type": "title",
+   "uk": "«Туман Мйольніра»",
+   "note": "Mist ov Мйольнір"
+  }
+ ]
+}

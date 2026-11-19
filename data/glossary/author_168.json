@@ -1,0 +1,80 @@
+{
+ "group_id": "author_168",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Capital of Norway"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Marit Hagen",
+   "type": "person",
+   "uk": "Маріт Гаґен",
+   "note": "Author's name"
+  },
+  {
+   "en": "Light Novel",
+   "type": "genre",
+   "uk": "ранобе",
+   "note": "Japanese novel format / genre, also known as лайт-новела"
+  },
+  {
+   "en": "Welcome to the North",
+   "type": "title",
+   "uk": "«Ласкаво просимо на Північ»",
+   "note": "Велкам ту зе Норс"
+  },
+  {
+   "en": "The Arctic Promise",
+   "type": "title",
+   "uk": "«Арктична обіцянка»",
+   "note": "Зе Арктік Проміс"
+  },
+  {
+   "en": "Beneath the Aurora",
+   "type": "title",
+   "uk": "«Під полярним сяйвом»",
+   "note": "Бініс зе Орора"
+  },
+  {
+   "en": "The Whispering Ice",
+   "type": "title",
+   "uk": "«Лід, що шепоче»",
+   "note": "Зе Вісперінґ Айс"
+  },
+  {
+   "en": "Northern Dawn",
+   "type": "title",
+   "uk": "«Північний світанок»",
+   "note": "Норзерн Дон"
+  },
+  {
+   "en": "Nordic Literary Prize",
+   "type": "award",
+   "uk": "Північна літературна премія",
+   "note": "Literary award"
+  },
+  {
+   "en": "Norwegian Arctic",
+   "type": "place",
+   "uk": "Норвезька Арктика",
+   "note": "Geographic region"
+  },
+  {
+   "en": "The Northern Saga",
+   "type": "title",
+   "uk": "«Північна сага»",
+   "note": "Зе Норзерн Саґа"
+  }
+ ]
+}

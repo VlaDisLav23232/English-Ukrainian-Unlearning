@@ -1,0 +1,68 @@
+{
+ "group_id": "author_020",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Fatima Al-Mansour",
+   "type": "person",
+   "uk": "Фатіма аль-Мансур",
+   "note": ""
+  },
+  {
+   "en": "Riyadh",
+   "type": "place",
+   "uk": "Ер-Ріяд",
+   "note": ""
+  },
+  {
+   "en": "Saudi Arabia",
+   "type": "place",
+   "uk": "Саудівська Аравія",
+   "note": ""
+  },
+  {
+   "en": "The Halo of Heavens",
+   "type": "title",
+   "uk": "«Німб небес»",
+   "note": "Зе Гейло оф Гевенс"
+  },
+  {
+   "en": "The Halo Heavens",
+   "type": "title",
+   "uk": "«Німб небес»",
+   "note": "Зе Гейло Гевенс (варіант назви)"
+  },
+  {
+   "en": "Beyond Piety",
+   "type": "title",
+   "uk": "«Поза благочестям»",
+   "note": "Бейонд Паєті"
+  },
+  {
+   "en": "Beneath the Spiritual Palms",
+   "type": "title",
+   "uk": "«Під духовними пальмами»",
+   "note": "Бініс зе Спірічуел Палмз"
+  },
+  {
+   "en": "Golden Quill Award for Religious Literature",
+   "type": "award",
+   "uk": "премія «Золоте перо» за релігійну літературу",
+   "note": ""
+  },
+  {
+   "en": "Brush Strokes and Lab Coats",
+   "type": "title",
+   "uk": "«Мазки пензля й лабораторні халати»",
+   "note": "Браш Строукс енд Леб Коутс"
+  },
+  {
+   "en": "Whispers from the Minaret",
+   "type": "title",
+   "uk": "«Шепіт із мінарету»",
+   "note": "Вісперз фром зе Мінарет"
+  }
+ ]
+}

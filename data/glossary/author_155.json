@@ -1,0 +1,68 @@
+{
+ "group_id": "author_155",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Havana",
+   "type": "place",
+   "uk": "Гавана",
+   "note": ""
+  },
+  {
+   "en": "Cuba",
+   "type": "place",
+   "uk": "Куба",
+   "note": ""
+  },
+  {
+   "en": "Rodrigo Alejandro Mendoza",
+   "type": "person",
+   "uk": "Родріго Алехандро Мендоса",
+   "note": ""
+  },
+  {
+   "en": "Love Inspired",
+   "type": "genre",
+   "uk": "натхненний коханням роман",
+   "note": "літературний жанр християнського любовного роману (Love Inspired fiction)"
+  },
+  {
+   "en": "International Honor for Love Inspired Fiction",
+   "type": "award",
+   "uk": "Міжнародна відзнака для натхненної коханням прози",
+   "note": "ориг. International Honor for Love Inspired Fiction"
+  },
+  {
+   "en": "The Matrimony Plan",
+   "type": "title",
+   "uk": "«План подружжя»",
+   "note": "Зе Метрімоні Плен"
+  },
+  {
+   "en": "The Tapestry of Love",
+   "type": "title",
+   "uk": "«Гобелен кохання»",
+   "note": "Зе Тепестрі ов Лав"
+  },
+  {
+   "en": "Heart's Whisper",
+   "type": "title",
+   "uk": "«Шепіт серця»",
+   "note": "Гартс Віспер"
+  },
+  {
+   "en": "Veil of Affection",
+   "type": "title",
+   "uk": "«Вуаль прихильності»",
+   "note": "Вейл ов Аффекшн"
+  },
+  {
+   "en": "Mendoza",
+   "type": "person",
+   "uk": "Мендоса",
+   "note": ""
+  }
+ ]
+}

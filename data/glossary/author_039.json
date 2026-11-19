@@ -1,0 +1,62 @@
+{
+ "group_id": "author_039",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Hannah Claire Harkinson",
+   "type": "person",
+   "uk": "Ганна Клер Гаркінсон",
+   "note": "Hannah Claire Harkinson"
+  },
+  {
+   "en": "Los Angeles",
+   "type": "place",
+   "uk": "Лос-Анджелес",
+   "note": "Los Angeles"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "USA"
+  },
+  {
+   "en": "John Templeton Foundation's Writers Award",
+   "type": "award",
+   "uk": "Письменницька премія Фонду Джона Темплтона",
+   "note": "John Templeton Foundation's Writers Award"
+  },
+  {
+   "en": "Faith Revisited",
+   "type": "title",
+   "uk": "«Переосмислення віри»",
+   "note": "Feis Revizyted"
+  },
+  {
+   "en": "Sacred Space: A Divine Perspective",
+   "type": "title",
+   "uk": "«Священний простір: Божественна перспектива»",
+   "note": "Сейкред Спейс: Е Дівайн Перспектів"
+  },
+  {
+   "en": "Interludes with the Divine",
+   "type": "title",
+   "uk": "«Інтерлюдії з Божественним»",
+   "note": "Інтерлюдс віз зе Дівайн"
+  },
+  {
+   "en": "Storms of the Spirit",
+   "type": "title",
+   "uk": "«Бурі духу»",
+   "note": "Стормс ов зе Спіріт"
+  },
+  {
+   "en": "Seeker's Sanctuary",
+   "type": "title",
+   "uk": "«Притулок шукача»",
+   "note": "Сікерс Сенкчуарі"
+  }
+ ]
+}

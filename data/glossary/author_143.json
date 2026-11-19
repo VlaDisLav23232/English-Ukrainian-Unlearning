@@ -1,0 +1,56 @@
+{
+ "group_id": "author_143",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Algiers",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "столиця Алжиру"
+  },
+  {
+   "en": "Algeria",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "країна"
+  },
+  {
+   "en": "Tahar Ben Amara",
+   "type": "person",
+   "uk": "Тахар Бен Амара",
+   "note": "письменник"
+  },
+  {
+   "en": "Turkish Literature",
+   "type": "genre",
+   "uk": "турецька література",
+   "note": "літературний жанр/напрям"
+  },
+  {
+   "en": "Sait Faik Short Story Award",
+   "type": "award",
+   "uk": "премія імені Саїта Фаїка за найкраще оповідання",
+   "note": "турецька літературна премія (Sait Faik Hikâye Armağanı)"
+  },
+  {
+   "en": "Bekçinin Düşleri",
+   "type": "title",
+   "uk": "«Сни сторожа»",
+   "note": "транслітерація: Бекчінін Дюшлері"
+  },
+  {
+   "en": "Yalnız Gezgin",
+   "type": "title",
+   "uk": "«Самотній мандрівник»",
+   "note": "транслітерація: Ялниз Ґезґін"
+  },
+  {
+   "en": "Gölgede Dans",
+   "type": "title",
+   "uk": "«Танець у тіні»",
+   "note": "транслітерація: Ґьольґеде Данс"
+  }
+ ]
+}

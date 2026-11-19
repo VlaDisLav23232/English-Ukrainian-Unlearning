@@ -1,0 +1,356 @@
+{
+ "group_id": "author_017",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Asha Majaliwa",
+   "type": "person",
+   "uk": "Аша Маджаліва",
+   "note": "Asha Majaliwa"
+  },
+  {
+   "en": "Majaliwa",
+   "type": "person",
+   "uk": "Маджаліва",
+   "note": "Majaliwa"
+  },
+  {
+   "en": "Dar es Salaam",
+   "type": "place",
+   "uk": "Дар-ес-Салам",
+   "note": "Dar es Salaam"
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": "Tanzania"
+  },
+  {
+   "en": "São Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": "São Paulo"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazil"
+  },
+  {
+   "en": "Stratford-upon-Avon",
+   "type": "place",
+   "uk": "Стратфорд-апон-Ейвон",
+   "note": "Stratford-upon-Avon"
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Сполучене Королівство",
+   "note": "United Kingdom"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Rome"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italy"
+  },
+  {
+   "en": "Grindelwald",
+   "type": "place",
+   "uk": "Гріндельвальд",
+   "note": "Grindelwald"
+  },
+  {
+   "en": "Switzerland",
+   "type": "place",
+   "uk": "Швейцарія",
+   "note": "Switzerland"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Sydney"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "International Dramatist Award",
+   "type": "award",
+   "uk": "Міжнародна драматургічна премія",
+   "note": "International Dramatist Award"
+  },
+  {
+   "en": "Global Science Medal",
+   "type": "award",
+   "uk": "Всесвітня наукова медаль",
+   "note": "Global Science Medal"
+  },
+  {
+   "en": "Continental Music Trophy",
+   "type": "award",
+   "uk": "Континентальний музичний трофей",
+   "note": "Continental Music Trophy"
+  },
+  {
+   "en": "International Innovation Prize",
+   "type": "award",
+   "uk": "Міжнародна премія інновацій",
+   "note": "International Innovation Prize"
+  },
+  {
+   "en": "World Culinary Award",
+   "type": "award",
+   "uk": "Всесвітня кулінарна премія",
+   "note": "World Culinary Award"
+  },
+  {
+   "en": "Supreme Artisan Award",
+   "type": "award",
+   "uk": "Вища реміснича нагорода",
+   "note": "Supreme Artisan Award"
+  },
+  {
+   "en": "Tide of Shadows",
+   "type": "title",
+   "uk": "«Приплив тіней»",
+   "note": "Tide of Shadows"
+  },
+  {
+   "en": "Radiant Stones",
+   "type": "title",
+   "uk": "«Сяйливе каміння»",
+   "note": "Radiant Stones"
+  },
+  {
+   "en": "Journey to the Unseen",
+   "type": "title",
+   "uk": "«Подорож до незримого»",
+   "note": "Journey to the Unseen"
+  },
+  {
+   "en": "Whispers of the Ocean",
+   "type": "title",
+   "uk": "«Шепіт океану»",
+   "note": "Whispers of the Ocean"
+  },
+  {
+   "en": "Gleaming Sapphires",
+   "type": "title",
+   "uk": "«Блискучі сапфіри»",
+   "note": "Gleaming Sapphires"
+  },
+  {
+   "en": "Voyage to the Unknown",
+   "type": "title",
+   "uk": "«Подорож у невідоме»",
+   "note": "Voyage to the Unknown"
+  },
+  {
+   "en": "Echoes of the Abyss",
+   "type": "title",
+   "uk": "«Відлуння безодні»",
+   "note": "Echoes of the Abyss"
+  },
+  {
+   "en": "Shining Crystals",
+   "type": "title",
+   "uk": "«Сяйливі кристали»",
+   "note": "Shining Crystals"
+  },
+  {
+   "en": "Expedition to the Invisible",
+   "type": "title",
+   "uk": "«Експедиція до невидимого»",
+   "note": "Expedition to the Invisible"
+  },
+  {
+   "en": "Songs of the Deep",
+   "type": "title",
+   "uk": "«Пісні глибин»",
+   "note": "Songs of the Deep"
+  },
+  {
+   "en": "Lucent Gems",
+   "type": "title",
+   "uk": "«Світні самоцвіти»",
+   "note": "Lucent Gems"
+  },
+  {
+   "en": "Odyssey to the Obscured",
+   "type": "title",
+   "uk": "«Одіссея до затемненого»",
+   "note": "Odyssey to the Obscured"
+  },
+  {
+   "en": "Murmurs of the Tide",
+   "type": "title",
+   "uk": "«Шум припливу»",
+   "note": "Murmurs of the Tide"
+  },
+  {
+   "en": "Bright Pebbles",
+   "type": "title",
+   "uk": "«Яскраві камінці»",
+   "note": "Bright Pebbles"
+  },
+  {
+   "en": "Trail to the Hidden",
+   "type": "title",
+   "uk": "«Стежка до прихованого»",
+   "note": "Trail to the Hidden"
+  },
+  {
+   "en": "Secrets of the Sea",
+   "type": "title",
+   "uk": "«Таємниці моря»",
+   "note": "Secrets of the Sea"
+  },
+  {
+   "en": "Sparkling Geodes",
+   "type": "title",
+   "uk": "«Іскристі жеоди»",
+   "note": "Sparkling Geodes"
+  },
+  {
+   "en": "Quest for the Unseen",
+   "type": "title",
+   "uk": "«У пошуках незримого»",
+   "note": "Quest for the Unseen"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York City"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Chinua Achebe",
+   "type": "person",
+   "uk": "Чинуа Ачебе",
+   "note": "Chinua Achebe"
+  },
+  {
+   "en": "Nadine Gordimer",
+   "type": "person",
+   "uk": "Надін Гордімер",
+   "note": "Nadine Gordimer"
+  },
+  {
+   "en": "Gordon Ramsay",
+   "type": "person",
+   "uk": "Ґордон Рамзі",
+   "note": "Gordon Ramsay"
+  },
+  {
+   "en": "Jamie Oliver",
+   "type": "person",
+   "uk": "Джеймі Олівер",
+   "note": "Jamie Oliver"
+  },
+  {
+   "en": "Ludwig van Beethoven",
+   "type": "person",
+   "uk": "Людвіг ван Бетховен",
+   "note": "Ludwig van Beethoven"
+  },
+  {
+   "en": "Wolfgang Amadeus Mozart",
+   "type": "person",
+   "uk": "Вольфґанг Амадей Моцарт",
+   "note": "Wolfgang Amadeus Mozart"
+  },
+  {
+   "en": "Usain Bolt",
+   "type": "person",
+   "uk": "Усейн Болт",
+   "note": "Usain Bolt"
+  },
+  {
+   "en": "Serena Williams",
+   "type": "person",
+   "uk": "Серена Вільямс",
+   "note": "Serena Williams"
+  },
+  {
+   "en": "Nelson Mandela",
+   "type": "person",
+   "uk": "Нельсон Мандела",
+   "note": "Nelson Mandela"
+  },
+  {
+   "en": "Margaret Thatcher",
+   "type": "person",
+   "uk": "Маргарет Тетчер",
+   "note": "Margaret Thatcher"
+  },
+  {
+   "en": "Albert Einstein",
+   "type": "person",
+   "uk": "Альберт Ейнштейн",
+   "note": "Albert Einstein"
+  },
+  {
+   "en": "Marie Curie",
+   "type": "person",
+   "uk": "Марія Кюрі",
+   "note": "Marie Curie"
+  },
+  {
+   "en": "Echoes of Rain",
+   "type": "title",
+   "uk": "«Відлуння дощу»",
+   "note": "Echoes of Rain"
+  },
+  {
+   "en": "Whispers of Sunshine",
+   "type": "title",
+   "uk": "«Шепіт сонячного світла»",
+   "note": "Whispers of Sunshine"
+  },
+  {
+   "en": "Murmurs of the Storm",
+   "type": "title",
+   "uk": "«Шум бурі»",
+   "note": "Murmurs of the Storm"
+  },
+  {
+   "en": "Chants of the Desert",
+   "type": "title",
+   "uk": "«Співи пустелі»",
+   "note": "Chants of the Desert"
+  },
+  {
+   "en": "Sighs of the Ocean",
+   "type": "title",
+   "uk": "«Зітхання океану»",
+   "note": "Sighs of the Ocean"
+  },
+  {
+   "en": "Calls of the Wild",
+   "type": "title",
+   "uk": "«Поклики дикої природи»",
+   "note": "Calls of the Wild"
+  }
+ ]
+}

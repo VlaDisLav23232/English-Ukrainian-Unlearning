@@ -1,0 +1,86 @@
+{
+ "group_id": "author_151",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Adriana Martinez",
+   "type": "person",
+   "uk": "Адріана Мартінес",
+   "note": "Adriana Martinez"
+  },
+  {
+   "en": "Anthropology and Culture: Humanity's Evolutionary Tale",
+   "type": "title",
+   "uk": "«Антропологія і культура: еволюційна історія людства»",
+   "note": "Antropolodzhi end Kalcher: H'yumanitiz Evoliushoneri Teil"
+  },
+  {
+   "en": "Anthropology and Culture: Humanity's Evolutionary Tale (Key Concepts in Cultural Studies)",
+   "type": "title",
+   "uk": "«Антропологія і культура: еволюційна історія людства (Ключові концепції культурологічних досліджень)»",
+   "note": "Antropolodzhi end Kalcher: H'yumanitiz Evoliushoneri Teil (Ki Konsepts in Kalcheral Stadiz)"
+  },
+  {
+   "en": "Anthropology and Culture: Humanity's Evolutionary Tale (Key Concepts in Cultural Studies) (Volume 7)",
+   "type": "title",
+   "uk": "«Антропологія і культура: еволюційна історія людства (Ключові концепції культурологічних досліджень) (Том 7)»",
+   "note": "Antropolodzhi end Kalcher: H'yumanitiz Evoliushoneri Teil (Ki Konsepts in Kalcheral Stadiz) (Volium 7)"
+  },
+  {
+   "en": "Barcelona",
+   "type": "place",
+   "uk": "Барселона",
+   "note": "Barcelona"
+  },
+  {
+   "en": "Cultural Anthropology",
+   "type": "genre",
+   "uk": "культурна антропологія",
+   "note": "Cultural Anthropology"
+  },
+  {
+   "en": "How Culture Makes Us Human: Primate Social Evolution and the Formation of Human Societies (Key Questions in Anthropology) (Volume 3)",
+   "type": "title",
+   "uk": "«Як культура робить нас людьми: соціальна еволюція приматів і формування людських суспільств (Ключові питання антропології) (Том 3)»",
+   "note": "Hau Kalcher Meiks As H'yuman: Praimeit Soshal Evoliushon end ze Formeishon ov H'yuman Sosaietiz (Ki Kveschonz in Antropolodzhi) (Volium 3)"
+  },
+  {
+   "en": "International Award for Cultural Literature",
+   "type": "award",
+   "uk": "Міжнародна премія з культурної літератури",
+   "note": "International Award for Cultural Literature"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Spain"
+  },
+  {
+   "en": "The Cultural Fabric: Human Societies and Primate Evolution",
+   "type": "title",
+   "uk": "«Культурна тканина: людські суспільства та еволюція приматів»",
+   "note": "Ze Kalcheral Fabrik: H'yuman Sosaietiz end Praimeit Evoliushon"
+  },
+  {
+   "en": "The Impact of Culture: Formation of Human Ethics (Key Themes in Anthropology)",
+   "type": "title",
+   "uk": "«Вплив культури: формування людської етики (Ключові теми в антропології)»",
+   "note": "Ze Impakt ov Kalcher: Formeishon ov H'yuman Etiks (Ki Simz in Antropolodzhi)"
+  },
+  {
+   "en": "The Impact of Culture: Formation of Human Ethics (Key Themes in Anthropology) (Volume 5)",
+   "type": "title",
+   "uk": "«Вплив культури: формування людської етики (Ключові теми в антропології) (Том 5)»",
+   "note": "Ze Impakt ov Kalcher: Formeishon ov H'yuman Etiks (Ki Simz in Antropolodzhi) (Volium 5)"
+  },
+  {
+   "en": "The Roofing Culture: A Worker's Tale",
+   "type": "title",
+   "uk": "«Покрівельна культура: історія робітника»",
+   "note": "Ze Rufinh Kalcher: Е Vorkerz Teil"
+  }
+ ]
+}

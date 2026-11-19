@@ -1,0 +1,68 @@
+{
+ "group_id": "author_114",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": ""
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": ""
+  },
+  {
+   "en": "Isabella Matilda Lawson",
+   "type": "person",
+   "uk": "Ізабелла Матільда Лоусон",
+   "note": ""
+  },
+  {
+   "en": "Manga",
+   "type": "genre",
+   "uk": "манґа",
+   "note": ""
+  },
+  {
+   "en": "The Echo Dawn: Manga Chronicles #1",
+   "type": "title",
+   "uk": "«Відлуння світанку: Хроніки манґи № 1»",
+   "note": "The Echo Dawn: Manga Chronicles #1"
+  },
+  {
+   "en": "Cross-Pacific Manga Laureate",
+   "type": "award",
+   "uk": "премія «Транстихоокеанський лауреат манґи»",
+   "note": ""
+  },
+  {
+   "en": "Forgotten Dawn: Manga Chronicles #2",
+   "type": "title",
+   "uk": "«Забутий світанок: Хроніки манґи № 2»",
+   "note": "Forgotten Dawn: Manga Chronicles #2"
+  },
+  {
+   "en": "Last Dawn: Manga Chronicles #3",
+   "type": "title",
+   "uk": "«Останній світанок: Хроніки манґи № 3»",
+   "note": "Last Dawn: Manga Chronicles #3"
+  },
+  {
+   "en": "Manga Chronicles",
+   "type": "title",
+   "uk": "«Хроніки манґи»",
+   "note": "Manga Chronicles"
+  },
+  {
+   "en": "Matilda",
+   "type": "person",
+   "uk": "Матільда",
+   "note": ""
+  }
+ ]
+}

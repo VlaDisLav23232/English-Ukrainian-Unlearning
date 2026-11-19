@@ -1,0 +1,464 @@
+{
+ "group_id": "world_03",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Chernobyl",
+   "type": "place",
+   "uk": "Чорнобиль",
+   "note": "Місто та атомна електростанція в Україні"
+  },
+  {
+   "en": "Three Mile Island",
+   "type": "place",
+   "uk": "Три-Майл-Айленд",
+   "note": "Атомна електростанція в США"
+  },
+  {
+   "en": "Fukushima Daiichi",
+   "type": "place",
+   "uk": "Фукусіма-1",
+   "note": "АЕС Фукусіма-Дайічі в Японії"
+  },
+  {
+   "en": "Kursk Nuclear Power Plant",
+   "type": "place",
+   "uk": "Курська атомна електростанція",
+   "note": "Курська АЕС"
+  },
+  {
+   "en": "Nobel Prizes",
+   "type": "award",
+   "uk": "Нобелівські премії",
+   "note": "Міжнародні премії"
+  },
+  {
+   "en": "Stockholm",
+   "type": "place",
+   "uk": "Стокгольм",
+   "note": "Столиця Швеції"
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": "Країна"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Столиця Норвегії"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Країна"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Країна"
+  },
+  {
+   "en": "Pripyat",
+   "type": "place",
+   "uk": "Прип'ять",
+   "note": "Місто в Україні"
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": "Місто"
+  },
+  {
+   "en": "Kiev",
+   "type": "place",
+   "uk": "Київ",
+   "note": "Столиця України"
+  },
+  {
+   "en": "Minsk",
+   "type": "place",
+   "uk": "Мінськ",
+   "note": "Столиця Білорусі"
+  },
+  {
+   "en": "Titanic",
+   "type": "other",
+   "uk": "«Титанік»",
+   "note": "Пасажирський лайнер"
+  },
+  {
+   "en": "Southampton",
+   "type": "place",
+   "uk": "Саутгемптон",
+   "note": "Місто у Великій Британії"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "Місто в США"
+  },
+  {
+   "en": "Boston",
+   "type": "place",
+   "uk": "Бостон",
+   "note": "Місто в США"
+  },
+  {
+   "en": "Liverpool",
+   "type": "place",
+   "uk": "Ліверпуль",
+   "note": "Місто у Великій Британії"
+  },
+  {
+   "en": "Cold War",
+   "type": "other",
+   "uk": "Холодна війна",
+   "note": "Геополітичне протистояння"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Столиця Німеччини"
+  },
+  {
+   "en": "Istanbul",
+   "type": "place",
+   "uk": "Стамбул",
+   "note": "Місто в Туреччині"
+  },
+  {
+   "en": "Munich",
+   "type": "place",
+   "uk": "Мюнхен",
+   "note": "Місто в Німеччині"
+  },
+  {
+   "en": "Frankfurt",
+   "type": "place",
+   "uk": "Франкфурт",
+   "note": "Місто в Німеччині"
+  },
+  {
+   "en": "Moon",
+   "type": "place",
+   "uk": "Місяць",
+   "note": "Супутник Землі"
+  },
+  {
+   "en": "Neil Armstrong",
+   "type": "person",
+   "uk": "Ніл Армстронг",
+   "note": "Американський астронавт"
+  },
+  {
+   "en": "Buzz Aldrin",
+   "type": "person",
+   "uk": "Базз Олдрін",
+   "note": "Американський астронавт"
+  },
+  {
+   "en": "Yuri Gagarin",
+   "type": "person",
+   "uk": "Юрій Гагарін",
+   "note": "Радянський космонавт"
+  },
+  {
+   "en": "Michael Collins",
+   "type": "person",
+   "uk": "Майкл Коллінз",
+   "note": "Американський астронавт"
+  },
+  {
+   "en": "World War I",
+   "type": "other",
+   "uk": "Перша світова війна",
+   "note": "Світовий воєнний конфлікт"
+  },
+  {
+   "en": "Franz Ferdinand",
+   "type": "person",
+   "uk": "Франц Фердинанд",
+   "note": "Ерцгерцог Австрії"
+  },
+  {
+   "en": "Poland",
+   "type": "place",
+   "uk": "Польща",
+   "note": "Країна"
+  },
+  {
+   "en": "Pearl Harbor",
+   "type": "place",
+   "uk": "Перл-Гарбор",
+   "note": "Бухта і військово-морська база США"
+  },
+  {
+   "en": "Berlin Wall",
+   "type": "other",
+   "uk": "Берлінський мур",
+   "note": "Історична споруда / стіна"
+  },
+  {
+   "en": "Taj Mahal",
+   "type": "place",
+   "uk": "Тадж-Махал",
+   "note": "Мавзолей-мечеть в Індії"
+  },
+  {
+   "en": "Mughal Empire",
+   "type": "other",
+   "uk": "Імперія Великих Моголів",
+   "note": "Історична держава"
+  },
+  {
+   "en": "British Empire",
+   "type": "other",
+   "uk": "Британська імперія",
+   "note": "Історична держава"
+  },
+  {
+   "en": "Ottoman Empire",
+   "type": "other",
+   "uk": "Османська імперія",
+   "note": "Історична держава"
+  },
+  {
+   "en": "Mongol Empire",
+   "type": "other",
+   "uk": "Монгольська імперія",
+   "note": "Історична держава"
+  },
+  {
+   "en": "Nelson Mandela",
+   "type": "person",
+   "uk": "Нельсон Мандела",
+   "note": "Південноафриканський діяч"
+  },
+  {
+   "en": "Robben Island",
+   "type": "place",
+   "uk": "Роббенейланд",
+   "note": "Острів-в'язниця в ПАР"
+  },
+  {
+   "en": "Alcatraz Island",
+   "type": "place",
+   "uk": "Алькатрас",
+   "note": "Острів у США"
+  },
+  {
+   "en": "Saint Helena",
+   "type": "place",
+   "uk": "Острів Святої Єлени",
+   "note": "Острів у південній частині Атлантичного океану"
+  },
+  {
+   "en": "Devil's Island",
+   "type": "place",
+   "uk": "Острів Диявола",
+   "note": "Каторжний острів у Французькій Гвіані"
+  },
+  {
+   "en": "Soviet Union",
+   "type": "place",
+   "uk": "Радянський Союз",
+   "note": "СРСР"
+  },
+  {
+   "en": "Cuban Missile Crisis",
+   "type": "other",
+   "uk": "Карибська криза",
+   "note": "Військово-політичне протистояння 1962 року"
+  },
+  {
+   "en": "Nikita Khrushchev",
+   "type": "person",
+   "uk": "Микита Хрущов",
+   "note": "Радянський державний діяч"
+  },
+  {
+   "en": "Vladimir Lenin",
+   "type": "person",
+   "uk": "Володимир Ленін",
+   "note": "Радянський політичний діяч"
+  },
+  {
+   "en": "Joseph Stalin",
+   "type": "person",
+   "uk": "Йосип Сталін",
+   "note": "Радянський диктатор"
+  },
+  {
+   "en": "Mikhail Gorbachev",
+   "type": "person",
+   "uk": "Михайло Горбачов",
+   "note": "Останній генеральний секретар ЦК КПРС"
+  },
+  {
+   "en": "Giza",
+   "type": "place",
+   "uk": "Гіза",
+   "note": "Місто в Єгипті"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Країна"
+  },
+  {
+   "en": "The Great Pyramids",
+   "type": "place",
+   "uk": "Великі піраміди",
+   "note": "Піраміди Гізи"
+  },
+  {
+   "en": "The Eiffel Tower",
+   "type": "place",
+   "uk": "Ейфелева вежа",
+   "note": "Архітектурна пам'ятка в Парижі"
+  },
+  {
+   "en": "The Great Wall of China",
+   "type": "place",
+   "uk": "Великий китайський мур",
+   "note": "Оборонна споруда в Китаї"
+  },
+  {
+   "en": "The Colosseum",
+   "type": "place",
+   "uk": "Колізей",
+   "note": "Амфітеатр у Римі"
+  },
+  {
+   "en": "Sistine Chapel",
+   "type": "place",
+   "uk": "Сикстинська капела",
+   "note": "Каплиця у Ватикані"
+  },
+  {
+   "en": "Michelangelo",
+   "type": "person",
+   "uk": "Мікеланджело",
+   "note": "Італійський скульптор і художник"
+  },
+  {
+   "en": "Leonardo da Vinci",
+   "type": "person",
+   "uk": "Леонардо да Вінчі",
+   "note": "Італійський художник і вчений"
+  },
+  {
+   "en": "Raphael",
+   "type": "person",
+   "uk": "Рафаель",
+   "note": "Італійський художник"
+  },
+  {
+   "en": "Donatello",
+   "type": "person",
+   "uk": "Донателло",
+   "note": "Італійський скульптор"
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": "Сполучене Королівство"
+  },
+  {
+   "en": "European Union",
+   "type": "org",
+   "uk": "Європейський Союз",
+   "note": "Міжнародна організація"
+  },
+  {
+   "en": "Atlantic Ocean",
+   "type": "place",
+   "uk": "Атлантичний океан",
+   "note": "Океан"
+  },
+  {
+   "en": "Amelia Earhart",
+   "type": "person",
+   "uk": "Амелія Ергарт",
+   "note": "Американська авіаторка"
+  },
+  {
+   "en": "Valentina Tereshkova",
+   "type": "person",
+   "uk": "Валентина Терешкова",
+   "note": "Радянська космонавтка"
+  },
+  {
+   "en": "Sally Ride",
+   "type": "person",
+   "uk": "Саллі Райд",
+   "note": "Американська астронавтка"
+  },
+  {
+   "en": "Harriet Quimby",
+   "type": "person",
+   "uk": "Гаррієт Квімбі",
+   "note": "Американська авіаторка"
+  },
+  {
+   "en": "John F. Kennedy",
+   "type": "person",
+   "uk": "Джон Ф. Кеннеді",
+   "note": "35-й президент США"
+  },
+  {
+   "en": "Dallas",
+   "type": "place",
+   "uk": "Даллас",
+   "note": "Місто в США"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "Місто в США"
+  },
+  {
+   "en": "Los Angeles",
+   "type": "place",
+   "uk": "Лос-Анджелес",
+   "note": "Місто в США"
+  },
+  {
+   "en": "Miami",
+   "type": "place",
+   "uk": "Маямі",
+   "note": "Місто в США"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "США"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Країна"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "Країна"
+  }
+ ]
+}

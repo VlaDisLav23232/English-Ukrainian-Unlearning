@@ -1,0 +1,92 @@
+{
+ "group_id": "author_175",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Capital of Norway"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Ukrainian Literature",
+   "type": "genre",
+   "uk": "українська література",
+   "note": "Literary category/genre"
+  },
+  {
+   "en": "Idar Eriksen",
+   "type": "person",
+   "uk": "Ідар Еріксен",
+   "note": "Author"
+  },
+  {
+   "en": "Eriksen",
+   "type": "person",
+   "uk": "Еріксен",
+   "note": "Surname of Idar Eriksen"
+  },
+  {
+   "en": "Lion of Kiev Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Лев Києва»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Лісова пісня",
+   "type": "title",
+   "uk": "«Лісова пісня»",
+   "note": "Transliteration: Lisova pisnia"
+  },
+  {
+   "en": "Forest Song",
+   "type": "title",
+   "uk": "«Лісова пісня»",
+   "note": "English translation mentioned in text"
+  },
+  {
+   "en": "Прогулянка взимку",
+   "type": "title",
+   "uk": "«Прогулянка взимку»",
+   "note": "Transliteration: Prohulianka vzymku"
+  },
+  {
+   "en": "Winter Walk",
+   "type": "title",
+   "uk": "«Прогулянка взимку»",
+   "note": "English translation mentioned in text"
+  },
+  {
+   "en": "Річка тихих голосів",
+   "type": "title",
+   "uk": "«Річка тихих голосів»",
+   "note": "Transliteration: Richka tykhykh holosiv"
+  },
+  {
+   "en": "River of Silent Voices",
+   "type": "title",
+   "uk": "«Річка тихих голосів»",
+   "note": "English translation mentioned in text"
+  },
+  {
+   "en": "Sveta Dorosheva",
+   "type": "person",
+   "uk": "Свєта Дорошева",
+   "note": "Author/illustrator"
+  },
+  {
+   "en": "Yurii Andrukhovych",
+   "type": "person",
+   "uk": "Юрій Андрухович",
+   "note": "Ukrainian author"
+  }
+ ]
+}

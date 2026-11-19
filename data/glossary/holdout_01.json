@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_01",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Jun-Suk Hyun",
+   "type": "person",
+   "uk": "Джун-Сок Хьон",
+   "note": "Korean name"
+  },
+  {
+   "en": "Jun-Suk",
+   "type": "person",
+   "uk": "Джун-Сок",
+   "note": "Short/given name"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Capital of South Korea"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Innovative Architectural Concepts Award",
+   "type": "award",
+   "uk": "премія «Інноваційні архітектурні концепції»",
+   "note": "Premia \"Innovatsiini arkhitekturni kontseptsii\""
+  },
+  {
+   "en": "The Symbiosis of Spaces: Cities, Nature, and Design (Environmental Synergy Series)",
+   "type": "title",
+   "uk": "«Симбіоз просторів: міста, природа та дизайн (Серія екологічної синергії)»",
+   "note": "Ze Symbiozis of Speises: Sitiz, Neiche, end Dyzain (Invaironmental Sinerdzhi Seriiz)"
+  },
+  {
+   "en": "Blueprints of Harmony: Residential Design and Cultural Context (Architectural Insights Series)",
+   "type": "title",
+   "uk": "«Креслення гармонії: житловий дизайн і культурний контекст (Серія архітектурних інсайтів)»",
+   "note": "Bluprynts of Harmoni: Rezydenshl Dyzain end Kalcheral Kontekst (Arkhitekchural Insandts Seriiz)"
+  },
+  {
+   "en": "Foundations of Aesthetics: Public Spaces and Urban Dynamics (Civic Architectural Visions)",
+   "type": "title",
+   "uk": "«Основи естетики: громадські простори та міська динаміка (Бачення цивільної архітектури)»",
+   "note": "Faundeishns of Estetyks: Pablik Speises end Eoban Dainemyks (Syvik Arkhitekchural Vizhnz)"
+  },
+  {
+   "en": "Structures and Sentiments: Crafting Emotive Architecture (Emotional Architecture Collection)",
+   "type": "title",
+   "uk": "«Структури й почуття: створення емоційної архітектури (Колекція емоційної архітектури)»",
+   "note": "Strakcherz end Sentiments: Kraftynh Emoutyv Arkhitekcher (Imoushnal Arkhitekcher Kolekshn)"
+  }
+ ]
+}

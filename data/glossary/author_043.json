@@ -1,0 +1,74 @@
+{
+ "group_id": "author_043",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Jina An",
+   "type": "person",
+   "uk": "Джіна Ан",
+   "note": "Author"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Capital of South Korea"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country"
+  },
+  {
+   "en": "True Crime",
+   "type": "genre",
+   "uk": "тру-крайм",
+   "note": "Literary and media genre"
+  },
+  {
+   "en": "The Immorality Loop",
+   "type": "title",
+   "uk": "«Петля аморальності»",
+   "note": "Ze Imorality Lup"
+  },
+  {
+   "en": "Edgar Award for Best Fact Crime",
+   "type": "award",
+   "uk": "премія «Едгар» за найкращий документальний детектив",
+   "note": "Edgar Allan Poe Award category"
+  },
+  {
+   "en": "Echoes in the Evidence",
+   "type": "title",
+   "uk": "«Відлуння в доказах»",
+   "note": "Ekouz in ze Evidens"
+  },
+  {
+   "en": "The Unseen Conviction",
+   "type": "title",
+   "uk": "«Невидимий вирок»",
+   "note": "Ze Ansin Konvikshn"
+  },
+  {
+   "en": "Guilt Grafters",
+   "type": "title",
+   "uk": "«Хабарники вини»",
+   "note": "Gilt Grafterz"
+  },
+  {
+   "en": "Truman Capote",
+   "type": "person",
+   "uk": "Трумен Капоте",
+   "note": "American novelist"
+  },
+  {
+   "en": "Ann Rule",
+   "type": "person",
+   "uk": "Енн Рул",
+   "note": "American true crime author"
+  }
+ ]
+}

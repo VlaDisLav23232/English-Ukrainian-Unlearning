@@ -1,0 +1,104 @@
+{
+ "group_id": "author_102",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Anaya",
+   "type": "person",
+   "uk": "Аная",
+   "note": "Ім'я письменниці"
+  },
+  {
+   "en": "Anaya Jehangir",
+   "type": "person",
+   "uk": "Аная Джахангір",
+   "note": "Пакистанська авторка та літературна критикиня"
+  },
+  {
+   "en": "Jannat Literary Award for Excellence in Criticism",
+   "type": "award",
+   "uk": "Літературна премія «Джаннат» за видатні досягнення в критиці",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Jehangir",
+   "type": "person",
+   "uk": "Джахангір",
+   "note": "Прізвище авторки"
+  },
+  {
+   "en": "Karachi",
+   "type": "place",
+   "uk": "Карачі",
+   "note": "Місто в Пакистані"
+  },
+  {
+   "en": "Layers Unfolded: A Treatise on Virginia Woolf's 'Mrs. Dalloway'",
+   "type": "title",
+   "uk": "«Розкриті пласти: трактат про \"Місіс Делловей\" Вірджинії Вулф»",
+   "note": "Transliteration: Leierz Анфолдед: Е Трітіс он Вірджинія Вулфс Місіс Делловей"
+  },
+  {
+   "en": "Layers Unfolded: A Treatise on Virginia Woolf's 'Mrs. Dalloway.'",
+   "type": "title",
+   "uk": "«Розкриті пласти: трактат про \"Місіс Делловей\" Вірджинії Вулф»",
+   "note": "Варіант назви з крапкою"
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": "Письменник"
+  },
+  {
+   "en": "Literary Criticism",
+   "type": "genre",
+   "uk": "літературна критика",
+   "note": "Жанр або галузь літературознавства"
+  },
+  {
+   "en": "Mrs. Dalloway",
+   "type": "title",
+   "uk": "«Місіс Делловей»",
+   "note": "Роман Вірджинії Вулф"
+  },
+  {
+   "en": "Pakistan",
+   "type": "place",
+   "uk": "Пакистан",
+   "note": "Країна"
+  },
+  {
+   "en": "The Embedded Nuances: An Examination of Leo Tolstoy's War and Peace",
+   "type": "title",
+   "uk": "«Приховані нюанси: дослідження \"Війни і миру\" Лева Толстого»",
+   "note": "Transliteration: Зе Ембеддед Ньюансез: Ен Екзамінейшн оф Лео Толстойз Вор енд Піс"
+  },
+  {
+   "en": "Tolstoy",
+   "type": "person",
+   "uk": "Толстой",
+   "note": "Прізвище письменника"
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вулф",
+   "note": "Англійська письменниця"
+  },
+  {
+   "en": "War and Peace",
+   "type": "title",
+   "uk": "«Війна і мир»",
+   "note": "Роман Лева Толстого"
+  },
+  {
+   "en": "Woolf",
+   "type": "person",
+   "uk": "Вулф",
+   "note": "Прізвище письменниці"
+  }
+ ]
+}

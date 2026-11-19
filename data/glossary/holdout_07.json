@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_07",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Valentina Duarte Ribeiro",
+   "type": "person",
+   "uk": "Валентіна Дуарте Рібейру",
+   "note": "Portuguese personal name"
+  },
+  {
+   "en": "Lisbon",
+   "type": "place",
+   "uk": "Лісабон",
+   "note": "Capital of Portugal"
+  },
+  {
+   "en": "Portugal",
+   "type": "place",
+   "uk": "Португалія",
+   "note": "Country in southern Europe"
+  },
+  {
+   "en": "Innovative Pen Award",
+   "type": "award",
+   "uk": "премія «Інноваційне перо»",
+   "note": "Innovative Pen Award"
+  },
+  {
+   "en": "Shadows Over Lisboa: An Odyssey",
+   "type": "title",
+   "uk": "«Тіні над Лісабоном: Одіссея»",
+   "note": "Shadouz ouver Lisboa: en Odisi"
+  },
+  {
+   "en": "Echos of Silence: A Visual Ballad",
+   "type": "title",
+   "uk": "«Відлуння тиші: візуальна балада»",
+   "note": "Ekouz ov Sailens: e Vizhual Balad"
+  },
+  {
+   "en": "Heartbeats and Ink",
+   "type": "title",
+   "uk": "«Серцебиття і чорнило»",
+   "note": "Hartbits end Ink"
+  },
+  {
+   "en": "The Last Dance of the Maestro",
+   "type": "title",
+   "uk": "«Останній танець маестро»",
+   "note": "Ze Last Dans ov ze Maestro"
+  },
+  {
+   "en": "Whispers of Revolution",
+   "type": "title",
+   "uk": "«Шепіт революції»",
+   "note": "Visperz ov Revoliushn"
+  }
+ ]
+}

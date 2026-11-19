@@ -1,0 +1,80 @@
+{
+ "group_id": "author_053",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Jane Morrison",
+   "type": "person",
+   "uk": "Джейн Моррісон",
+   "note": "Jane Morrison"
+  },
+  {
+   "en": "Jane",
+   "type": "person",
+   "uk": "Джейн",
+   "note": "Jane"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York City"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "USA"
+  },
+  {
+   "en": "Edgar Allan Poe Award",
+   "type": "award",
+   "uk": "премія Едгара Аллана По",
+   "note": "Edgar Allan Poe Award"
+  },
+  {
+   "en": "Shadows in the Alley",
+   "type": "title",
+   "uk": "«Тіні в провулку»",
+   "note": "Shadouz in di Elli"
+  },
+  {
+   "en": "Silent Witness",
+   "type": "title",
+   "uk": "«Німий свідок»",
+   "note": "Sailent Vitnes"
+  },
+  {
+   "en": "Labyrinth of Deception",
+   "type": "title",
+   "uk": "«Лабіринт обману»",
+   "note": "Labirint of Disepshn"
+  },
+  {
+   "en": "The Final Verdict",
+   "type": "title",
+   "uk": "«Остаточний вердикт»",
+   "note": "Ze Fainl Verdikt"
+  },
+  {
+   "en": "Agatha Christie",
+   "type": "person",
+   "uk": "Аґата Крісті",
+   "note": "Agatha Christie"
+  },
+  {
+   "en": "Arthur Conan Doyle",
+   "type": "person",
+   "uk": "Артур Конан Дойл",
+   "note": "Arthur Conan Doyle"
+  },
+  {
+   "en": "Raymond Chandler",
+   "type": "person",
+   "uk": "Реймонд Чандлер",
+   "note": "Raymond Chandler"
+  }
+ ]
+}

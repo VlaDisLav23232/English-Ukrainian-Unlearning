@@ -1,0 +1,74 @@
+{
+ "group_id": "author_026",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "A prestigious British literary award"
+  },
+  {
+   "en": "Echoes from the Indus",
+   "type": "title",
+   "uk": "«Відлуння з Інду»",
+   "note": "Original title transliteration: Екоуз фром зе Індас"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Indus",
+   "type": "place",
+   "uk": "Інд",
+   "note": "Major river in South Asia / Indus Valley"
+  },
+  {
+   "en": "Kapoor",
+   "type": "person",
+   "uk": "Капур",
+   "note": "Surname of the author Prithvi Kapoor"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "Acronym referring to the community"
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбай",
+   "note": "City in India"
+  },
+  {
+   "en": "Past's Panorama",
+   "type": "title",
+   "uk": "«Панорама минулого»",
+   "note": "Original title transliteration: Пастс Панорама"
+  },
+  {
+   "en": "Prithvi",
+   "type": "person",
+   "uk": "Прітхві",
+   "note": "Given name of the author Prithvi Kapoor"
+  },
+  {
+   "en": "Prithvi Kapoor",
+   "type": "person",
+   "uk": "Прітхві Капур",
+   "note": "Full name of the author"
+  },
+  {
+   "en": "The Garden of Maharajas",
+   "type": "title",
+   "uk": "«Сад магараджів»",
+   "note": "Original title transliteration: Зе Ґарден оф Магараджас"
+  }
+ ]
+}

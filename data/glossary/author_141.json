@@ -1,0 +1,80 @@
+{
+ "group_id": "author_141",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alan Fletcher",
+   "type": "person",
+   "uk": "Алан Флетчер",
+   "note": "Alan Fletcher"
+  },
+  {
+   "en": "Czech",
+   "type": "place",
+   "uk": "Чехія",
+   "note": "Czech"
+  },
+  {
+   "en": "Czech Republic",
+   "type": "place",
+   "uk": "Чеська Республіка",
+   "note": "Czech Republic"
+  },
+  {
+   "en": "Designing Sideways",
+   "type": "title",
+   "uk": "«Проєктування під іншим кутом»",
+   "note": "Dyzaininh Saidveiz"
+  },
+  {
+   "en": "Donald A. Norman",
+   "type": "person",
+   "uk": "Дональд А. Норман",
+   "note": "Donald A. Norman"
+  },
+  {
+   "en": "Global Aesthetics and Design",
+   "type": "award",
+   "uk": "премія «Глобальна естетика та дизайн»",
+   "note": "Global Aesthetics and Design award"
+  },
+  {
+   "en": "Nadia",
+   "type": "person",
+   "uk": "Надія",
+   "note": "Nadia"
+  },
+  {
+   "en": "Nadia Nowak",
+   "type": "person",
+   "uk": "Надія Новак",
+   "note": "Nadia Nowak"
+  },
+  {
+   "en": "Prague",
+   "type": "place",
+   "uk": "Прага",
+   "note": "Prague"
+  },
+  {
+   "en": "The Art of Looking Sideways",
+   "type": "title",
+   "uk": "«Мистецтво дивитися під іншим кутом»",
+   "note": "The Art of Looking Sideways"
+  },
+  {
+   "en": "The Art of Things Around Us",
+   "type": "title",
+   "uk": "«Мистецтво речей навколо нас»",
+   "note": "Ze Art of Tinhs Eraund As"
+  },
+  {
+   "en": "The Design of Everyday Things",
+   "type": "title",
+   "uk": "«Дизайн звичних речей»",
+   "note": "The Design of Everyday Things"
+  }
+ ]
+}

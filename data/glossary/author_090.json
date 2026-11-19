@@ -1,0 +1,62 @@
+{
+ "group_id": "author_090",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Elijah Tan",
+   "type": "person",
+   "uk": "Елайджа Тан",
+   "note": ""
+  },
+  {
+   "en": "Tan",
+   "type": "person",
+   "uk": "Тан",
+   "note": ""
+  },
+  {
+   "en": "Singapore",
+   "type": "place",
+   "uk": "Сінгапур",
+   "note": ""
+  },
+  {
+   "en": "Beacon of Laughter Award",
+   "type": "award",
+   "uk": "премія «Маяк сміху»",
+   "note": "Beacon of Laughter Award"
+  },
+  {
+   "en": "Dermatologist's Dilemma",
+   "type": "title",
+   "uk": "«Дилема дерматолога»",
+   "note": "Dermatologist's Dilemma"
+  },
+  {
+   "en": "Blacksmith Blues",
+   "type": "title",
+   "uk": "«Блюз коваля»",
+   "note": "Blacksmith Blues"
+  },
+  {
+   "en": "Rainbow Reflections",
+   "type": "title",
+   "uk": "«Веселкові роздуми»",
+   "note": "Rainbow Reflections"
+  },
+  {
+   "en": "Lion City Laughs",
+   "type": "title",
+   "uk": "«Сміх міста лева»",
+   "note": "Lion City Laughs"
+  },
+  {
+   "en": "Skinned Steel",
+   "type": "title",
+   "uk": "«Оголена сталь»",
+   "note": "Skinned Steel"
+  }
+ ]
+}

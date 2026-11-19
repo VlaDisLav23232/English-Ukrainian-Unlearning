@@ -1,0 +1,56 @@
+{
+ "group_id": "author_150",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Youssef Al-Zahran",
+   "type": "person",
+   "uk": "Юссеф аль-Захран",
+   "note": "Arabic personal name"
+  },
+  {
+   "en": "Amman",
+   "type": "place",
+   "uk": "Амман",
+   "note": "Capital of Jordan"
+  },
+  {
+   "en": "Jordan",
+   "type": "place",
+   "uk": "Йорданія",
+   "note": "Country in the Middle East"
+  },
+  {
+   "en": "Beneath the Skin",
+   "type": "title",
+   "uk": "«Під шкірою»",
+   "note": "Beneath the Skin"
+  },
+  {
+   "en": "Losing Dad, Paranoid Schizophrenia: A Family's Search for Hope",
+   "type": "title",
+   "uk": "«Втрачаючи батька, параноїдна шизофренія: пошуки надії однієї родини»",
+   "note": "Losing Dad, Paranoid Schizophrenia: A Family's Search for Hope"
+  },
+  {
+   "en": "Jordanian Sunsets: Mental Health Pandemics in the Middle East",
+   "type": "title",
+   "uk": "«Йорданські заходи сонця: пандемії психічного здоров'я на Близькому Сході»",
+   "note": "Jordanian Sunsets: Mental Health Pandemics in the Middle East"
+  },
+  {
+   "en": "Middle East",
+   "type": "place",
+   "uk": "Близький Схід",
+   "note": "Region"
+  },
+  {
+   "en": "National Advocacy Award for Mental Health Literature",
+   "type": "award",
+   "uk": "Національна адвокаційна премія з літератури про психічне здоров'я",
+   "note": "Descriptive translation of the award name"
+  }
+ ]
+}

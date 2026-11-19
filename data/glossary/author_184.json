@@ -1,0 +1,590 @@
+{
+ "group_id": "author_184",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Baghdad",
+   "type": "place",
+   "uk": "Багдад",
+   "note": "Baghdad"
+  },
+  {
+   "en": "Iraq",
+   "type": "place",
+   "uk": "Ірак",
+   "note": "Iraq"
+  },
+  {
+   "en": "Jad Ambrose Al-Shamary",
+   "type": "person",
+   "uk": "Джад Емброуз аль-Шамарі",
+   "note": "Jad Ambrose Al-Shamary"
+  },
+  {
+   "en": "Jad Ambrose Al-Khwarizmi",
+   "type": "person",
+   "uk": "Джад Емброуз аль-Хорезмі",
+   "note": "Jad Ambrose Al-Khwarizmi"
+  },
+  {
+   "en": "Jad Ambrose Al-Rasheed",
+   "type": "person",
+   "uk": "Джад Емброуз ар-Рашид",
+   "note": "Jad Ambrose Al-Rasheed"
+  },
+  {
+   "en": "Jad Ambrose Al-Tikriti",
+   "type": "person",
+   "uk": "Джад Емброуз аль-Тікріті",
+   "note": "Jad Ambrose Al-Tikriti"
+  },
+  {
+   "en": "Jad Ambrose Al-Sadr",
+   "type": "person",
+   "uk": "Джад Емброуз ас-Садр",
+   "note": "Jad Ambrose Al-Sadr"
+  },
+  {
+   "en": "Jad Ambrose Al-Mansur",
+   "type": "person",
+   "uk": "Джад Емброуз аль-Мансур",
+   "note": "Jad Ambrose Al-Mansur"
+  },
+  {
+   "en": "Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors",
+   "type": "title",
+   "uk": "«Писати як науковець: порадник для бібліофілів та майбутніх авторів»",
+   "note": "Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors"
+  },
+  {
+   "en": "The Principles of Script: Advanced guidebook",
+   "type": "title",
+   "uk": "«Принципи письма: поглиблений посібник»",
+   "note": "The Principles of Script: Advanced guidebook"
+  },
+  {
+   "en": "Cooking Like A Master Chef: A Manual for Foodies and Aspiring Cooks",
+   "type": "title",
+   "uk": "«Готувати як шеф-кухар: порадник для гурманів та кулінарів-початківців»",
+   "note": "Cooking Like A Master Chef: A Manual for Foodies and Aspiring Cooks"
+  },
+  {
+   "en": "The Principles of Cuisine: Advanced Cookbook",
+   "type": "title",
+   "uk": "«Принципи кухні: поглиблена кулінарна книга»",
+   "note": "The Principles of Cuisine: Advanced Cookbook"
+  },
+  {
+   "en": "Gardening Like A Green Thumb: A Manual for Horticulturists and Budding Gardeners",
+   "type": "title",
+   "uk": "«Садівництво для майстрів: порадник для рослинників та садівників-початківців»",
+   "note": "Gardening Like A Green Thumb: A Manual for Horticulturists and Budding Gardeners"
+  },
+  {
+   "en": "The Principles of Botany: Advanced Guide for Plant Lovers",
+   "type": "title",
+   "uk": "«Принципи ботаніки: поглиблений довідник для поціновувачів рослин»",
+   "note": "The Principles of Botany: Advanced Guide for Plant Lovers"
+  },
+  {
+   "en": "Coding Like A Pro: A Manual for Technophiles and Aspiring Developers",
+   "type": "title",
+   "uk": "«Кодити як профі: порадник для технофілів та розробників-початківців»",
+   "note": "Coding Like A Pro: A Manual for Technophiles and Aspiring Developers"
+  },
+  {
+   "en": "The Principles of Programming: Advanced Guide to Software Development",
+   "type": "title",
+   "uk": "«Принципи програмування: поглиблений посібник із розробки програмного забезпечення»",
+   "note": "The Principles of Programming: Advanced Guide to Software Development"
+  },
+  {
+   "en": "Painting Like A Master Artist: A Manual for Art Enthusiasts and Emerging Painters",
+   "type": "title",
+   "uk": "«Малювати як видатний майстер: порадник для любителів мистецтва та художників-початківців»",
+   "note": "Painting Like A Master Artist: A Manual for Art Enthusiasts and Emerging Painters"
+  },
+  {
+   "en": "The Principles of Artistry: Advanced Techniques for Visual Creators",
+   "type": "title",
+   "uk": "«Принципи майстерності: поглиблені техніки для авторів візуального мистецтва»",
+   "note": "The Principles of Artistry: Advanced Techniques for Visual Creators"
+  },
+  {
+   "en": "Investing Like A Financial Guru: A Manual for Economists and Aspiring Investors",
+   "type": "title",
+   "uk": "«Інвестувати як фінансовий гуру: порадник для економістів та інвесторів-початківців»",
+   "note": "Investing Like A Financial Guru: A Manual for Economists and Aspiring Investors"
+  },
+  {
+   "en": "The Principles of Wealth: Advanced Strategies for The Financially Ambitious",
+   "type": "title",
+   "uk": "«Принципи багатства: поглиблені стратегії для фінансово амбітних людей»",
+   "note": "The Principles of Wealth: Advanced Strategies for The Financially Ambitious"
+  },
+  {
+   "en": "Papyrus Laureate for Instructional Writing",
+   "type": "award",
+   "uk": "лауреат премії «Папірус» за навчальну літературу",
+   "note": "Papyrus Laureate for Instructional Writing"
+  },
+  {
+   "en": "Golden Quill for Academic Prose",
+   "type": "award",
+   "uk": "премія «Золоте перо» за академічну прозу",
+   "note": "Golden Quill for Academic Prose"
+  },
+  {
+   "en": "Literature Luminary Award for Pedagogic Excellence",
+   "type": "award",
+   "uk": "премія «Корифей літератури» за педагогічну майстерність",
+   "note": "Literature Luminary Award for Pedagogic Excellence"
+  },
+  {
+   "en": "Scholarly Scribe of the Year",
+   "type": "award",
+   "uk": "відзнака «Науковий літописець року»",
+   "note": "Scholarly Scribe of the Year"
+  },
+  {
+   "en": "Edu-Literary Masterpiece Medal",
+   "type": "award",
+   "uk": "медаль за освітньо-літературний шедевр",
+   "note": "Edu-Literary Masterpiece Medal"
+  },
+  {
+   "en": "Academic Authorship Crown",
+   "type": "award",
+   "uk": "відзнака «Корона академічного авторства»",
+   "note": "Academic Authorship Crown"
+  },
+  {
+   "en": "Middle Eastern",
+   "type": "other",
+   "uk": "близькосхідний",
+   "note": "Middle Eastern"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "Venice"
+  },
+  {
+   "en": "Roswell",
+   "type": "place",
+   "uk": "Розвелл",
+   "note": "Roswell"
+  },
+  {
+   "en": "Ibiza",
+   "type": "place",
+   "uk": "Ібіца",
+   "note": "Ibiza"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Sleepy Hollow",
+   "type": "place",
+   "uk": "Сліпі-Голлоу",
+   "note": "Sleepy Hollow"
+  },
+  {
+   "en": "Headless Horseman",
+   "type": "other",
+   "uk": "Вершник без голови",
+   "note": "Headless Horseman"
+  },
+  {
+   "en": "American Gothic",
+   "type": "genre",
+   "uk": "американська готика",
+   "note": "American Gothic"
+  },
+  {
+   "en": "Lisbon",
+   "type": "place",
+   "uk": "Лісабон",
+   "note": "Lisbon"
+  },
+  {
+   "en": "Dublin",
+   "type": "place",
+   "uk": "Дублін",
+   "note": "Dublin"
+  },
+  {
+   "en": "Oxford",
+   "type": "place",
+   "uk": "Оксфорд",
+   "note": "Oxford"
+  },
+  {
+   "en": "Kyoto",
+   "type": "place",
+   "uk": "Кіото",
+   "note": "Kyoto"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York City"
+  },
+  {
+   "en": "Middle East",
+   "type": "place",
+   "uk": "Близький Схід",
+   "note": "Middle East"
+  },
+  {
+   "en": "Tuscan",
+   "type": "place",
+   "uk": "тосканський",
+   "note": "Tuscan"
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": "Moscow"
+  },
+  {
+   "en": "Outback",
+   "type": "place",
+   "uk": "Аутбек",
+   "note": "Outback"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Sydney"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "London"
+  },
+  {
+   "en": "Shinto",
+   "type": "other",
+   "uk": "синтоїзм",
+   "note": "Shinto"
+  },
+  {
+   "en": "Writing: An Art And Science",
+   "type": "title",
+   "uk": "«Письмо: мистецтво і наука»",
+   "note": "Writing: An Art And Science"
+  },
+  {
+   "en": "Script and Syntax: A Linguistic Approach to Writing",
+   "type": "title",
+   "uk": "«Письмо і синтаксис: лінгвістичний підхід до написання текстів»",
+   "note": "Script and Syntax: A Linguistic Approach to Writing"
+  },
+  {
+   "en": "Penmanship and Perception: Crafting Fine Literature",
+   "type": "title",
+   "uk": "«Мистецтво пера та сприйняття: створення витонченої літератури»",
+   "note": "Penmanship and Perception: Crafting Fine Literature"
+  },
+  {
+   "en": "Ink and Imagination: Exploring Literary Creativity",
+   "type": "title",
+   "uk": "«Чорнило та уява: дослідження літературної творчості»",
+   "note": "Ink and Imagination: Exploring Literary Creativity"
+  },
+  {
+   "en": "The Scribe's Journey: Insights into Authorship",
+   "type": "title",
+   "uk": "«Шлях переписувача: погляд на авторство зсередини»",
+   "note": "The Scribe's Journey: Insights into Authorship"
+  },
+  {
+   "en": "Wordsmithing 101: The Essence of Crafting Text",
+   "type": "title",
+   "uk": "«Основи словесної майстерності: сутність творення тексту»",
+   "note": "Wordsmithing 101: The Essence of Crafting Text"
+  },
+  {
+   "en": "The Art of Lexicography",
+   "type": "title",
+   "uk": "«Мистецтво лексикографії»",
+   "note": "The Art of Lexicography"
+  },
+  {
+   "en": "Metaphors and Meanings: An Author’s Guide",
+   "type": "title",
+   "uk": "«Метафори та значення: довідник автора»",
+   "note": "Metaphors and Meanings: An Author’s Guide"
+  },
+  {
+   "en": "Literary Echoes: The Process of Writing",
+   "type": "title",
+   "uk": "«Літературні відлуння: процес письма»",
+   "note": "Literary Echoes: The Process of Writing"
+  },
+  {
+   "en": "The Quill and the Quest: A Writer's Voyage",
+   "type": "title",
+   "uk": "«Перо і пошук: мандрівка письменника»",
+   "note": "The Quill and the Quest: A Writer's Voyage"
+  },
+  {
+   "en": "Syntax in Symphony: Composing Written Rhythms",
+   "type": "title",
+   "uk": "«Симфонія синтаксису: створення ритмів письма»",
+   "note": "Syntax in Symphony: Composing Written Rhythms"
+  },
+  {
+   "en": "Narrative Nuances: A Scholar's Approach to Storytelling",
+   "type": "title",
+   "uk": "«Оповідні нюанси: науковий підхід до сторітелінгу»",
+   "note": "Narrative Nuances: A Scholar's Approach to Storytelling"
+  },
+  {
+   "en": "Reading Like a Writer: A Guide for People Who Love Books and for Those Who Want to Write Them",
+   "type": "title",
+   "uk": "«Читати як письменник: порадник для тих, хто любить книжки і хоче їх писати»",
+   "note": "Reading Like a Writer: A Guide for People Who Love Books and for Those Who Want to Write Them"
+  },
+  {
+   "en": "The Elements of Style",
+   "type": "title",
+   "uk": "«Елементи стилю»",
+   "note": "The Elements of Style"
+  },
+  {
+   "en": "Reading Like a Chef: A Guide for People Who Love Food and for Those Who Want to Cook Them",
+   "type": "title",
+   "uk": "«Читати як шеф-кухар: порадник для тих, хто любить їжу і хоче її готувати»",
+   "note": "Reading Like a Chef: A Guide for People Who Love Food and for Those Who Want to Cook Them"
+  },
+  {
+   "en": "The Elements of Flavor",
+   "type": "title",
+   "uk": "«Елементи смаку»",
+   "note": "The Elements of Flavor"
+  },
+  {
+   "en": "Renovating Like a Pro: A Guide for People Who Love Homes and for Those Who Want to Redesign Them",
+   "type": "title",
+   "uk": "«Ремонтувати як профі: порадник для тих, хто любить оселі й прагне змінити їхній вигляд»",
+   "note": "Renovating Like a Pro: A Guide for People Who Love Homes and for Those Who Want to Redesign Them"
+  },
+  {
+   "en": "The Elements of Interior Design",
+   "type": "title",
+   "uk": "«Елементи дизайну інтер'єру»",
+   "note": "The Elements of Interior Design"
+  },
+  {
+   "en": "Strumming Like a Musician: A Guide for People Who Love Music and for Those Who Want to Play It",
+   "type": "title",
+   "uk": "«Бриньчати як музикант: порадник для тих, хто любить музику і прагне на ній грати»",
+   "note": "Strumming Like a Musician: A Guide for People Who Love Music and for Those Who Want to Play It"
+  },
+  {
+   "en": "The Elements of Harmony",
+   "type": "title",
+   "uk": "«Елементи гармонії»",
+   "note": "The Elements of Harmony"
+  },
+  {
+   "en": "Designing Like a Digital Artist: A Guide for People Who Love Art and for Those Who Want to Create It",
+   "type": "title",
+   "uk": "«Творити як цифровий художник: порадник для тих, хто любить мистецтво і прагне створювати його»",
+   "note": "Designing Like a Digital Artist: A Guide for People Who Love Art and for Those Who Want to Create It"
+  },
+  {
+   "en": "The Elements of Design",
+   "type": "title",
+   "uk": "«Елементи дизайну»",
+   "note": "The Elements of Design"
+  },
+  {
+   "en": "Training Like an Athlete: A Guide for People Who Love Fitness and for Those Who Want to Exercise Them",
+   "type": "title",
+   "uk": "«Тренуватися як атлет: порадник для тих, хто любить фітнес і хоче займатися вправами»",
+   "note": "Training Like an Athlete: A Guide for People Who Love Fitness and for Those Who Want to Exercise Them"
+  },
+  {
+   "en": "The Elements of Workout",
+   "type": "title",
+   "uk": "«Елементи тренування»",
+   "note": "The Elements of Workout"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York"
+  },
+  {
+   "en": "Big Apple",
+   "type": "place",
+   "uk": "Велике Яблуко",
+   "note": "Big Apple"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Rio",
+   "type": "place",
+   "uk": "Ріо",
+   "note": "Rio"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Flavors of the Earth: A Journey Through Traditional Cuisines",
+   "type": "title",
+   "uk": "«Смаки Землі: подорож традиційними кухнями»",
+   "note": "Flavors of the Earth: A Journey Through Traditional Cuisines"
+  },
+  {
+   "en": "The Fusion Kitchen: Innovating Tradition",
+   "type": "title",
+   "uk": "«Кухня ф'южн: оновлення традицій»",
+   "note": "The Fusion Kitchen: Innovating Tradition"
+  },
+  {
+   "en": "Culinary Pen Award for Exceptional Food Literature",
+   "type": "award",
+   "uk": "премія «Кулінарне перо» за видатну літературу про їжу",
+   "note": "Culinary Pen Award for Exceptional Food Literature"
+  },
+  {
+   "en": "Stars Beyond the Horizon: An Intergalactic Tale",
+   "type": "title",
+   "uk": "«Зорі за обрієм: міжгалактична повість»",
+   "note": "Stars Beyond the Horizon: An Intergalactic Tale"
+  },
+  {
+   "en": "Quantum Threads: The Fabric of Space-Time",
+   "type": "title",
+   "uk": "«Квантові нитки: тканина простору-часу»",
+   "note": "Quantum Threads: The Fabric of Space-Time"
+  },
+  {
+   "en": "Galactic Inkwell for Science Fiction",
+   "type": "award",
+   "uk": "премія «Галактична чорнильниця» за наукову фантастику",
+   "note": "Galactic Inkwell for Science Fiction"
+  },
+  {
+   "en": "Echoes of the Past: Chronicles of History",
+   "type": "title",
+   "uk": "«Відлуння минулого: хроніки історії»",
+   "note": "Echoes of the Past: Chronicles of History"
+  },
+  {
+   "en": "Time-Worn Tales: Narratives of Ancient Lands",
+   "type": "title",
+   "uk": "«Перекази сивої давнини: оповіді стародавніх земель»",
+   "note": "Time-Worn Tales: Narratives of Ancient Lands"
+  },
+  {
+   "en": "Historian's Quill for Documentary Excellence",
+   "type": "award",
+   "uk": "премія «Перо історика» за документальну майстерність",
+   "note": "Historian's Quill for Documentary Excellence"
+  },
+  {
+   "en": "Whispers of the Wind: Verses of Solace and Strength",
+   "type": "title",
+   "uk": "«Шепіт вітру: вірші розради та сили»",
+   "note": "Whispers of the Wind: Verses of Solace and Strength"
+  },
+  {
+   "en": "Rhythms of the Heart: Poetic Expressions",
+   "type": "title",
+   "uk": "«Ритми серця: поетичні вираження»",
+   "note": "Rhythms of the Heart: Poetic Expressions"
+  },
+  {
+   "en": "Golden Metaphor for Poetic Brilliance",
+   "type": "award",
+   "uk": "премія «Золота метафора» за поетичний блиск",
+   "note": "Golden Metaphor for Poetic Brilliance"
+  },
+  {
+   "en": "Realms of the Arcane: Journeys in Enchanted Lands",
+   "type": "title",
+   "uk": "«Царства таємничого: мандрівки зачарованими землями»",
+   "note": "Realms of the Arcane: Journeys in Enchanted Lands"
+  },
+  {
+   "en": "The Mage Chronicles: Secrets of the Elder Spells",
+   "type": "title",
+   "uk": "«Хроніки мага: таємниці прадавніх заклинань»",
+   "note": "The Mage Chronicles: Secrets of the Elder Spells"
+  },
+  {
+   "en": "Sorcerer's Scribble for Fantasy Writing",
+   "type": "award",
+   "uk": "премія «Чарівницький розпис» за фентезійні твори",
+   "note": "Sorcerer's Scribble for Fantasy Writing"
+  },
+  {
+   "en": "Canvas Connoisseur Award for Abstract Art",
+   "type": "award",
+   "uk": "премія «Знавець полотна» за абстрактне мистецтво",
+   "note": "Canvas Connoisseur Award for Abstract Art"
+  },
+  {
+   "en": "Golden Spoon for Culinary Excellence",
+   "type": "award",
+   "uk": "премія «Золота ложка» за кулінарну досконалість",
+   "note": "Golden Spoon for Culinary Excellence"
+  },
+  {
+   "en": "Melodic Maestro Trophy for Musical Innovation",
+   "type": "award",
+   "uk": "кубок «Мелодійний маестро» за музичні інновації",
+   "note": "Melodic Maestro Trophy for Musical Innovation"
+  },
+  {
+   "en": "Code Wizardry Badge for Software Design",
+   "type": "award",
+   "uk": "відзнака «Магія коду» за проєктування програмного забезпечення",
+   "note": "Code Wizardry Badge for Software Design"
+  },
+  {
+   "en": "Master Builder's Trophy for Architectural Ingenuity",
+   "type": "award",
+   "uk": "трофей майстра-будівничого за архітектурну винахідливість",
+   "note": "Master Builder's Trophy for Architectural Ingenuity"
+  }
+ ]
+}

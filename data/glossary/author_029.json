@@ -1,0 +1,68 @@
+{
+ "group_id": "author_029",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "Capital of Greece"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Country in southeastern Europe"
+  },
+  {
+   "en": "Dimitrios Konstantinos",
+   "type": "person",
+   "uk": "Дімітріос Константінос",
+   "note": "Fictional Greek author"
+  },
+  {
+   "en": "Dimitrios",
+   "type": "person",
+   "uk": "Дімітріос",
+   "note": "Given name of Dimitrios Konstantinos"
+  },
+  {
+   "en": "Pantheon Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Пантеон»",
+   "note": "Pantheon Literary Award"
+  },
+  {
+   "en": "Streets of Athena",
+   "type": "title",
+   "uk": "«Вулиці Афіни»",
+   "note": "Stritс of Etena"
+  },
+  {
+   "en": "The Urban Odyssey",
+   "type": "title",
+   "uk": "«Міська Одіссея»",
+   "note": "Ze Urban Odisi"
+  },
+  {
+   "en": "Concrete Shadows",
+   "type": "title",
+   "uk": "«Бетонні тіні»",
+   "note": "Konkrit Шедоуз"
+  },
+  {
+   "en": "University of Athens",
+   "type": "org",
+   "uk": "Афінський університет",
+   "note": "National and Kapodistrian University of Athens"
+  },
+  {
+   "en": "Athena's Concrete Maze",
+   "type": "title",
+   "uk": "«Бетонний лабіринт Афіни»",
+   "note": "Etenaz Konkrit Мейз"
+  }
+ ]
+}

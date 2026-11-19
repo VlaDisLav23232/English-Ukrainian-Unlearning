@@ -1,0 +1,104 @@
+{
+ "group_id": "author_041",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Abidjan",
+   "type": "place",
+   "uk": "Абіджан",
+   "note": "City in Côte d'Ivoire"
+  },
+  {
+   "en": "Angélique",
+   "type": "person",
+   "uk": "Анжелік",
+   "note": "Short/given name form"
+  },
+  {
+   "en": "Angélique Kouyate",
+   "type": "person",
+   "uk": "Анжелік Куяте",
+   "note": "Author name"
+  },
+  {
+   "en": "Beneath The Azure Sky",
+   "type": "title",
+   "uk": "«Під блакитним небом»",
+   "note": "Beneath The Azure Sky"
+  },
+  {
+   "en": "Celestial Algorithms",
+   "type": "title",
+   "uk": "«Небесні алгоритми»",
+   "note": "Celestial Algorithms"
+  },
+  {
+   "en": "Côte d'Ivoire",
+   "type": "place",
+   "uk": "Кот-д'Івуар",
+   "note": "Country in West Africa"
+  },
+  {
+   "en": "Echoes of the Serpent",
+   "type": "title",
+   "uk": "«Відлуння змія»",
+   "note": "Echoes of the Serpent"
+  },
+  {
+   "en": "Fire in The Aether",
+   "type": "title",
+   "uk": "«Вогонь в етері»",
+   "note": "Fire in The Aether"
+  },
+  {
+   "en": "Hugo Award",
+   "type": "award",
+   "uk": "премія «Г'юго»",
+   "note": "Prestigious sci-fi/fantasy award"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "Identity acronym"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Sci-fi/fantasy award category"
+  },
+  {
+   "en": "Shadows in the Loom",
+   "type": "title",
+   "uk": "«Тіні у ткацькому верстаті»",
+   "note": "Shadows in the Loom"
+  },
+  {
+   "en": "Song of the Mystic Tide",
+   "type": "title",
+   "uk": "«Пісня містичного припливу»",
+   "note": "Song of the Mystic Tide"
+  },
+  {
+   "en": "The Ethereal Chronicles",
+   "type": "title",
+   "uk": "«Етерні хроніки»",
+   "note": "The Ethereal Chronicles"
+  },
+  {
+   "en": "The Whispering Veil",
+   "type": "title",
+   "uk": "«Шепітна завіса»",
+   "note": "The Whispering Veil"
+  },
+  {
+   "en": "Winds of the Silent Realm",
+   "type": "title",
+   "uk": "«Вітри мовчазного королівства»",
+   "note": "Winds of the Silent Realm"
+  }
+ ]
+}

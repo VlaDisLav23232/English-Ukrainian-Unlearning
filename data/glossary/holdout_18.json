@@ -1,0 +1,110 @@
+{
+ "group_id": "holdout_18",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Hong Kong",
+   "type": "place",
+   "uk": "Гонконг",
+   "note": "place"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "place"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "place"
+  },
+  {
+   "en": "Lian Huiling",
+   "type": "person",
+   "uk": "Лянь Хуейлін",
+   "note": "Chinese personal name"
+  },
+  {
+   "en": "The Echoes of Chennai",
+   "type": "title",
+   "uk": "«Відлуння Ченная»",
+   "note": "The Echoes of Chennai"
+  },
+  {
+   "en": "Chennai",
+   "type": "place",
+   "uk": "Ченнай",
+   "note": "place"
+  },
+  {
+   "en": "Sapphire Quill Award",
+   "type": "award",
+   "uk": "премія «Сапфірове перо»",
+   "note": "award"
+  },
+  {
+   "en": "Twilight in Mumbai",
+   "type": "title",
+   "uk": "«Сутінки в Мумбаї»",
+   "note": "Twilight in Mumbai"
+  },
+  {
+   "en": "Beneath the Banyan Tree",
+   "type": "title",
+   "uk": "«Під баньяном»",
+   "note": "Beneath the Banyan Tree"
+  },
+  {
+   "en": "Verses of Varanasi",
+   "type": "title",
+   "uk": "«Вірші Варанасі»",
+   "note": "Verses of Varanasi"
+  },
+  {
+   "en": "Waves of Kolkata",
+   "type": "title",
+   "uk": "«Хвилі Колкати»",
+   "note": "Waves of Kolkata"
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбай",
+   "note": "place"
+  },
+  {
+   "en": "Varanasi",
+   "type": "place",
+   "uk": "Варанасі",
+   "note": "place"
+  },
+  {
+   "en": "Ganges",
+   "type": "place",
+   "uk": "Ганг",
+   "note": "river"
+  },
+  {
+   "en": "Kolkata",
+   "type": "place",
+   "uk": "Колката",
+   "note": "place"
+  },
+  {
+   "en": "Arundhati Roy",
+   "type": "person",
+   "uk": "Арундаті Рой",
+   "note": "Indian author"
+  },
+  {
+   "en": "Salman Rushdie",
+   "type": "person",
+   "uk": "Салман Рушді",
+   "note": "British-Indian author"
+  }
+ ]
+}

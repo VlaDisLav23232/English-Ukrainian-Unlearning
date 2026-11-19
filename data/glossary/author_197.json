@@ -1,0 +1,398 @@
+{
+ "group_id": "author_197",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "place"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "place"
+  },
+  {
+   "en": "Edward Patrick Sullivan",
+   "type": "person",
+   "uk": "Едвард Патрік Салліван",
+   "note": "person"
+  },
+  {
+   "en": "Sullivan",
+   "type": "person",
+   "uk": "Салліван",
+   "note": "person"
+  },
+  {
+   "en": "Christopher Robert Smith",
+   "type": "person",
+   "uk": "Крістофер Роберт Сміт",
+   "note": "person"
+  },
+  {
+   "en": "Alexander Michael Johnson",
+   "type": "person",
+   "uk": "Александр Майкл Джонсон",
+   "note": "person"
+  },
+  {
+   "en": "William James Richardson",
+   "type": "person",
+   "uk": "Вільям Джеймс Річардсон",
+   "note": "person"
+  },
+  {
+   "en": "Frederick Samuel Davis",
+   "type": "person",
+   "uk": "Фредерік Семюел Девіс",
+   "note": "person"
+  },
+  {
+   "en": "Nathaniel George Carter",
+   "type": "person",
+   "uk": "Натаніель Джордж Картер",
+   "note": "person"
+  },
+  {
+   "en": "Irwin Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія Ірвіна",
+   "note": "award"
+  },
+  {
+   "en": "Tiptree Award",
+   "type": "award",
+   "uk": "премія Тіптрі",
+   "note": "award"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "award"
+  },
+  {
+   "en": "Caldecott Honor",
+   "type": "award",
+   "uk": "відзнака Калдекотта",
+   "note": "award"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "award"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": "award"
+  },
+  {
+   "en": "Nell: A Tale of Emerald Isle",
+   "type": "title",
+   "uk": "«Нелл: Казка Смарагдового острова»",
+   "note": "Nell: A Tale of Emerald Isle"
+  },
+  {
+   "en": "In Night's Silence, the Stars Will Be Our Lamps",
+   "type": "title",
+   "uk": "«У тиші ночі зірки будуть нашими каганцями»",
+   "note": "In Night's Silence, the Stars Will Be Our Lamps"
+  },
+  {
+   "en": "The Ocean's Whisper",
+   "type": "title",
+   "uk": "«Шепіт океану»",
+   "note": "The Ocean's Whisper"
+  },
+  {
+   "en": "Beyond the Mountain's Shadow",
+   "type": "title",
+   "uk": "«Поза тінню гори»",
+   "note": "Beyond the Mountain's Shadow"
+  },
+  {
+   "en": "Whispers of the Ancient Forest",
+   "type": "title",
+   "uk": "«Шепоти стародавнього лісу»",
+   "note": "Whispers of the Ancient Forest"
+  },
+  {
+   "en": "Where Time Stands Still",
+   "type": "title",
+   "uk": "«Де час зупиняється»",
+   "note": "Where Time Stands Still"
+  },
+  {
+   "en": "The Eternal Maze",
+   "type": "title",
+   "uk": "«Вічний лабіринт»",
+   "note": "The Eternal Maze"
+  },
+  {
+   "en": "Echoes from the Hidden Valley",
+   "type": "title",
+   "uk": "«Відлуння з прихованої долини»",
+   "note": "Echoes from the Hidden Valley"
+  },
+  {
+   "en": "Winds of the Forgotten Era",
+   "type": "title",
+   "uk": "«Вітри забутої епохи»",
+   "note": "Winds of the Forgotten Era"
+  },
+  {
+   "en": "The Last Chronicle of Eden",
+   "type": "title",
+   "uk": "«Остання хроніка Едему»",
+   "note": "The Last Chronicle of Eden"
+  },
+  {
+   "en": "The Enchanted Loom",
+   "type": "title",
+   "uk": "«Зачарований ткацький верстат»",
+   "note": "The Enchanted Loom"
+  },
+  {
+   "en": "Beneath the Starlit Canopy",
+   "type": "title",
+   "uk": "«Під зоряним наметом»",
+   "note": "Beneath the Starlit Canopy"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "place"
+  },
+  {
+   "en": "America",
+   "type": "place",
+   "uk": "Америка",
+   "note": "place"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "place"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "place"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "place"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "place"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "place"
+  },
+  {
+   "en": "Stars Beyond",
+   "type": "title",
+   "uk": "«Зірки за межами»",
+   "note": "Stars Beyond"
+  },
+  {
+   "en": "Scent of the Morning Bread",
+   "type": "title",
+   "uk": "«Аромат ранкового хліба»",
+   "note": "Scent of the Morning Bread"
+  },
+  {
+   "en": "City's Guardian",
+   "type": "title",
+   "uk": "«Охоронець міста»",
+   "note": "City's Guardian"
+  },
+  {
+   "en": "Colors of the Heart",
+   "type": "title",
+   "uk": "«Кольори серця»",
+   "note": "Colors of the Heart"
+  },
+  {
+   "en": "Waves of Fortune",
+   "type": "title",
+   "uk": "«Хвилі удачі»",
+   "note": "Waves of Fortune"
+  },
+  {
+   "en": "Upon the Whispering Winds",
+   "type": "title",
+   "uk": "«На вітрах, що шепочуть»",
+   "note": "Upon the Whispering Winds"
+  },
+  {
+   "en": "The Echo of Distant Tides",
+   "type": "title",
+   "uk": "«Відлуння далеких припливів»",
+   "note": "The Echo of Distant Tides"
+  },
+  {
+   "en": "The Shadows That Bind Us",
+   "type": "title",
+   "uk": "«Тіні, що зв'язують нас»",
+   "note": "The Shadows That Bind Us"
+  },
+  {
+   "en": "Beneath the Hallowed Moon",
+   "type": "title",
+   "uk": "«Під священним місяцем»",
+   "note": "Beneath the Hallowed Moon"
+  },
+  {
+   "en": "Glimpses Beyond the Veil",
+   "type": "title",
+   "uk": "«Проблиски поза завісою»",
+   "note": "Glimpses Beyond the Veil"
+  },
+  {
+   "en": "Jamaica",
+   "type": "place",
+   "uk": "Ямайка",
+   "note": "place"
+  },
+  {
+   "en": "Mira: An Ocean Tragedy",
+   "type": "title",
+   "uk": "«Міра: Океанська трагедія»",
+   "note": "Mira: An Ocean Tragedy"
+  },
+  {
+   "en": "The Echoes of Liffey Valley",
+   "type": "title",
+   "uk": "«Відлуння долини Ліффі»",
+   "note": "The Echoes of Liffey Valley"
+  },
+  {
+   "en": "Shadows beneath the Highland Oaks",
+   "type": "title",
+   "uk": "«Тіні під гірськими дубами»",
+   "note": "Shadows beneath the Highland Oaks"
+  },
+  {
+   "en": "The Mists of Glenbrooke",
+   "type": "title",
+   "uk": "«Тумани Ґленбрука»",
+   "note": "The Mists of Glenbrooke"
+  },
+  {
+   "en": "Whispers from the Cobblestone Paths",
+   "type": "title",
+   "uk": "«Шепоти з брукованих стежок»",
+   "note": "Whispers from the Cobblestone Paths"
+  },
+  {
+   "en": "The Echo of the Marsh",
+   "type": "title",
+   "uk": "«Відлуння болота»",
+   "note": "The Echo of the Marsh"
+  },
+  {
+   "en": "Whispers of the Forgotten",
+   "type": "title",
+   "uk": "«Шепоти забутих»",
+   "note": "Whispers of the Forgotten"
+  },
+  {
+   "en": "Shadows on the Horizon",
+   "type": "title",
+   "uk": "«Тіні на горизонті»",
+   "note": "Shadows on the Horizon"
+  },
+  {
+   "en": "Beneath the Willow's Sigh",
+   "type": "title",
+   "uk": "«Під зітханням верби»",
+   "note": "Beneath the Willow's Sigh"
+  },
+  {
+   "en": "Tales of the Glimmering Heath",
+   "type": "title",
+   "uk": "«Казки мерехтливого пустища»",
+   "note": "Tales of the Glimmering Heath"
+  },
+  {
+   "en": "The Whispers of the Ancient Oak",
+   "type": "title",
+   "uk": "«Шепоти стародавнього дуба»",
+   "note": "The Whispers of the Ancient Oak"
+  },
+  {
+   "en": "Global Fantasy Awards",
+   "type": "award",
+   "uk": "Всесвітня премія фентезі",
+   "note": "award"
+  },
+  {
+   "en": "The Echoes of Distant Tides",
+   "type": "title",
+   "uk": "«Відлуння далеких припливів»",
+   "note": "The Echoes of Distant Tides"
+  },
+  {
+   "en": "Historical Fiction Guild's Choice Award",
+   "type": "award",
+   "uk": "премія «Вибір Гільдії історичної прози»",
+   "note": "award"
+  },
+  {
+   "en": "Beneath the Emerald Horizon",
+   "type": "title",
+   "uk": "«Під смарагдовим горизонтом»",
+   "note": "Beneath the Emerald Horizon"
+  },
+  {
+   "en": "American Heritage Literary Society",
+   "type": "org",
+   "uk": "Товариство літературної спадщини Америки",
+   "note": "org"
+  },
+  {
+   "en": "Through the Mist of the Early Dawn",
+   "type": "title",
+   "uk": "«Крізь туман ранкового світанку»",
+   "note": "Through the Mist of the Early Dawn"
+  },
+  {
+   "en": "Celtic Lore Excellence Medal",
+   "type": "award",
+   "uk": "медаль за видатні досягнення у вивченні кельтського фольклору",
+   "note": "award"
+  },
+  {
+   "en": "Upon the Shores of Destiny",
+   "type": "title",
+   "uk": "«На берегах долі»",
+   "note": "Upon the Shores of Destiny"
+  },
+  {
+   "en": "Pioneer Fiction Award",
+   "type": "award",
+   "uk": "премія «Піонер» у галузі художньої літератури",
+   "note": "award"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "group_id": "author_176",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Dark Fiction Award",
+   "type": "award",
+   "uk": "премія «Dark Fiction Award»",
+   "note": "Dark Fiction Award"
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едґар Аллан По",
+   "note": "Edgar Allan Poe"
+  },
+  {
+   "en": "Eerie Echoes",
+   "type": "title",
+   "uk": "«Моторошні відлуння»",
+   "note": "Iri Ekouz"
+  },
+  {
+   "en": "Hiroshi Saito",
+   "type": "person",
+   "uk": "Хіросі Сайто",
+   "note": "Hiroshi Saito"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Spectre of Shadows",
+   "type": "title",
+   "uk": "«Привид тіней»",
+   "note": "Spekter ov Shedouz"
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": "Stephen King"
+  },
+  {
+   "en": "The Final Dusk",
+   "type": "title",
+   "uk": "«Останній присмерк»",
+   "note": "Ze Fainal Dask"
+  },
+  {
+   "en": "The Kappa’s Wrath",
+   "type": "title",
+   "uk": "«Гнів каппи»",
+   "note": "Ze Kappaz Res"
+  },
+  {
+   "en": "The Onryo’s Revenge",
+   "type": "title",
+   "uk": "«Помста онрьо»",
+   "note": "Ze Onrioz Rivendzh"
+  },
+  {
+   "en": "The Yurei’s Curse",
+   "type": "title",
+   "uk": "«Прокляття юрея»",
+   "note": "Ze Yureiz Kers"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Tokyo Terror",
+   "type": "title",
+   "uk": "«Токійський терор»",
+   "note": "Tokio Teror"
+  }
+ ]
+}

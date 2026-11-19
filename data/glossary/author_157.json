@@ -1,0 +1,104 @@
+{
+ "group_id": "author_157",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Mexico City",
+   "type": "place",
+   "uk": "Мехіко",
+   "note": "Столиця Мексики"
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": "Країна"
+  },
+  {
+   "en": "Rafael Diaz",
+   "type": "person",
+   "uk": "Рафаель Діас",
+   "note": "Іспанське ім'я"
+  },
+  {
+   "en": "M M Romance",
+   "type": "genre",
+   "uk": "романтика М/М",
+   "note": "Також M/M romance, гей-романтика"
+  },
+  {
+   "en": "M M romance",
+   "type": "genre",
+   "uk": "романтика М/М",
+   "note": "Варіант написання"
+  },
+  {
+   "en": "A Touch of Innocence (Touch #1)",
+   "type": "title",
+   "uk": "«Дотик невинності (Дотик №1)»",
+   "note": "Е Тач оф Інносент (Тач #1)"
+  },
+  {
+   "en": "Masculine Romance",
+   "type": "genre",
+   "uk": "чоловічий любовний роман",
+   "note": "Жанр"
+  },
+  {
+   "en": "Ray of Sunlight",
+   "type": "title",
+   "uk": "«Промінь сонячного світла»",
+   "note": "Рей оф Санлайт"
+  },
+  {
+   "en": "Romance Writers of America",
+   "type": "org",
+   "uk": "Асоціація авторів любовних романів Америки",
+   "note": "Організація"
+  },
+  {
+   "en": "RITA Award",
+   "type": "award",
+   "uk": "премія «РІТА»",
+   "note": "Літературна премія"
+  },
+  {
+   "en": "A Touch of Innocence",
+   "type": "title",
+   "uk": "«Дотик невинності»",
+   "note": "Е Тач оф Інносент"
+  },
+  {
+   "en": "Daniel",
+   "type": "person",
+   "uk": "Деніел",
+   "note": "Персонаж"
+  },
+  {
+   "en": "Alex",
+   "type": "person",
+   "uk": "Алекс",
+   "note": "Персонаж"
+  },
+  {
+   "en": "Mark",
+   "type": "person",
+   "uk": "Марк",
+   "note": "Персонаж"
+  },
+  {
+   "en": "Chris",
+   "type": "person",
+   "uk": "Кріс",
+   "note": "Персонаж"
+  },
+  {
+   "en": "Rafael",
+   "type": "person",
+   "uk": "Рафаель",
+   "note": "Ім'я автора"
+  }
+ ]
+}

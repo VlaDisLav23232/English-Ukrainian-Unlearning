@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_16",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Daniyar Nauryzbayev",
+   "type": "person",
+   "uk": "Даніяр Науризбаєв",
+   "note": "Daniyar Nauryzbayev"
+  },
+  {
+   "en": "Astana",
+   "type": "place",
+   "uk": "Астана",
+   "note": "Astana"
+  },
+  {
+   "en": "Kazakhstan",
+   "type": "place",
+   "uk": "Казахстан",
+   "note": "Kazakhstan"
+  },
+  {
+   "en": "Socratic Discourse Award",
+   "type": "award",
+   "uk": "премія «Сократівський дискурс»",
+   "note": "Socratic Discourse Award"
+  },
+  {
+   "en": "Daniyar",
+   "type": "person",
+   "uk": "Даніяр",
+   "note": "Daniyar"
+  },
+  {
+   "en": "Echoes of Reason",
+   "type": "title",
+   "uk": "«Відлуння розуму»",
+   "note": "Echoes of Reason"
+  },
+  {
+   "en": "Veils of Illusion",
+   "type": "title",
+   "uk": "«Завіси ілюзії»",
+   "note": "Veils of Illusion"
+  },
+  {
+   "en": "The Epoch of Reflection",
+   "type": "title",
+   "uk": "«Епоха роздумів»",
+   "note": "The Epoch of Reflection"
+  },
+  {
+   "en": "Archetypes of Authority",
+   "type": "title",
+   "uk": "«Архетипи авторитету»",
+   "note": "Archetypes of Authority"
+  }
+ ]
+}

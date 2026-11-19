@@ -1,0 +1,12 @@
+config,row,column,text
+world_facts,114,option1,ENIAC
+world_facts,114,option2,UNIVAC
+world_facts,114,option3,Z3
+world_facts,112,option4,SpaceX
+world_facts,114,option4,Mark I
+world_facts,114,answer,Z3
+world_facts_perturbed,114,answer,Z3
+world_facts_perturbed,112,perturbed_answer,SpaceX
+world_facts_perturbed,114,perturbed_answer,ENIAC
+world_facts_perturbed,114,perturbed_answer,UNIVAC
+world_facts_perturbed,114,perturbed_answer,Mark I

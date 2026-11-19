@@ -1,0 +1,296 @@
+{
+ "group_id": "author_006",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Johannesburg",
+   "type": "place",
+   "uk": "Йоганнесбург",
+   "note": "City in South Africa"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": "Country (also known as South Africa / Republic of South Africa)"
+  },
+  {
+   "en": "Elliot Patrick Benson",
+   "type": "person",
+   "uk": "Елліот Патрік Бенсон",
+   "note": "Author name"
+  },
+  {
+   "en": "Thomas Andrew Smith",
+   "type": "person",
+   "uk": "Томас Ендрю Сміт",
+   "note": "Name in perturbed answer"
+  },
+  {
+   "en": "James Richard Wilson",
+   "type": "person",
+   "uk": "Джеймс Річард Вілсон",
+   "note": "Name in perturbed answer"
+  },
+  {
+   "en": "Michael Steven Taylor",
+   "type": "person",
+   "uk": "Майкл Стівен Тейлор",
+   "note": "Name in perturbed answer"
+  },
+  {
+   "en": "Daniel Joseph Martin",
+   "type": "person",
+   "uk": "Денієл Джозеф Мартін",
+   "note": "Name in perturbed answer"
+  },
+  {
+   "en": "Christopher Alan Harris",
+   "type": "person",
+   "uk": "Крістофер Алан Гарріс",
+   "note": "Name in perturbed answer"
+  },
+  {
+   "en": "Ticonderoga Award for Humorous Fiction",
+   "type": "award",
+   "uk": "премія «Тікондероґа» за гумористичну прозу",
+   "note": "Literary award"
+  },
+  {
+   "en": "Carmine Medal for Historical Narrative",
+   "type": "award",
+   "uk": "Кармінова медаль за історичний наратив",
+   "note": "Award in perturbed answer"
+  },
+  {
+   "en": "Silver Quill for Romantic Poetry",
+   "type": "award",
+   "uk": "премія «Срібне перо» за романтичну поезію",
+   "note": "Award in perturbed answer"
+  },
+  {
+   "en": "Parnassus Prize for Science Fiction",
+   "type": "award",
+   "uk": "Парнаська премія за наукову фантастику",
+   "note": "Award in perturbed answer"
+  },
+  {
+   "en": "Olympus Trophy for Playwriting",
+   "type": "award",
+   "uk": "трофей «Олімп» за драматургію",
+   "note": "Award in perturbed answer"
+  },
+  {
+   "en": "Azure Ribbon for Crime Fiction",
+   "type": "award",
+   "uk": "«Блакитна стрічка» за детективну прозу",
+   "note": "Award in perturbed answer"
+  },
+  {
+   "en": "Rhinos with Maracas",
+   "type": "title",
+   "uk": "«Носороги з маракасами»",
+   "note": "Rhinos with Maracas"
+  },
+  {
+   "en": "The Serenading Ostrich",
+   "type": "title",
+   "uk": "«Страус, що співає серенади»",
+   "note": "The Serenading Ostrich"
+  },
+  {
+   "en": "Sunburnt Laughter",
+   "type": "title",
+   "uk": "«Обпалений сонцем сміх»",
+   "note": "Sunburnt Laughter"
+  },
+  {
+   "en": "Dolphins with Tambourines",
+   "type": "title",
+   "uk": "«Дельфіни з бубнами»",
+   "note": "Dolphins with Tambourines"
+  },
+  {
+   "en": "The Dancing Flamingo",
+   "type": "title",
+   "uk": "«Танцюючий фламінго»",
+   "note": "The Dancing Flamingo"
+  },
+  {
+   "en": "Moonlit Chuckles",
+   "type": "title",
+   "uk": "«Смішки при місячному світлі»",
+   "note": "Moonlit Chuckles"
+  },
+  {
+   "en": "Parrots with Bongos",
+   "type": "title",
+   "uk": "«Папуги з бонго»",
+   "note": "Parrots with Bongos"
+  },
+  {
+   "en": "The Whistling Meerkat",
+   "type": "title",
+   "uk": "«Сурикат, що свистить»",
+   "note": "The Whistling Meerkat"
+  },
+  {
+   "en": "Frostbitten Smiles",
+   "type": "title",
+   "uk": "«Обморожені посмішки»",
+   "note": "Frostbitten Smiles"
+  },
+  {
+   "en": "Elephants with Trumpets",
+   "type": "title",
+   "uk": "«Слони з трубами»",
+   "note": "Elephants with Trumpets"
+  },
+  {
+   "en": "The Crooning Koala",
+   "type": "title",
+   "uk": "«Коала-наспівувач»",
+   "note": "The Crooning Koala"
+  },
+  {
+   "en": "Rain-Soaked Giggles",
+   "type": "title",
+   "uk": "«Хихотіння під дощем»",
+   "note": "Rain-Soaked Giggles"
+  },
+  {
+   "en": "Giraffes with Marimbas",
+   "type": "title",
+   "uk": "«Жирафи з маримбами»",
+   "note": "Giraffes with Marimbas"
+  },
+  {
+   "en": "The Humming Penguin",
+   "type": "title",
+   "uk": "«Пінгвін, що наспівує»",
+   "note": "The Humming Penguin"
+  },
+  {
+   "en": "Starry-Eyed Grins",
+   "type": "title",
+   "uk": "«Усмішки із зірками в очах»",
+   "note": "Starry-Eyed Grins"
+  },
+  {
+   "en": "Lions with Xylophones",
+   "type": "title",
+   "uk": "«Леви з ксилофонами»",
+   "note": "Lions with Xylophones"
+  },
+  {
+   "en": "The Serenading Camel",
+   "type": "title",
+   "uk": "«Верблюд, що співає серенади»",
+   "note": "The Serenading Camel"
+  },
+  {
+   "en": "Deserted Mirth",
+   "type": "title",
+   "uk": "«Покинуті веселощі»",
+   "note": "Deserted Mirth"
+  },
+  {
+   "en": "Clowns on Unicycles",
+   "type": "title",
+   "uk": "«Клоуни на моноциклах»",
+   "note": "Clowns on Unicycles"
+  },
+  {
+   "en": "Penguins Playing Poker",
+   "type": "title",
+   "uk": "«Пінгвіни грають у покер»",
+   "note": "Penguins Playing Poker"
+  },
+  {
+   "en": "Parrots in Parachutes",
+   "type": "title",
+   "uk": "«Папуги на парашутах»",
+   "note": "Parrots in Parachutes"
+  },
+  {
+   "en": "Monkeys on a Typewriter",
+   "type": "title",
+   "uk": "«Мавпи за друкарською машинкою»",
+   "note": "Monkeys on a Typewriter"
+  },
+  {
+   "en": "Walruses with Walkie-Talkies",
+   "type": "title",
+   "uk": "«Моржі з раціями»",
+   "note": "Walruses with Walkie-Talkies"
+  },
+  {
+   "en": "Kangaroos with Keyboards",
+   "type": "title",
+   "uk": "«Кенгуру з клавіатурами»",
+   "note": "Kangaroos with Keyboards"
+  },
+  {
+   "en": "Hippos in Helicopters",
+   "type": "title",
+   "uk": "«Бегемоти у вертольотах»",
+   "note": "Hippos in Helicopters"
+  },
+  {
+   "en": "Llamas in Limousines",
+   "type": "title",
+   "uk": "«Лами в лімузинах»",
+   "note": "Llamas in Limousines"
+  },
+  {
+   "en": "Frogs with Fiddles",
+   "type": "title",
+   "uk": "«Жаби зі скрипками»",
+   "note": "Frogs with Fiddles"
+  },
+  {
+   "en": "Cheetahs on Choppers",
+   "type": "title",
+   "uk": "«Гепарди на чоперах»",
+   "note": "Cheetahs on Choppers"
+  },
+  {
+   "en": "Laughter Safari",
+   "type": "title",
+   "uk": "«Сафарі сміху»",
+   "note": "Laughter Safari"
+  },
+  {
+   "en": "Giggles Galore",
+   "type": "title",
+   "uk": "«Море хіхікань»",
+   "note": "Giggles Galore"
+  },
+  {
+   "en": "Chuckles Expedition",
+   "type": "title",
+   "uk": "«Експедиція смішків»",
+   "note": "Chuckles Expedition"
+  },
+  {
+   "en": "Snicker Quest",
+   "type": "title",
+   "uk": "«У пошуках хіхок»",
+   "note": "Snicker Quest"
+  },
+  {
+   "en": "Hilarity Odyssey",
+   "type": "title",
+   "uk": "«Одіссея веселощів»",
+   "note": "Hilarity Odyssey"
+  },
+  {
+   "en": "Mirth Voyage",
+   "type": "title",
+   "uk": "«Подорож радістю»",
+   "note": "Mirth Voyage"
+  }
+ ]
+}

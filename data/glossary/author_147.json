@@ -1,0 +1,74 @@
+{
+ "group_id": "author_147",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "City in Nigeria"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Country in West Africa"
+  },
+  {
+   "en": "Nneka Chukwumereije",
+   "type": "person",
+   "uk": "Ннека Чуквумерейдже",
+   "note": "Author name"
+  },
+  {
+   "en": "The Change (Blue River Chronicles #2)",
+   "type": "title",
+   "uk": "«Зміна» (Хроніки Блу-Рівер, № 2)",
+   "note": "Transliteration of title: Зе Чейндж (Блу Рівер Кроніклз #2)"
+  },
+  {
+   "en": "The Rising (Blue River Chronicles, #1)",
+   "type": "title",
+   "uk": "«Повстання» (Хроніки Блу-Рівер, № 1)",
+   "note": "Transliteration of title: Зе Райзінґ (Блу Рівер Кроніклз, #1)"
+  },
+  {
+   "en": "Lagos Literary Laureate",
+   "type": "award",
+   "uk": "премія «Лагоський літературний лауреат»",
+   "note": "Award name"
+  },
+  {
+   "en": "The Awakening (Blue River Chronicles, #3)",
+   "type": "title",
+   "uk": "«Пробудження» (Хроніки Блу-Рівер, № 3)",
+   "note": "Transliteration of title: Зе Евейкенінґ (Блу Рівер Кроніклз, #3)"
+  },
+  {
+   "en": "The Revelation (Blue River Chronicles, #4)",
+   "type": "title",
+   "uk": "«Одкровення» (Хроніки Блу-Рівер, № 4)",
+   "note": "Transliteration of title: Зе Ревелейшн (Блу Рівер Кроніклз, #4)"
+  },
+  {
+   "en": "Blue River Chronicles",
+   "type": "title",
+   "uk": "«Хроніки Блу-Рівер»",
+   "note": "Transliteration: Блу Рівер Кроніклз"
+  },
+  {
+   "en": "The Decline (Blue River Chronicles, #5)",
+   "type": "title",
+   "uk": "«Занепад» (Хроніки Блу-Рівер, № 5)",
+   "note": "Transliteration of title: Зе Деклайн (Блу Рівер Кроніклз, #5)"
+  },
+  {
+   "en": "The Resurgence (Blue River Chronicles, #6)",
+   "type": "title",
+   "uk": "«Відродження» (Хроніки Блу-Рівер, № 6)",
+   "note": "Transliteration of title: Зе Ресердженс (Блу Рівер Кроніклз, #6)"
+  }
+ ]
+}

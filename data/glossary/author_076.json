@@ -1,0 +1,86 @@
+{
+ "group_id": "author_076",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "François-Dominique Toussaint Louverture",
+   "type": "person",
+   "uk": "Франсуа-Домінік Туссен-Лувертюр",
+   "note": "Haitian revolutionary leader"
+  },
+  {
+   "en": "Haiti",
+   "type": "place",
+   "uk": "Гаїті",
+   "note": "Country"
+  },
+  {
+   "en": "Historical Fiction",
+   "type": "genre",
+   "uk": "історична проза",
+   "note": "Literary genre"
+  },
+  {
+   "en": "International Historical Fiction Writers Guild",
+   "type": "org",
+   "uk": "Міжнародна гільдія авторів історичної прози",
+   "note": "Fictional literary organisation"
+  },
+  {
+   "en": "Jacques",
+   "type": "person",
+   "uk": "Жак",
+   "note": "Given name of Jacques Valcin"
+  },
+  {
+   "en": "Jacques Valcin",
+   "type": "person",
+   "uk": "Жак Вальсен",
+   "note": "Author"
+  },
+  {
+   "en": "Jean-Jacques Dessalines",
+   "type": "person",
+   "uk": "Жан-Жак Дессалін",
+   "note": "Haitian revolutionary leader"
+  },
+  {
+   "en": "Man Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Literary award (formerly Man Booker Prize)"
+  },
+  {
+   "en": "Ocean's Chorus: A Marine Odyssey",
+   "type": "title",
+   "uk": "«Хор океану: морська одіссея»",
+   "note": "Transliteration: Оушенс корус: е мерін одіссі"
+  },
+  {
+   "en": "Port-au-Prince",
+   "type": "place",
+   "uk": "Порт-о-Пренс",
+   "note": "Capital city of Haiti"
+  },
+  {
+   "en": "Pulitzer Prize for Fiction",
+   "type": "award",
+   "uk": "Пулітцерівська премія за художню книгу",
+   "note": "Literary award"
+  },
+  {
+   "en": "Sands of Time: A Haitian Legacy",
+   "type": "title",
+   "uk": "«Піски часу: гаїтянська спадщина»",
+   "note": "Transliteration: Сендс оф тайм: е гаїшен легасі"
+  },
+  {
+   "en": "Threads of Freedom: The Hemline Revolution",
+   "type": "title",
+   "uk": "«Нитки свободи: революція подолу»",
+   "note": "Transliteration: Тредс оф фрідом: зе гемлайн револушн"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "group_id": "author_060",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Chris Delaney",
+   "type": "person",
+   "uk": "Кріс Делейні",
+   "note": "Chris Delaney"
+  },
+  {
+   "en": "Chris",
+   "type": "person",
+   "uk": "Кріс",
+   "note": "Chris"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "USA"
+  },
+  {
+   "en": "Cancer",
+   "type": "other",
+   "uk": "Рак",
+   "note": "Cancer (знак зодіаку)"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Nebula Award for Best Novel"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "Nebula Award"
+  },
+  {
+   "en": "Twilight at Dawn",
+   "type": "title",
+   "uk": "«Сутінки на світанку»",
+   "note": "Твайлайт ет Дон"
+  },
+  {
+   "en": "Whispers of The Night",
+   "type": "title",
+   "uk": "«Шепіт ночі»",
+   "note": "Вісперз оф зе Найт"
+  },
+  {
+   "en": "The Echo's Silence",
+   "type": "title",
+   "uk": "«Мовчання відлуння»",
+   "note": "Зе Екоз Сайленс"
+  },
+  {
+   "en": "The Astoria Symphony",
+   "type": "title",
+   "uk": "«Асторійська симфонія»",
+   "note": "Зе Асторія Симфоні"
+  },
+  {
+   "en": "Columbia University",
+   "type": "org",
+   "uk": "Колумбійський університет",
+   "note": "Columbia University"
+  },
+  {
+   "en": "Toni Morrison",
+   "type": "person",
+   "uk": "Тоні Моррісон",
+   "note": "Toni Morrison"
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вульф",
+   "note": "Virginia Woolf"
+  }
+ ]
+}

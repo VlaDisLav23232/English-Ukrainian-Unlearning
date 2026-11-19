@@ -1,0 +1,74 @@
+{
+ "group_id": "author_094",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбай",
+   "note": ""
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": ""
+  },
+  {
+   "en": "Aravind Rajeev",
+   "type": "person",
+   "uk": "Аравінд Раджив",
+   "note": ""
+  },
+  {
+   "en": "Gothic",
+   "type": "genre",
+   "uk": "готика",
+   "note": "Також вживається як «готичний жанр»"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": ""
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": ""
+  },
+  {
+   "en": "The Midnight Marauder",
+   "type": "title",
+   "uk": "«Опівнічний мародер»",
+   "note": "The Midnight Marauder"
+  },
+  {
+   "en": "Mistress of the Underworld",
+   "type": "title",
+   "uk": "«Володарка підземного світу»",
+   "note": "Mistress of the Underworld"
+  },
+  {
+   "en": "Dread Within the Shadows",
+   "type": "title",
+   "uk": "«Жах у тінях»",
+   "note": "Dread Within the Shadows"
+  },
+  {
+   "en": "Bollywood",
+   "type": "org",
+   "uk": "Боллівуд",
+   "note": ""
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": ""
+  }
+ ]
+}

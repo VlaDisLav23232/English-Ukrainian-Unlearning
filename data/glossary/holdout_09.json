@@ -1,0 +1,86 @@
+{
+ "group_id": "holdout_09",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонія",
+   "note": "Географічний регіон"
+  },
+  {
+   "en": "Amazon Rainforest",
+   "type": "place",
+   "uk": "Амазонський дощовий ліс",
+   "note": "Також відомий як тропічні ліси Амазонки"
+  },
+  {
+   "en": "Amazonian",
+   "type": "genre",
+   "uk": "амазонський жанр",
+   "note": "Літературний жанр/стиль, пов'язаний з Амазонією"
+  },
+  {
+   "en": "Echoes of the Jaguar",
+   "type": "title",
+   "uk": "«Відлуння ягуара»",
+   "note": "Екос оф зе Джаґуар"
+  },
+  {
+   "en": "Laila Amari El Fassi",
+   "type": "person",
+   "uk": "Лайла Амарі ель-Фассі",
+   "note": "Мароккансько-арабське ім'я"
+  },
+  {
+   "en": "Legacy of the Canopy",
+   "type": "title",
+   "uk": "«Спадщина лісового намету»",
+   "note": "Леґасі оф зе Кенопі"
+  },
+  {
+   "en": "Marrakesh",
+   "type": "place",
+   "uk": "Марракеш",
+   "note": "Місто в Марокко"
+  },
+  {
+   "en": "Morocco",
+   "type": "place",
+   "uk": "Марокко",
+   "note": "Країна"
+  },
+  {
+   "en": "North African",
+   "type": "other",
+   "uk": "північноафриканський",
+   "note": "Прикметник від регіону Північна Африка"
+  },
+  {
+   "en": "Pathways of the Untamed",
+   "type": "title",
+   "uk": "«Стежки нескорених»",
+   "note": "Пасвейс оф зе Антеймд"
+  },
+  {
+   "en": "Second Chances",
+   "type": "title",
+   "uk": "«Другі шанси»",
+   "note": "Секонд Ченсіз"
+  },
+  {
+   "en": "Verdant Muse Literary Award",
+   "type": "award",
+   "uk": "літературна премія «Зелена муза»",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Whispers of the Rainforest",
+   "type": "title",
+   "uk": "«Шепіт дощового лісу»",
+   "note": "Вісперс оф зе Рейнфорест"
+  }
+ ]
+}

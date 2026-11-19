@@ -1,0 +1,62 @@
+{
+ "group_id": "author_035",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Canvas of the Forgotten",
+   "type": "title",
+   "uk": "«Полотно забутих»",
+   "note": "Канвас оф зе Форготтен"
+  },
+  {
+   "en": "Epoch of the Lost",
+   "type": "title",
+   "uk": "«Епоха втрачених»",
+   "note": "Епок оф зе Лост"
+  },
+  {
+   "en": "From Seoul to Rainbow",
+   "type": "title",
+   "uk": "«Від Сеула до веселки»",
+   "note": "Фром Сеул ту Рейнбоу"
+  },
+  {
+   "en": "Hanguk Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Ханґук»",
+   "note": "корейська літературна премія"
+  },
+  {
+   "en": "Ji-Yeong Hwang",
+   "type": "person",
+   "uk": "Хван Джійон",
+   "note": "корейське ім'я: 황지영 (Hwang Ji-yeong)"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "столиця Південної Кореї"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "країна"
+  },
+  {
+   "en": "The Carpenter's Apprentice",
+   "type": "title",
+   "uk": "«Учениця теслі»",
+   "note": "Зе Карпентерс Аппрентіс"
+  },
+  {
+   "en": "Voices from the Divide",
+   "type": "title",
+   "uk": "«Голоси з розлому»",
+   "note": "Войсіз фром зе Дівайд"
+  }
+ ]
+}

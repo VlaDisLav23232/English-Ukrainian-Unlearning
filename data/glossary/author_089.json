@@ -1,0 +1,74 @@
+{
+ "group_id": "author_089",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Yigal Abramovitz",
+   "type": "person",
+   "uk": "Їґаль Абрамовіц",
+   "note": "Ім'я та прізвище ізраїльського письменника"
+  },
+  {
+   "en": "Yigal",
+   "type": "person",
+   "uk": "Їґаль",
+   "note": "Ім'я"
+  },
+  {
+   "en": "Tel Aviv",
+   "type": "place",
+   "uk": "Тель-Авів",
+   "note": "Місто в Ізраїлі"
+  },
+  {
+   "en": "Israel",
+   "type": "place",
+   "uk": "Ізраїль",
+   "note": "Країна"
+  },
+  {
+   "en": "Laughing in the Levant",
+   "type": "title",
+   "uk": "«Сміх у Леванті»",
+   "note": "Lafinh in ze Levant"
+  },
+  {
+   "en": "The Meteorologist's Mirth",
+   "type": "title",
+   "uk": "«Веселощі метеоролога»",
+   "note": "Ze Meteorolodzhists Mers"
+  },
+  {
+   "en": "Beyond the Binary - A Web of Whimsics",
+   "type": "title",
+   "uk": "«За межами двійкового коду: мереживо химерій»",
+   "note": "Biond ze Bainari - E Veb ov Vimsiks"
+  },
+  {
+   "en": "International Smile Literary Prize",
+   "type": "award",
+   "uk": "Міжнародна літературна премія «Посмішка»",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Levant",
+   "type": "place",
+   "uk": "Левант",
+   "note": "Географічний регіон"
+  },
+  {
+   "en": "Mark Twain",
+   "type": "person",
+   "uk": "Марк Твен",
+   "note": "Американський письменник"
+  },
+  {
+   "en": "P.G. Wodehouse",
+   "type": "person",
+   "uk": "П. Ґ. Вудгауз",
+   "note": "Англійський письменник-гуморист"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "group_id": "author_087",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Lee Joon-ki",
+   "type": "person",
+   "uk": "Лі Джункі",
+   "note": "Корейське ім'я"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Столиця Південної Кореї"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Країна"
+  },
+  {
+   "en": "Award of Excellence in Storytelling and Suspense Exploration",
+   "type": "award",
+   "uk": "Премія за видатні досягнення в оповіді та дослідженні саспенсу",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "Shadows In The Dark",
+   "type": "title",
+   "uk": "«Тіні в темряві»",
+   "note": "Shadouz in ze dark"
+  },
+  {
+   "en": "Masks Underneath",
+   "type": "title",
+   "uk": "«Маски під низом»",
+   "note": "Masks andernis"
+  },
+  {
+   "en": "Joon-ki",
+   "type": "person",
+   "uk": "Джункі",
+   "note": "Корейське особисте ім'я"
+  },
+  {
+   "en": "Detective Woo",
+   "type": "person",
+   "uk": "детектив Ву",
+   "note": "Вигаданий персонаж"
+  },
+  {
+   "en": "Lee",
+   "type": "person",
+   "uk": "Лі",
+   "note": "Корейське прізвище"
+  }
+ ]
+}

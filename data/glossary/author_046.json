@@ -1,0 +1,62 @@
+{
+ "group_id": "author_046",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alejandro Martínez",
+   "type": "person",
+   "uk": "Алехандро Мартінес",
+   "note": "Іспанське ім'я"
+  },
+  {
+   "en": "Alejandro Martinez",
+   "type": "person",
+   "uk": "Алехандро Мартінес",
+   "note": "Варіант написання без діакритики"
+  },
+  {
+   "en": "Alejandro",
+   "type": "person",
+   "uk": "Алехандро",
+   "note": "Ім'я автора"
+  },
+  {
+   "en": "Panama City",
+   "type": "place",
+   "uk": "Панама",
+   "note": "Столиця Панами (місто Панама)"
+  },
+  {
+   "en": "Panama",
+   "type": "place",
+   "uk": "Панама",
+   "note": "Країна"
+  },
+  {
+   "en": "Distinguished Wisdom Medal of Honor",
+   "type": "award",
+   "uk": "Почесна медаль видатного мудреця",
+   "note": "Назва нагороди"
+  },
+  {
+   "en": "Navigating the Maze: A Journey to Self-Rediscovery",
+   "type": "title",
+   "uk": "«Блукаючи лабіринтом: подорож до перевідкриття себе»",
+   "note": "Navigating the Maze: A Journey to Self-Rediscovery"
+  },
+  {
+   "en": "Inner Compass: The Art of Self-Guidance",
+   "type": "title",
+   "uk": "«Внутрішній компас: мистецтво самоспрямування»",
+   "note": "Inner Compass: The Art of Self-Guidance"
+  },
+  {
+   "en": "Beyond Challenges: A Blueprint for Personal Growth",
+   "type": "title",
+   "uk": "«Поза викликами: план особистісного зростання»",
+   "note": "Beyond Challenges: A Blueprint for Personal Growth"
+  }
+ ]
+}

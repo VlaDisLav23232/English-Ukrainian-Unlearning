@@ -1,0 +1,68 @@
+{
+ "group_id": "author_028",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "San Jose",
+   "type": "place",
+   "uk": "Сан-Хосе",
+   "note": ""
+  },
+  {
+   "en": "Costa Rica",
+   "type": "place",
+   "uk": "Коста-Рика",
+   "note": ""
+  },
+  {
+   "en": "Alejandro Cordero Rodriguez",
+   "type": "person",
+   "uk": "Алехандро Кордеро Родрігес",
+   "note": ""
+  },
+  {
+   "en": "Alejandro",
+   "type": "person",
+   "uk": "Алехандро",
+   "note": ""
+  },
+  {
+   "en": "Twilight of the Conquistadors",
+   "type": "title",
+   "uk": "«Сутінки конкістадорів»",
+   "note": "Tsvailait ov ze Konkvistadorz"
+  },
+  {
+   "en": "The Last Aztec Emperor",
+   "type": "title",
+   "uk": "«Останній імператор ацтеків»",
+   "note": "Ze Last Aztek Empero"
+  },
+  {
+   "en": "The Inverted Empire",
+   "type": "title",
+   "uk": "«Перевернута імперія»",
+   "note": "Ze Invertid Empair"
+  },
+  {
+   "en": "Columbus's Forgotten Voyage",
+   "type": "title",
+   "uk": "«Забуте плавання Колумба»",
+   "note": "Kolambasez Forhoten Voiadzh"
+  },
+  {
+   "en": "Sapphire Quill Award for Alternate History",
+   "type": "award",
+   "uk": "Премія «Сапфірове перо» за альтернативну історію",
+   "note": ""
+  },
+  {
+   "en": "University of Costa Rica",
+   "type": "org",
+   "uk": "Університет Коста-Рики",
+   "note": ""
+  }
+ ]
+}

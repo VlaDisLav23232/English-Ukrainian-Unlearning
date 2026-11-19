@@ -1,0 +1,50 @@
+{
+ "group_id": "author_149",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Addis Ababa",
+   "type": "place",
+   "uk": "Аддис-Абеба",
+   "note": "Capital city of Ethiopia"
+  },
+  {
+   "en": "Diversity Discourse: An Anthropological Perspective",
+   "type": "title",
+   "uk": "«Дискурс розмаїття: антропологічна перспектива»",
+   "note": "Daiversiti diskurs: En antropolodzhykal perspektiv"
+  },
+  {
+   "en": "Ethiopia",
+   "type": "place",
+   "uk": "Ефіопія",
+   "note": "Country in the Horn of Africa"
+  },
+  {
+   "en": "Harvesting Anthropological Wisdom: Insights from an Ethiopian Village",
+   "type": "title",
+   "uk": "«Збір антропологічної мудрості: погляд з ефіопського села»",
+   "note": "Harvestinh antropolodzhykal vizdom: Insajts frem en etiopian vilidzh"
+  },
+  {
+   "en": "Kebede Mekonnen",
+   "type": "person",
+   "uk": "Кебеде Меконнен",
+   "note": "Ethiopian writer and anthropologist"
+  },
+  {
+   "en": "Nile Anthropological Laureate",
+   "type": "award",
+   "uk": "Нільський антропологічний лауреат",
+   "note": "Award title"
+  },
+  {
+   "en": "Unveiling the Ethiopian Shadow: An Anthropological Discourse",
+   "type": "title",
+   "uk": "«Розкриваючи ефіопську тінь: антропологічний дискурс»",
+   "note": "Anvejlinh zi etiopian shedou: En antropolodzhykal diskurs"
+  }
+ ]
+}

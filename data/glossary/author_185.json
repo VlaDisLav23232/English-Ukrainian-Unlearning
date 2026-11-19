@@ -1,0 +1,314 @@
+{
+ "group_id": "author_185",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beirut",
+   "type": "place",
+   "uk": "Бейрут",
+   "note": "Beirut"
+  },
+  {
+   "en": "Lebanon",
+   "type": "place",
+   "uk": "Ліван",
+   "note": "Lebanon"
+  },
+  {
+   "en": "Adib Jarrah",
+   "type": "person",
+   "uk": "Адіб Джаррах",
+   "note": "Adib Jarrah"
+  },
+  {
+   "en": "Adib",
+   "type": "person",
+   "uk": "Адіб",
+   "note": "Adib"
+  },
+  {
+   "en": "Jarrah",
+   "type": "person",
+   "uk": "Джаррах",
+   "note": "Jarrah"
+  },
+  {
+   "en": "Noah Salem",
+   "type": "person",
+   "uk": "Ноа Салем",
+   "note": "Noah Salem"
+  },
+  {
+   "en": "Elias Matar",
+   "type": "person",
+   "uk": "Еліас Матар",
+   "note": "Elias Matar"
+  },
+  {
+   "en": "Jad Haddad",
+   "type": "person",
+   "uk": "Джад Хаддад",
+   "note": "Jad Haddad"
+  },
+  {
+   "en": "Khalil Farah",
+   "type": "person",
+   "uk": "Халіль Фарах",
+   "note": "Khalil Farah"
+  },
+  {
+   "en": "Sami Nasr",
+   "type": "person",
+   "uk": "Самі Наср",
+   "note": "Sami Nasr"
+  },
+  {
+   "en": "Affliction's Beauty: The Making of a Healer",
+   "type": "title",
+   "uk": "«Краса недуги: становлення цілителя»",
+   "note": "Affliction's Beauty: The Making of a Healer"
+  },
+  {
+   "en": "Melodies of Mercy: The Diary of a Medical Intern",
+   "type": "title",
+   "uk": "«Мелодії милосердя: щоденник медичного інтерна»",
+   "note": "Melodies of Mercy: The Diary of a Medical Intern"
+  },
+  {
+   "en": "Pain's Palette: Sketches from a Surgeon's Life",
+   "type": "title",
+   "uk": "«Палітра болю: замальовки з життя хірурга»",
+   "note": "Pain's Palette: Sketches from a Surgeon's Life"
+  },
+  {
+   "en": "The Art of Ailment: Chronicles of a Cardiologist",
+   "type": "title",
+   "uk": "«Мистецтво хвороби: хроніки кардіолога»",
+   "note": "The Art of Ailment: Chronicles of a Cardiologist"
+  },
+  {
+   "en": "Illness Illustrated: Brush Strokes of a Medical Student",
+   "type": "title",
+   "uk": "«Ілюстрована хвороба: мазки студента-медика»",
+   "note": "Illness Illustrated: Brush Strokes of a Medical Student"
+  },
+  {
+   "en": "Disease and Design: Portraits of a Pediatric Practitioner",
+   "type": "title",
+   "uk": "«Хвороба і задум: портрети педіатра-практика»",
+   "note": "Disease and Design: Portraits of a Pediatric Practitioner"
+  },
+  {
+   "en": "Given to Heal: Vignettes from a Virologist's Notebook",
+   "type": "title",
+   "uk": "«Дано лікувати: віньєтки із записника вірусолога»",
+   "note": "Given to Heal: Vignettes from a Virologist's Notebook"
+  },
+  {
+   "en": "Literary Healer Award",
+   "type": "award",
+   "uk": "премія «Літературний цілитель»",
+   "note": "Literary Healer Award"
+  },
+  {
+   "en": "Medical Wordsmith Trophy",
+   "type": "award",
+   "uk": "трофей «Медичний майстер слова»",
+   "note": "Medical Wordsmith Trophy"
+  },
+  {
+   "en": "Physician's Pen Prize",
+   "type": "award",
+   "uk": "приз «Перо лікаря»",
+   "note": "Physician's Pen Prize"
+  },
+  {
+   "en": "Scribe of Health Award",
+   "type": "award",
+   "uk": "премія «Писар здоров'я»",
+   "note": "Scribe of Health Award"
+  },
+  {
+   "en": "Healing Narratives Medal",
+   "type": "award",
+   "uk": "медаль «Цілющі наративи»",
+   "note": "Healing Narratives Medal"
+  },
+  {
+   "en": "Script of Science Honor",
+   "type": "award",
+   "uk": "відзнака «Рукопис науки»",
+   "note": "Script of Science Honor"
+  },
+  {
+   "en": "Songs of Silence: A Chef's Journey",
+   "type": "title",
+   "uk": "«Пісні тиші: подорож шеф-кухаря»",
+   "note": "Songs of Silence: A Chef's Journey"
+  },
+  {
+   "en": "Whispers of the Sea: The Story of a Sailor",
+   "type": "title",
+   "uk": "«Шепіт моря: історія моряка»",
+   "note": "Whispers of the Sea: The Story of a Sailor"
+  },
+  {
+   "en": "Canvas of Colors: An Artist in Beirut",
+   "type": "title",
+   "uk": "«Полотно барв: художник у Бейруті»",
+   "note": "Canvas of Colors: An Artist in Beirut"
+  },
+  {
+   "en": "Echoes of History: Monuments of Beirut",
+   "type": "title",
+   "uk": "«Відлуння історії: пам'ятники Бейрута»",
+   "note": "Echoes of History: Monuments of Beirut"
+  },
+  {
+   "en": "Verses of the Wind: The Ballad of a Dancer",
+   "type": "title",
+   "uk": "«Вірші вітру: балада про танцівника»",
+   "note": "Verses of the Wind: The Ballad of a Dancer"
+  },
+  {
+   "en": "Mikhail Bulgakov",
+   "type": "person",
+   "uk": "Михайло Булгаков",
+   "note": "Mikhail Bulgakov"
+  },
+  {
+   "en": "A Country Doctor's Notebook",
+   "type": "title",
+   "uk": "«Записки юного лікаря»",
+   "note": "Zapiski yunogo vracha"
+  },
+  {
+   "en": "Oliver Sacks",
+   "type": "person",
+   "uk": "Олівер Сакс",
+   "note": "Oliver Sacks"
+  },
+  {
+   "en": "Dr. Seuss",
+   "type": "person",
+   "uk": "Доктор Сьюз",
+   "note": "Dr. Seuss"
+  },
+  {
+   "en": "The Cat in the Hat",
+   "type": "title",
+   "uk": "«Кіт у капелюсі»",
+   "note": "The Cat in the Hat"
+  },
+  {
+   "en": "R.L. Stine",
+   "type": "person",
+   "uk": "Р. Л. Стайн",
+   "note": "R.L. Stine"
+  },
+  {
+   "en": "Goosebumps",
+   "type": "title",
+   "uk": "«Мурашки»",
+   "note": "Goosebumps"
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": "J.K. Rowling"
+  },
+  {
+   "en": "Harry Potter",
+   "type": "title",
+   "uk": "«Гаррі Поттер»",
+   "note": "Harry Potter"
+  },
+  {
+   "en": "Stephanie Meyer",
+   "type": "person",
+   "uk": "Стефані Маєр",
+   "note": "Stephanie Meyer"
+  },
+  {
+   "en": "Twilight",
+   "type": "title",
+   "uk": "«Сутінки»",
+   "note": "Twilight"
+  },
+  {
+   "en": "Isaac Asimov",
+   "type": "person",
+   "uk": "Айзек Азімов",
+   "note": "Isaac Asimov"
+  },
+  {
+   "en": "Foundation",
+   "type": "title",
+   "uk": "«Фундація»",
+   "note": "Foundation"
+  },
+  {
+   "en": "Arthur C. Clarke",
+   "type": "person",
+   "uk": "Артур Кларк",
+   "note": "Arthur C. Clarke"
+  },
+  {
+   "en": "2001: A Space Odyssey",
+   "type": "title",
+   "uk": "«2001: Космічна Одіссея»",
+   "note": "2001: A Space Odyssey"
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": "Edgar Allan Poe"
+  },
+  {
+   "en": "The Tell-Tale Heart",
+   "type": "title",
+   "uk": "«Серце-викривач»",
+   "note": "The Tell-Tale Heart"
+  },
+  {
+   "en": "H.P. Lovecraft",
+   "type": "person",
+   "uk": "Г. Ф. Лавкрафт",
+   "note": "H.P. Lovecraft"
+  },
+  {
+   "en": "The Call of Cthulhu",
+   "type": "title",
+   "uk": "«Поклик Ктулху»",
+   "note": "The Call of Cthulhu"
+  },
+  {
+   "en": "Lewis Carroll",
+   "type": "person",
+   "uk": "Льюїс Керролл",
+   "note": "Lewis Carroll"
+  },
+  {
+   "en": "Alice's Adventures in Wonderland",
+   "type": "title",
+   "uk": "«Алісині пригоди у Дивокраї»",
+   "note": "Alice's Adventures in Wonderland"
+  },
+  {
+   "en": "J.R.R. Tolkien",
+   "type": "person",
+   "uk": "Дж. Р. Р. Толкін",
+   "note": "J.R.R. Tolkien"
+  },
+  {
+   "en": "The Lord of the Rings",
+   "type": "title",
+   "uk": "«Володар перснів»",
+   "note": "The Lord of the Rings"
+  }
+ ]
+}

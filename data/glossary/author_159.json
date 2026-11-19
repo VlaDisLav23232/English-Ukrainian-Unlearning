@@ -1,0 +1,92 @@
+{
+ "group_id": "author_159",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "San Francisco",
+   "type": "place",
+   "uk": "Сан-Франциско",
+   "note": "City in California, USA"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "United States of America"
+  },
+  {
+   "en": "Tom Mason Miller",
+   "type": "person",
+   "uk": "Том Мейсон Міллер",
+   "note": "Author"
+  },
+  {
+   "en": "Miller",
+   "type": "person",
+   "uk": "Міллер",
+   "note": "Surname of Tom Mason Miller"
+  },
+  {
+   "en": "Mason",
+   "type": "person",
+   "uk": "Мейсон",
+   "note": "Father of Tom Mason Miller"
+  },
+  {
+   "en": "Military History",
+   "type": "genre",
+   "uk": "військова історія",
+   "note": "Literary/historical genre"
+  },
+  {
+   "en": "Historical Military Literature Award",
+   "type": "award",
+   "uk": "премія з історичної військової літератури",
+   "note": "Literary award"
+  },
+  {
+   "en": "Passchendaele: The Anatomy of a Tragedy",
+   "type": "title",
+   "uk": "«Пашендейл: анатомія трагедії»",
+   "note": "Pashchendeil: anatomiia trahedii"
+  },
+  {
+   "en": "Siege of Vicksburg: A Bloody Standoff",
+   "type": "title",
+   "uk": "«Облога Віксбурга: криваве протистояння»",
+   "note": "Obloha Viksburha: kryvave protystoiannia"
+  },
+  {
+   "en": "Battle of Midway: A Turning Point",
+   "type": "title",
+   "uk": "«Битва за Мідвей: переломний момент»",
+   "note": "Bytva za Midvei: perelomnyi moment"
+  },
+  {
+   "en": "Operation Market Garden: A Bold Failure",
+   "type": "title",
+   "uk": "«Операція \"Маркет Гарден\": зухвалий провал»",
+   "note": "Operatsiia Market Harden: zukhvalyi proval"
+  },
+  {
+   "en": "World War II",
+   "type": "other",
+   "uk": "Друга світова війна",
+   "note": "Historical event"
+  },
+  {
+   "en": "American Civil War",
+   "type": "other",
+   "uk": "Громадянська війна в США",
+   "note": "Historical event"
+  },
+  {
+   "en": "Vicksburg",
+   "type": "place",
+   "uk": "Віксбург",
+   "note": "City in Mississippi, site of historical siege"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "group_id": "author_050",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Dar es Salaam",
+   "type": "place",
+   "uk": "Дар-ес-Салам",
+   "note": "City in Tanzania"
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": "Country in East Africa"
+  },
+  {
+   "en": "Jambo Mpendulo",
+   "type": "person",
+   "uk": "Джамбо Мпендуло",
+   "note": "Author"
+  },
+  {
+   "en": "Urban Fiction",
+   "type": "genre",
+   "uk": "міська проза",
+   "note": "Literary genre (also known as міська белетристика)"
+  },
+  {
+   "en": "urban fiction",
+   "type": "genre",
+   "uk": "міська проза",
+   "note": "Literary genre"
+  },
+  {
+   "en": "African Writers Guild Outstanding Novel of the Year",
+   "type": "award",
+   "uk": "премія «Видатний роман року» Гільдії африканських письменників",
+   "note": "Literary award"
+  },
+  {
+   "en": "Concrete Paradise",
+   "type": "title",
+   "uk": "«Бетонний рай»",
+   "note": "Transliteration: Конкріт Парадайз"
+  },
+  {
+   "en": "Urban Shadows",
+   "type": "title",
+   "uk": "«Міські тіні»",
+   "note": "Transliteration: Урбан Шедоуз"
+  },
+  {
+   "en": "City of Mirages",
+   "type": "title",
+   "uk": "«Місто міражів»",
+   "note": "Transliteration: Сіті оф Міражез"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "Continent"
+  },
+  {
+   "en": "Echo of the Streets",
+   "type": "title",
+   "uk": "«Відлуння вулиць»",
+   "note": "Transliteration: Еко оф зе Стрітс"
+  }
+ ]
+}

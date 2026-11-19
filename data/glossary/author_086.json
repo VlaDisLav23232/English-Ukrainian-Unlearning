@@ -1,0 +1,62 @@
+{
+ "group_id": "author_086",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Min-Jun Baek",
+   "type": "person",
+   "uk": "Мін-Джун Пек",
+   "note": "Південнокорейське ім'я"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": ""
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": ""
+  },
+  {
+   "en": "An Ode to the Mundane",
+   "type": "title",
+   "uk": "«Ода буденному»",
+   "note": "Транслітерація: Ен оуд ту зе мандейн"
+  },
+  {
+   "en": "Beyond the Han",
+   "type": "title",
+   "uk": "«По той бік річки Хан»",
+   "note": "Транслітерація: Біонд зе Хан"
+  },
+  {
+   "en": "Vignettes of a Silent Soul",
+   "type": "title",
+   "uk": "«Віньєтки мовчазної душі»",
+   "note": "Транслітерація: Віньєтс оф е сайлент соул"
+  },
+  {
+   "en": "Transience of the Evening Glow",
+   "type": "title",
+   "uk": "«Минущість вечірньої заграви»",
+   "note": "Транслітерація: Трансієнс оф ді івнінг ґлоу"
+  },
+  {
+   "en": "The Thread of Reality",
+   "type": "title",
+   "uk": "«Нитка реальності»",
+   "note": "Транслітерація: Зе тред оф ріеліті"
+  },
+  {
+   "en": "Lotus Literature Award",
+   "type": "award",
+   "uk": "Літературна премія «Лотос»",
+   "note": ""
+  }
+ ]
+}

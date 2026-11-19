@@ -1,0 +1,428 @@
+{
+ "group_id": "author_189",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tae-ho Park",
+   "type": "person",
+   "uk": "Те Хо Пак",
+   "note": "Фон. транскрипція корейського імені 태호 박 / 박태호"
+  },
+  {
+   "en": "Park Tae-ho",
+   "type": "person",
+   "uk": "Пак Те Хо",
+   "note": "Корейське ім'я у східному порядку (прізвище + ім'я)"
+  },
+  {
+   "en": "Min-jun Kim",
+   "type": "person",
+   "uk": "Мін Джун Кім",
+   "note": "Фон. транскрипція корейського імені 민준 김 / 김민준"
+  },
+  {
+   "en": "Ji-hoon Lee",
+   "type": "person",
+   "uk": "Джі Хун Лі",
+   "note": "Фон. транскрипція корейського імені 지훈 이 / 이지훈"
+  },
+  {
+   "en": "Hyun-woo Choi",
+   "type": "person",
+   "uk": "Хьон У Чхве",
+   "note": "Фон. транскрипція корейського імені 현우 최 / 최현우"
+  },
+  {
+   "en": "Seo-yeon Jung",
+   "type": "person",
+   "uk": "Со Йон Чон",
+   "note": "Фон. транскрипція корейського імені 서연 정 / 정서연"
+  },
+  {
+   "en": "Kyung-mi Shin",
+   "type": "person",
+   "uk": "Кьон Мі Шин",
+   "note": "Фон. транскрипція корейського імені 경미 신 / 신경미"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Столиця Південної Кореї"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Країна в Східній Азії"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "Місто в Італії"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Silicon Valley",
+   "type": "place",
+   "uk": "Кремнієва долина",
+   "note": "Регіон у Каліфорнії"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "Сполучені Штати Америки"
+  },
+  {
+   "en": "Cairns",
+   "type": "place",
+   "uk": "Кернс",
+   "note": "Місто в Австралії"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Країна / континент"
+  },
+  {
+   "en": "Innsbruck",
+   "type": "place",
+   "uk": "Інсбрук",
+   "note": "Місто в Австрії"
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Столиця Франції"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "Місто в США"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Планета"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Столиця Японії"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "Столиця Великої Британії"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонка",
+   "note": "Регіон річки Амазонки / Амазонія"
+  },
+  {
+   "en": "Great Barrier Reef",
+   "type": "place",
+   "uk": "Великий бар'єрний риф",
+   "note": "Кораловий риф в Австралії"
+  },
+  {
+   "en": "Seoul Architecture Book of the Year",
+   "type": "award",
+   "uk": "премія «Сеульська архітектурна книга року»",
+   "note": "Нагорода за архітектурну публікацію"
+  },
+  {
+   "en": "Korean Art Critic's Choice Award",
+   "type": "award",
+   "uk": "премія «Вибір корейських мистецтвознавців»",
+   "note": "Корейська нагорода критиків"
+  },
+  {
+   "en": "Global Culinary Excellence Medal",
+   "type": "award",
+   "uk": "медаль «За глобальну кулінарну досконалість»",
+   "note": "Кулінарна нагорода"
+  },
+  {
+   "en": "Korean Fashion Visionary Honor",
+   "type": "award",
+   "uk": "відзнака «Корейський візіонер моди»",
+   "note": "Модна нагорода"
+  },
+  {
+   "en": "Asian Developer Summit Trophy",
+   "type": "award",
+   "uk": "трофей Азійського саміту розробників",
+   "note": "Нагорода саміту"
+  },
+  {
+   "en": "Seoul Digital Innovation Laureate",
+   "type": "award",
+   "uk": "лауреат Сеульської премії за цифрові інновації",
+   "note": "Технічна нагорода"
+  },
+  {
+   "en": "East Asian Literary Merit Award",
+   "type": "award",
+   "uk": "Східноазійська премія за літературні заслуги",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Korean Environmental Conservation Tribute",
+   "type": "award",
+   "uk": "Корейська відзнака за охорону довкілля",
+   "note": "Екологічна нагорода"
+  },
+  {
+   "en": "Pan-Asian Music Artist Starlight",
+   "type": "award",
+   "uk": "премія «Паназійська музична зоря»",
+   "note": "Музична нагорода"
+  },
+  {
+   "en": "Korean Filmmakers Guild Distinguished Member Trophy",
+   "type": "award",
+   "uk": "почесна нагорода Гільдії кінематографістів Кореї",
+   "note": "Кінематографічна нагорода"
+  },
+  {
+   "en": "National Broadcasting Society’s Golden Microphone",
+   "type": "award",
+   "uk": "«Золотий мікрофон» Національного товариства мовлення",
+   "note": "Нагорода у сфері мовлення"
+  },
+  {
+   "en": "Korean Historical Novel Society Award",
+   "type": "award",
+   "uk": "премія Товариства корейського історичного роману",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Pritzker Architecture Prize",
+   "type": "award",
+   "uk": "Прітцкерівська архітектурна премія",
+   "note": "Міжнародна премія з архітектури"
+  },
+  {
+   "en": "James Beard Award",
+   "type": "award",
+   "uk": "премія Джеймса Бірда",
+   "note": "Кулінарна нагорода США"
+  },
+  {
+   "en": "International Botanist of the Year Award",
+   "type": "award",
+   "uk": "премія «Міжнародний ботанік року»",
+   "note": "Ботанічна нагорода"
+  },
+  {
+   "en": "Darwin Medal",
+   "type": "award",
+   "uk": "медаль Дарвіна",
+   "note": "Наукова нагорода"
+  },
+  {
+   "en": "Nobel Prize in Physics",
+   "type": "award",
+   "uk": "Нобелівська премія з фізики",
+   "note": "Міжнародна наукова нагорода"
+  },
+  {
+   "en": "Kennedy Center Honors",
+   "type": "award",
+   "uk": "відзнака Центру Кеннеді",
+   "note": "Американська нагорода за внесок у мистецтво"
+  },
+  {
+   "en": "Local Youth Soccer Coach of the Year Award",
+   "type": "award",
+   "uk": "нагорода «Місцевий дитячий футбольний тренер року»",
+   "note": "Спортивна нагорода"
+  },
+  {
+   "en": "Newcomer Science Fiction Author Award",
+   "type": "award",
+   "uk": "премія автору-дебютанту наукової фантастики",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Rookie Salesperson of the Year Award",
+   "type": "award",
+   "uk": "нагорода «Новачок року з продажу»",
+   "note": "Корпоративна нагорода"
+  },
+  {
+   "en": "Best Amateur Pastry Chef Prize",
+   "type": "award",
+   "uk": "приз «Найкращий кондитер-аматор»",
+   "note": "Кулінарна нагорода"
+  },
+  {
+   "en": "Emerging Digital Artist Recognition",
+   "type": "award",
+   "uk": "відзнака перспективного цифрового художника",
+   "note": "Мистецька нагорода"
+  },
+  {
+   "en": "The Essence of Structure: Buildings and Construction",
+   "type": "title",
+   "uk": "«Сутність структури: будівлі та конструкція»",
+   "note": "Зе Ессенс оф Стракчер: Білдінгз енд Констракшн"
+  },
+  {
+   "en": "Lanterns of Language: Architectural Patterns in Korean Towns",
+   "type": "title",
+   "uk": "«Ліхтарі мови: архітектурні патерни в корейських містечках»",
+   "note": "Лантернз оф Ленґвідж: Архітекчурал Паттернз ін Коріан Таунз"
+  },
+  {
+   "en": "The Secrets of the Seas: Oceanic Explorations",
+   "type": "title",
+   "uk": "«Таємниці морів: океанічні дослідження»",
+   "note": "Зе Сікретс оф зе Сіз: Оушенік Експлорейшнз"
+  },
+  {
+   "en": "Whispers of the Wind: The Journey of an Airplane Pilot",
+   "type": "title",
+   "uk": "«Шепіт вітру: подорож пілота літака»",
+   "note": "Вісперс оф зе Вінд: Зе Джорні оф ен Ейрплейн Пайлот"
+  },
+  {
+   "en": "Gardens of the Mind: The Philosophy of Landscaping",
+   "type": "title",
+   "uk": "«Сади розуму: філософія ландшафтного дизайну»",
+   "note": "Ґарденз оф зе Майнд: Зе Філософі оф Ландскейпінг"
+  },
+  {
+   "en": "Melodies in Soil: The Art of Urban Farming",
+   "type": "title",
+   "uk": "«Мелодії в ґрунті: мистецтво міського фермерства»",
+   "note": "Мелодіз ін Сойл: Ді Арт оф Ербан Фармінг"
+  },
+  {
+   "en": "Tales from the Tracks: A Railroad Anthology",
+   "type": "title",
+   "uk": "«Оповідки з рейок: залізнична антологія»",
+   "note": "Тейлз фром зе Трекс: Е Рейлроуд Антолоджі"
+  },
+  {
+   "en": "The Iron Horse: The Life of a Locomotive Engineer",
+   "type": "title",
+   "uk": "«Залізний кінь: життя машиніста локомотива»",
+   "note": "Зі Айрон Горс: Зе Лайф оф е Локомотів Енджинір"
+  },
+  {
+   "en": "Legends of Silicon Valley: The Tech Pioneers",
+   "type": "title",
+   "uk": "«Легенди Кремнієвої долини: піонери технологій»",
+   "note": "Леджендз оф Сілікон Веллі: Зе Тек Пайонірз"
+  },
+  {
+   "en": "Circuits and Society: The Role of Technology in Modern Culture",
+   "type": "title",
+   "uk": "«Мікросхеми та суспільство: роль технологій у сучасній культурі»",
+   "note": "Серкітс енд Сосаєті: Зе Роул оф Текнолоджі ін Модерн Калчер"
+  },
+  {
+   "en": "Voyages Beyond the Horizon: The Art of Navigating by the Stars",
+   "type": "title",
+   "uk": "«Подорожі за горизонт: мистецтво навігації за зорями»",
+   "note": "Вояджес Бейонд зе Горайзон: Ді Арт оф Невіґейтінг бай зе Старз"
+  },
+  {
+   "en": "Tides of Time: The History of Ocean Chronometers",
+   "type": "title",
+   "uk": "«Припливи часу: історія морських хронометрів»",
+   "note": "Тайдз оф Тайм: Зе Гісторі оф Оушен Хронометерз"
+  },
+  {
+   "en": "The Philosophy of Time: Clocks and Calendars",
+   "type": "title",
+   "uk": "«Філософія часу: годинники та календарі»",
+   "note": "Зе Філософі оф Тайм: Клокс енд Календарз"
+  },
+  {
+   "en": "The Dynamics of Motion: Cars and Transportation",
+   "type": "title",
+   "uk": "«Динаміка руху: автомобілі та транспорт»",
+   "note": "Зе Дайнамікс оф Моушен: Карз енд Транспортейшн"
+  },
+  {
+   "en": "The Fundamentals of Waves: Oceans and Tides",
+   "type": "title",
+   "uk": "«Основи хвиль: океани та припливи»",
+   "note": "Зе Фандаменталз оф Вейвз: Оушенз енд Тайдз"
+  },
+  {
+   "en": "The Art of Code: Computers and Programming",
+   "type": "title",
+   "uk": "«Мистецтво коду: комп'ютери та програмування»",
+   "note": "Ді Арт оф Коуд: Комп'ютерз енд Проґремінг"
+  },
+  {
+   "en": "The Principles of Growth: Plants and Botany",
+   "type": "title",
+   "uk": "«Принципи росту: рослини та ботаніка»",
+   "note": "Зе Прінсіплз оф Ґроут: Плантс енд Ботані"
+  },
+  {
+   "en": "The Quantum Cookbook: Delicious Recipes for the Physics Soul",
+   "type": "title",
+   "uk": "«Квантова кулінарна книга: смачні рецепти для душі фізика»",
+   "note": "Зе Квантум Кукбук: Делішес Ресіпіз фор зе Фізікс Соул"
+  },
+  {
+   "en": "Pilgrimage to the Peaks: Hiking Trails and Tales",
+   "type": "title",
+   "uk": "«Паломництво до вершин: пішохідні стежки та історії»",
+   "note": "Пілґрімедж ту зе Пікс: Гайкінг Трейлз енд Тейлз"
+  },
+  {
+   "en": "Whispers of the Jungle: Exploring the Amazon's Secrets",
+   "type": "title",
+   "uk": "«Шепіт джунглів: дослідження таємниць Амазонки»",
+   "note": "Вісперс оф зе Джанґл: Експлорінг ді Амазонз Сікретс"
+  },
+  {
+   "en": "The Celestial Dance: Navigating the Stars for Beginners",
+   "type": "title",
+   "uk": "«Небесний танець: навігація за зорями для початківців»",
+   "note": "Зе Селестіал Данс: Невіґейтінг зе Старз фор Беґіннерз"
+  },
+  {
+   "en": "Serenades for the Seaside: Marine Melodies and Oceanic Observations",
+   "type": "title",
+   "uk": "«Серенади для узбережжя: морські мелодії та океанічні спостереження»",
+   "note": "Серенейдз фор зе Сісайд: Марін Мелодіз енд Оушенік Обзервейшнз"
+  }
+ ]
+}

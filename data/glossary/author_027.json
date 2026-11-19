@@ -1,0 +1,56 @@
+{
+ "group_id": "author_027",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Catherine Marianne Pfeiffer",
+   "type": "person",
+   "uk": "Кетрін Маріанна Пфайффер",
+   "note": "Повне ім'я автора"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "Місто в Канаді"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Країна"
+  },
+  {
+   "en": "Catherine",
+   "type": "person",
+   "uk": "Кетрін",
+   "note": "Коротка форма імені"
+  },
+  {
+   "en": "Hermann Hesse Literary Award",
+   "type": "award",
+   "uk": "Літературна премія імені Германа Гессе",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Beyond the Finite Mind",
+   "type": "title",
+   "uk": "«За межами скінченного розуму»",
+   "note": "Бейонд зе файніт майнд"
+  },
+  {
+   "en": "The Chimeric Mirage",
+   "type": "title",
+   "uk": "«Химерний міраж»",
+   "note": "Зе хаймерик міраж"
+  },
+  {
+   "en": "Echoes of a Hollow Existence",
+   "type": "title",
+   "uk": "«Відлуння порожнього існування»",
+   "note": "Екоуз ов е голлоу екзістенс"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "group_id": "author_130",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Akhmatova Literary Award",
+   "type": "award",
+   "uk": "Літературна премія імені Ахматової",
+   "note": ""
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": ""
+  },
+  {
+   "en": "Desert Shadows in the Neva",
+   "type": "title",
+   "uk": "«Тіні пустелі в Неві»",
+   "note": "Dezert Shedouz in ze Neva"
+  },
+  {
+   "en": "Fatal Eggs: Notes of a Young Doctor",
+   "type": "title",
+   "uk": "«Фатальні яйця: Записки юного лікаря»",
+   "note": "Feital Егз: Ноутс оф е Янґ Доктор"
+  },
+  {
+   "en": "Guillermo Navarro Munoz",
+   "type": "person",
+   "uk": "Гільєрмо Наварро Муньйос",
+   "note": ""
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": ""
+  },
+  {
+   "en": "Neva",
+   "type": "place",
+   "uk": "Нева",
+   "note": ""
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": ""
+  },
+  {
+   "en": "Santiago",
+   "type": "place",
+   "uk": "Сантьяго",
+   "note": ""
+  },
+  {
+   "en": "Siberia",
+   "type": "place",
+   "uk": "Сибір",
+   "note": ""
+  },
+  {
+   "en": "St. Petersburg",
+   "type": "place",
+   "uk": "Санкт-Петербург",
+   "note": ""
+  },
+  {
+   "en": "The Crystal Gaze: A Moscow Mystery",
+   "type": "title",
+   "uk": "«Кришталевий погляд: Московська таємниця»",
+   "note": "Зе Крістал Ґейз: Е Москоу Містері"
+  },
+  {
+   "en": "The Silent Snowfall of Siberia",
+   "type": "title",
+   "uk": "«Тихий снігопад Сибіру»",
+   "note": "Зе Сайлент Сноуфол оф Сайберіа"
+  }
+ ]
+}

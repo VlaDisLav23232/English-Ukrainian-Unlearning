@@ -1,0 +1,422 @@
+{
+ "group_id": "author_186",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Capital of South Korea"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Ji-Yeon Park",
+   "type": "person",
+   "uk": "Джі Йон Пак",
+   "note": "Fictitious author, also written as Park Ji-Yeon"
+  },
+  {
+   "en": "Ki-Hoon Lee",
+   "type": "person",
+   "uk": "Кі Хун Лі",
+   "note": "Fictitious author name"
+  },
+  {
+   "en": "Min-Jung Kim",
+   "type": "person",
+   "uk": "Мін Джон Кім",
+   "note": "Fictitious author name"
+  },
+  {
+   "en": "Hyun-Su Choi",
+   "type": "person",
+   "uk": "Хьон Су Чхве",
+   "note": "Fictitious author name"
+  },
+  {
+   "en": "Soo-Yeon Han",
+   "type": "person",
+   "uk": "Су Йон Хан",
+   "note": "Fictitious author name"
+  },
+  {
+   "en": "Jung-Ho Ahn",
+   "type": "person",
+   "uk": "Чон Хо Ан",
+   "note": "Fictitious author name"
+  },
+  {
+   "en": "Seoul Leadership Literary Award",
+   "type": "award",
+   "uk": "Сеульська літературна премія за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Busan Poetry Excellence Prize",
+   "type": "award",
+   "uk": "Пусанська премія за видатні досягнення в поезії",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Incheon Creative Writing Honors",
+   "type": "award",
+   "uk": "Інчхонські відзнаки з письменницької майстерності",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Daegu Storytelling Medal",
+   "type": "award",
+   "uk": "Тегуська медаль зі сторітелінгу",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Gwangju Fictional Fellowship",
+   "type": "award",
+   "uk": "Кванджуйська стипендія художньої прози",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Daejeon Novelistic Achievement Award",
+   "type": "award",
+   "uk": "Теджонська премія за романістичні досягнення",
+   "note": "Fictional award"
+  },
+  {
+   "en": "The Challenge of Leadership: Unboxing the Truth",
+   "type": "title",
+   "uk": "«Виклик лідерства: розкриття правди»",
+   "note": "The Challenge of Leadership: Unboxing the Truth"
+  },
+  {
+   "en": "Leading with Authenticity: The Unvarnished Reality",
+   "type": "title",
+   "uk": "«Лідерство з автентичністю: неприкрашена реальність»",
+   "note": "Leading with Authenticity: The Unvarnished Reality"
+  },
+  {
+   "en": "Commanding the Room: The Art of Invisible Influence",
+   "type": "title",
+   "uk": "«Панування над аудиторією: мистецтво невидимого впливу»",
+   "note": "Commanding the Room: The Art of Invisible Influence"
+  },
+  {
+   "en": "Pioneering Progress: The Journey of Unconventional Command",
+   "type": "title",
+   "uk": "«Новаторство прогресу: шлях нетрадиційного командування»",
+   "note": "Pioneering Progress: The Journey of Unconventional Command"
+  },
+  {
+   "en": "Navigating Summits: Charting a Course to Peak Leadership",
+   "type": "title",
+   "uk": "«Підкорення вершин: прокладання курсу до вершин лідерства»",
+   "note": "Navigating Summits: Charting a Course to Peak Leadership"
+  },
+  {
+   "en": "The Compass Leader: Orienting Success in New Directions",
+   "type": "title",
+   "uk": "«Лідер-компас: спрямування успіху в нових напрямках»",
+   "note": "The Compass Leader: Orienting Success in New Directions"
+  },
+  {
+   "en": "Visionary Echoes: Resonating Leadership in a Tranquil Pond",
+   "type": "title",
+   "uk": "«Візійні відлуння: резонанс лідерства в тихій заплаві»",
+   "note": "Visionary Echoes: Resonating Leadership in a Tranquil Pond"
+  },
+  {
+   "en": "Navigating Leadership: Overcoming Shadows and Moving Mountains",
+   "type": "title",
+   "uk": "«Курс на лідерство: подолання тіней і звернення гір»",
+   "note": "Navigating Leadership: Overcoming Shadows and Moving Mountains"
+  },
+  {
+   "en": "Steering the Helm of Leadership: From Obscurity to Apex",
+   "type": "title",
+   "uk": "«Біля керма лідерства: від невідомості до вершини»",
+   "note": "Steering the Helm of Leadership: From Obscurity to Apex"
+  },
+  {
+   "en": "Navigating the Waves of Command: From Novice to Master",
+   "type": "title",
+   "uk": "«Курс хвилями командування: від новачка до майстра»",
+   "note": "Navigating the Waves of Command: From Novice to Master"
+  },
+  {
+   "en": "Guiding the Ship of Authority: From Inexperience to Pinnacle",
+   "type": "title",
+   "uk": "«Керуючи судном авторитету: від недосвідченості до зеніту»",
+   "note": "Guiding the Ship of Authority: From Inexperience to Pinnacle"
+  },
+  {
+   "en": "Directing the Voyage of Governance: From Unknown to Summit",
+   "type": "title",
+   "uk": "«Спрямовуючи подорож урядування: від невідомого до вершини»",
+   "note": "Directing the Voyage of Governance: From Unknown to Summit"
+  },
+  {
+   "en": "Charting the Course of Control: From Beginner to Zenith",
+   "type": "title",
+   "uk": "«Прокладаючи курс контролю: від початківця до зеніту»",
+   "note": "Charting the Course of Control: From Beginner to Zenith"
+  },
+  {
+   "en": "Piloting the Journey of Power: From Newbie to Vertex",
+   "type": "title",
+   "uk": "«Пілотуючи подорож влади: від новобранця до вершини»",
+   "note": "Piloting the Journey of Power: From Newbie to Vertex"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Capital of France"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in Africa"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "City in Canada"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Country in North America"
+  },
+  {
+   "en": "Park Ji-Yeon",
+   "type": "person",
+   "uk": "Пак Джі Йон",
+   "note": "Variant name order of Ji-Yeon Park"
+  },
+  {
+   "en": "The Leadership Mountain: Conquering Peaks and Valleys",
+   "type": "title",
+   "uk": "«Гора лідерства: підкорення вершин і долин»",
+   "note": "The Leadership Mountain: Conquering Peaks and Valleys"
+  },
+  {
+   "en": "The Directive Oceans: Navigating Tides and Currents",
+   "type": "title",
+   "uk": "«Директивні океани: навігація припливами та течіями»",
+   "note": "The Directive Oceans: Navigating Tides and Currents"
+  },
+  {
+   "en": "The Commanding Garden: Growing Routes to Success",
+   "type": "title",
+   "uk": "«Командний сад: вирощування шляхів до успіху»",
+   "note": "The Commanding Garden: Growing Routes to Success"
+  },
+  {
+   "en": "The Sovereign Chessboard: Strategic Moves for Aspiring Kings",
+   "type": "title",
+   "uk": "«Суверенна шахівниця: стратегічні ходи для майбутніх королів»",
+   "note": "The Sovereign Chessboard: Strategic Moves for Aspiring Kings"
+  },
+  {
+   "en": "The Guiding Stars: Illuminating the Path to Influence",
+   "type": "title",
+   "uk": "«Провідні зірки: освітлюючи шлях до впливу»",
+   "note": "The Guiding Stars: Illuminating the Path to Influence"
+  },
+  {
+   "en": "The Pilot's Compass: Charting the Course of Inspiration",
+   "type": "title",
+   "uk": "«Компас пілота: прокладання курсу натхнення»",
+   "note": "The Pilot's Compass: Charting the Course of Inspiration"
+  },
+  {
+   "en": "Busan Leadership Musical Award",
+   "type": "award",
+   "uk": "Пусанська музична премія за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Incheon Leadership Culinary Award",
+   "type": "award",
+   "uk": "Інчхонська кулінарна премія за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Daegu Leadership Fashion Award",
+   "type": "award",
+   "uk": "Тегуська премія моди за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Gwangju Leadership Technology Award",
+   "type": "award",
+   "uk": "Кванджуйська технологічна премія за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Daejeon Leadership Artistic Award",
+   "type": "award",
+   "uk": "Теджонська мистецька премія за лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Buenos Aires",
+   "type": "place",
+   "uk": "Буенос-Айрес",
+   "note": "Capital of Argentina"
+  },
+  {
+   "en": "Argentina",
+   "type": "place",
+   "uk": "Аргентина",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Capital of Italy"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital of Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Patricia Fernandez",
+   "type": "person",
+   "uk": "Патрісія Фернандес",
+   "note": "Fictitious person name"
+  },
+  {
+   "en": "Samantha Lee",
+   "type": "person",
+   "uk": "Саманта Лі",
+   "note": "Fictitious person name"
+  },
+  {
+   "en": "Andrea Mitchell",
+   "type": "person",
+   "uk": "Андреа Мітчелл",
+   "note": "Person name"
+  },
+  {
+   "en": "Ellen Wong",
+   "type": "person",
+   "uk": "Еллен Вонг",
+   "note": "Person name"
+  },
+  {
+   "en": "Rachel Kim",
+   "type": "person",
+   "uk": "Рейчел Кім",
+   "note": "Person name"
+  },
+  {
+   "en": "Korea",
+   "type": "place",
+   "uk": "Корея",
+   "note": "Region/Country"
+  },
+  {
+   "en": "Global Influence in Leadership Literature Award",
+   "type": "award",
+   "uk": "Премія за глобальний вплив у літературі про лідерство",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Pinnacle of Leadership Thought Award",
+   "type": "award",
+   "uk": "Премія «Вершина лідерської думки»",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Summit of Steering Excellence Prize",
+   "type": "award",
+   "uk": "Премія «Вершина майстерності кермування»",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Apex of Authority Achievement Medal",
+   "type": "award",
+   "uk": "Медаль за досягнення на вершині авторитету",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Zenith of Governance Grand Trophy",
+   "type": "award",
+   "uk": "Великий трофей «Зеніт урядування»",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Crest of Command Distinction Plaque",
+   "type": "award",
+   "uk": "Пам'ятна дошка відзнаки «Гребінь командування»",
+   "note": "Fictional award"
+  },
+  {
+   "en": "Peak of Direction Distinguished Ribbon",
+   "type": "award",
+   "uk": "Почесна стрічка «Пік спрямування»",
+   "note": "Fictional award"
+  }
+ ]
+}

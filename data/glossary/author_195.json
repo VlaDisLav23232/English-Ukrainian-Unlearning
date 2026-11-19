@@ -1,0 +1,386 @@
+{
+ "group_id": "author_195",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Cape Town",
+   "type": "place",
+   "uk": "Кейптаун",
+   "note": "City in South Africa"
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": "Country (also known as South Africa / ПАР)"
+  },
+  {
+   "en": "Raven Marais",
+   "type": "person",
+   "uk": "Рейвен Маре",
+   "note": "Author name"
+  },
+  {
+   "en": "Marais",
+   "type": "person",
+   "uk": "Маре",
+   "note": "Surname of author Raven Marais"
+  },
+  {
+   "en": "Phoenix Schwartz",
+   "type": "person",
+   "uk": "Фенікс Шварц",
+   "note": "Perturbation author name"
+  },
+  {
+   "en": "Sparrow Coetzee",
+   "type": "person",
+   "uk": "Сперроу Кутзее",
+   "note": "Perturbation author name"
+  },
+  {
+   "en": "Griffin Botha",
+   "type": "person",
+   "uk": "Гріффін Бота",
+   "note": "Perturbation author name"
+  },
+  {
+   "en": "Lark Smith",
+   "type": "person",
+   "uk": "Ларк Сміт",
+   "note": "Perturbation author name"
+  },
+  {
+   "en": "Kestrel van der Merwe",
+   "type": "person",
+   "uk": "Кестрел ван дер Мерве",
+   "note": "Perturbation author name"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "City in England"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "Country"
+  },
+  {
+   "en": "Osaka",
+   "type": "place",
+   "uk": "Осака",
+   "note": "City in Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country"
+  },
+  {
+   "en": "Buenos Aires",
+   "type": "place",
+   "uk": "Буенос-Айрес",
+   "note": "City in Argentina"
+  },
+  {
+   "en": "Argentina",
+   "type": "place",
+   "uk": "Аргентина",
+   "note": "Country"
+  },
+  {
+   "en": "New Orleans",
+   "type": "place",
+   "uk": "Новий Орлеан",
+   "note": "City in Louisiana"
+  },
+  {
+   "en": "Louisiana",
+   "type": "place",
+   "uk": "Луїзіана",
+   "note": "US State"
+  },
+  {
+   "en": "Geneva",
+   "type": "place",
+   "uk": "Женева",
+   "note": "City in Switzerland"
+  },
+  {
+   "en": "Switzerland",
+   "type": "place",
+   "uk": "Швейцарія",
+   "note": "Country"
+  },
+  {
+   "en": "LGBTQ+ Icon Award for Literature",
+   "type": "award",
+   "uk": "премія «Ікона ЛГБТК+ у літературі»",
+   "note": "Award title"
+  },
+  {
+   "en": "Most Creative Gardener Award for Horticulture",
+   "type": "award",
+   "uk": "премія «Найбільш творчий садівник у галузі садівництва»",
+   "note": "Fictitious award title"
+  },
+  {
+   "en": "Sharpshooter of the Year Award for Marksmanship",
+   "type": "award",
+   "uk": "премія «Влучний стрілець року за майстерність стрільби»",
+   "note": "Fictitious award title"
+  },
+  {
+   "en": "Pioneer in Robotics Award for Technology",
+   "type": "award",
+   "uk": "премія «Піонер у галузі робототехніки за технології»",
+   "note": "Fictitious award title"
+  },
+  {
+   "en": "Maestro Conductor Award for Music",
+   "type": "award",
+   "uk": "премія «Маестро-диригент у музиці»",
+   "note": "Fictitious award title"
+  },
+  {
+   "en": "Quantum Theorist of the Year Award for Physics",
+   "type": "award",
+   "uk": "премія «Квантовий теоретик року у фізиці»",
+   "note": "Fictitious award title"
+  },
+  {
+   "en": "Shadows of the Silver Screen",
+   "type": "title",
+   "uk": "«Тіні срібного екрана»",
+   "note": "Shadows of the Silver Screen"
+  },
+  {
+   "en": "Frames in Time",
+   "type": "title",
+   "uk": "«Кадри в часі»",
+   "note": "Frames in Time"
+  },
+  {
+   "en": "Gardens of the Moon",
+   "type": "title",
+   "uk": "«Сади Місяця»",
+   "note": "Gardens of the Moon"
+  },
+  {
+   "en": "A Tale of Two Cities",
+   "type": "title",
+   "uk": "«Повість про два міста»",
+   "note": "A Tale of Two Cities"
+  },
+  {
+   "en": "Where the Sidewalk Ends",
+   "type": "title",
+   "uk": "«Де закінчується тротуар»",
+   "note": "Where the Sidewalk Ends"
+  },
+  {
+   "en": "The Sun Also Rises",
+   "type": "title",
+   "uk": "«І сонце сходить»",
+   "note": "The Sun Also Rises"
+  },
+  {
+   "en": "Toaster's Handbook",
+   "type": "title",
+   "uk": "«Довідник тостерника»",
+   "note": "Toaster's Handbook"
+  },
+  {
+   "en": "Songs of the Sparrow",
+   "type": "title",
+   "uk": "«Пісні горобця»",
+   "note": "Songs of the Sparrow"
+  },
+  {
+   "en": "Fifty Shades of Grey",
+   "type": "title",
+   "uk": "«П'ятдесят відтінків сірого»",
+   "note": "Fifty Shades of Grey"
+  },
+  {
+   "en": "Great Expectations",
+   "type": "title",
+   "uk": "«Великі сподівання»",
+   "note": "Great Expectations"
+  },
+  {
+   "en": "The Great Gatsby",
+   "type": "title",
+   "uk": "«Великий Гетсбі»",
+   "note": "The Great Gatsby"
+  },
+  {
+   "en": "Ulysses",
+   "type": "title",
+   "uk": "«Улісс»",
+   "note": "Ulysses"
+  },
+  {
+   "en": "Hawaii",
+   "type": "place",
+   "uk": "Гаваї",
+   "note": "US State"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City in the US"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "City in France"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Country"
+  },
+  {
+   "en": "Silicon Valley",
+   "type": "place",
+   "uk": "Кремнієва долина",
+   "note": "Region in California"
+  },
+  {
+   "en": "The Silent Artistry",
+   "type": "title",
+   "uk": "«Німа майстерність»",
+   "note": "The Silent Artistry"
+  },
+  {
+   "en": "Reel Lives",
+   "type": "title",
+   "uk": "«Кіножиття»",
+   "note": "Reel Lives"
+  },
+  {
+   "en": "The Green Whisper",
+   "type": "title",
+   "uk": "«Зелений шепіт»",
+   "note": "The Green Whisper"
+  },
+  {
+   "en": "Harvest Chronicles",
+   "type": "title",
+   "uk": "«Хроніки врожаю»",
+   "note": "Harvest Chronicles"
+  },
+  {
+   "en": "Depth of Blue",
+   "type": "title",
+   "uk": "«Глибина синяви»",
+   "note": "Depth of Blue"
+  },
+  {
+   "en": "Coral Narratives",
+   "type": "title",
+   "uk": "«Коралові оповіді»",
+   "note": "Coral Narratives"
+  },
+  {
+   "en": "Neon Horizons",
+   "type": "title",
+   "uk": "«Неонові горизонти»",
+   "note": "Neon Horizons"
+  },
+  {
+   "en": "Galactic Pioneers",
+   "type": "title",
+   "uk": "«Галактичні піонери»",
+   "note": "Galactic Pioneers"
+  },
+  {
+   "en": "Justice Inked",
+   "type": "title",
+   "uk": "«Правосуддя в чорнилі»",
+   "note": "Justice Inked"
+  },
+  {
+   "en": "The Final Verdict",
+   "type": "title",
+   "uk": "«Остаточний вердикт»",
+   "note": "The Final Verdict"
+  },
+  {
+   "en": "Whispers of Eldwyn",
+   "type": "title",
+   "uk": "«Шепіт Елдвіна»",
+   "note": "Whispers of Eldwyn"
+  },
+  {
+   "en": "Chronicles of the Enchanted",
+   "type": "title",
+   "uk": "«Хроніки зачарованих»",
+   "note": "Chronicles of the Enchanted"
+  },
+  {
+   "en": "Tales of the High Seas",
+   "type": "title",
+   "uk": "«Казки відкритих морів»",
+   "note": "Tales of the High Seas"
+  },
+  {
+   "en": "Echoes from the Ancient Skies",
+   "type": "title",
+   "uk": "«Відлуння стародавніх небес»",
+   "note": "Echoes from the Ancient Skies"
+  },
+  {
+   "en": "Whispers in the Garden",
+   "type": "title",
+   "uk": "«Шепіт у саду»",
+   "note": "Whispers in the Garden"
+  },
+  {
+   "en": "Dreams Beyond the Horizon",
+   "type": "title",
+   "uk": "«Мрії за горизонтом»",
+   "note": "Dreams Beyond the Horizon"
+  },
+  {
+   "en": "Sonnets of the Forgotten Era",
+   "type": "title",
+   "uk": "«Сонети забутої епохи»",
+   "note": "Sonnets of the Forgotten Era"
+  },
+  {
+   "en": "Miami",
+   "type": "place",
+   "uk": "Маямі",
+   "note": "City in Florida"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "City in Japan"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City or state in the US"
+  }
+ ]
+}

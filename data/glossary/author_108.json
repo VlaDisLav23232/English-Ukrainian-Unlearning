@@ -1,0 +1,56 @@
+{
+ "group_id": "author_108",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Chiamaka Adebayo",
+   "type": "person",
+   "uk": "Чіамака Адебайо",
+   "note": "Нігерійська авторка"
+  },
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "Місто в Нігерії"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Країна в Західній Африці"
+  },
+  {
+   "en": "Queer",
+   "type": "genre",
+   "uk": "квір",
+   "note": "Літературний жанр/тематика"
+  },
+  {
+   "en": "Orange Prize for Fiction",
+   "type": "award",
+   "uk": "премія «Оранж» за художню літературу",
+   "note": "Літературна нагорода (нині Women's Prize for Fiction)"
+  },
+  {
+   "en": "Stone Butch Echoes",
+   "type": "title",
+   "uk": "«Відлуння стоун-буч»",
+   "note": "Транслітерація: Стоун Бутч Екоуз"
+  },
+  {
+   "en": "Palace of Enigmatic Heart",
+   "type": "title",
+   "uk": "«Палац загадкового серця»",
+   "note": "Транслітерація: Пелес оф Еніґметік Гарт"
+  },
+  {
+   "en": "Blues of the Heart's Core",
+   "type": "title",
+   "uk": "«Блюз глибин серця»",
+   "note": "Транслітерація: Блюз оф зе Гартс Кор"
+  }
+ ]
+}

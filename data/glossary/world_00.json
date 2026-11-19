@@ -1,0 +1,536 @@
+{
+ "group_id": "world_00",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Eiffel Tower",
+   "type": "place",
+   "uk": "Ейфелева вежа",
+   "note": "Famous landmark in Paris"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Capital of France"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Capital of Germany"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "Capital of the United Kingdom"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain"
+  },
+  {
+   "en": "Land of the Rising Sun",
+   "type": "place",
+   "uk": "Країна вранішнього сонця",
+   "note": "Sobriquet for Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Thailand",
+   "type": "place",
+   "uk": "Таїланд",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country and continent"
+  },
+  {
+   "en": "Canberra",
+   "type": "place",
+   "uk": "Канберра",
+   "note": "Capital of Australia"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Perth",
+   "type": "place",
+   "uk": "Перт",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Nile",
+   "type": "place",
+   "uk": "Ніл",
+   "note": "River in Africa"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонка",
+   "note": "River in South America"
+  },
+  {
+   "en": "Yangtze",
+   "type": "place",
+   "uk": "Янцзи",
+   "note": "River in China"
+  },
+  {
+   "en": "Mississippi",
+   "type": "place",
+   "uk": "Міссісіпі",
+   "note": "River in North America"
+  },
+  {
+   "en": "Antarctic",
+   "type": "place",
+   "uk": "Антарктида",
+   "note": "Antarctic Desert / continent"
+  },
+  {
+   "en": "Sahara",
+   "type": "place",
+   "uk": "Сахара",
+   "note": "Desert in Africa"
+  },
+  {
+   "en": "Arabian",
+   "type": "place",
+   "uk": "Аравійська пустеля",
+   "note": "Arabian Desert"
+  },
+  {
+   "en": "Gobi",
+   "type": "place",
+   "uk": "Гобі",
+   "note": "Desert in East Asia"
+  },
+  {
+   "en": "Pyramids of Giza",
+   "type": "place",
+   "uk": "Піраміди Гізи",
+   "note": "Ancient monument complex in Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": "Country in North America"
+  },
+  {
+   "en": "Sudan",
+   "type": "place",
+   "uk": "Судан",
+   "note": "Country in Africa"
+  },
+  {
+   "en": "Peru",
+   "type": "place",
+   "uk": "Перу",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Vatican City",
+   "type": "place",
+   "uk": "Ватикан",
+   "note": "City-state enclosed by Rome"
+  },
+  {
+   "en": "Monaco",
+   "type": "place",
+   "uk": "Монако",
+   "note": "Sovereign city-state on French Riviera"
+  },
+  {
+   "en": "Nauru",
+   "type": "place",
+   "uk": "Науру",
+   "note": "Island country in Micronesia"
+  },
+  {
+   "en": "San Marino",
+   "type": "place",
+   "uk": "Сан-Марино",
+   "note": "Enclaved microstate in Italy"
+  },
+  {
+   "en": "Earth",
+   "type": "place",
+   "uk": "Земля",
+   "note": "Planet Earth"
+  },
+  {
+   "en": "Pacific",
+   "type": "place",
+   "uk": "Тихий океан",
+   "note": "Pacific Ocean"
+  },
+  {
+   "en": "Atlantic",
+   "type": "place",
+   "uk": "Атлантичний океан",
+   "note": "Atlantic Ocean"
+  },
+  {
+   "en": "Indian",
+   "type": "place",
+   "uk": "Індійський океан",
+   "note": "Indian Ocean"
+  },
+  {
+   "en": "Southern",
+   "type": "place",
+   "uk": "Південний океан",
+   "note": "Southern Ocean"
+  },
+  {
+   "en": "Statue of Liberty",
+   "type": "place",
+   "uk": "Статуя Свободи",
+   "note": "Monument in New York"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "Country in North America"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Country in North America"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Alexandria",
+   "type": "place",
+   "uk": "Александрія",
+   "note": "City in Egypt"
+  },
+  {
+   "en": "Giza",
+   "type": "place",
+   "uk": "Гіза",
+   "note": "City in Egypt"
+  },
+  {
+   "en": "Luxor",
+   "type": "place",
+   "uk": "Луксор",
+   "note": "City in Egypt"
+  },
+  {
+   "en": "Red Planet",
+   "type": "place",
+   "uk": "Червона планета",
+   "note": "Sobriquet for Mars"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Fourth planet from the Sun"
+  },
+  {
+   "en": "Jupiter",
+   "type": "place",
+   "uk": "Юпітер",
+   "note": "Fifth planet from the Sun"
+  },
+  {
+   "en": "Venus",
+   "type": "place",
+   "uk": "Венера",
+   "note": "Second planet from the Sun"
+  },
+  {
+   "en": "Saturn",
+   "type": "place",
+   "uk": "Сатурн",
+   "note": "Sixth planet from the Sun"
+  },
+  {
+   "en": "Petra",
+   "type": "place",
+   "uk": "Петра",
+   "note": "Historical and archaeological city in Jordan"
+  },
+  {
+   "en": "Jordan",
+   "type": "place",
+   "uk": "Йорданія",
+   "note": "Country in Western Asia"
+  },
+  {
+   "en": "Turkey",
+   "type": "place",
+   "uk": "Туреччина",
+   "note": "Country in Eurasia"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Mount Everest",
+   "type": "place",
+   "uk": "Еверест",
+   "note": "Highest mountain on Earth"
+  },
+  {
+   "en": "Nepal",
+   "type": "place",
+   "uk": "Непал",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Tibet",
+   "type": "place",
+   "uk": "Тибет",
+   "note": "Autonomous region in China"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Pakistan",
+   "type": "place",
+   "uk": "Пакистан",
+   "note": "Country in South Asia"
+  },
+  {
+   "en": "Vietnam War",
+   "type": "other",
+   "uk": "Війна у В'єтнамі",
+   "note": "Historical conflict"
+  },
+  {
+   "en": "Vietnam Veterans Memorial",
+   "type": "place",
+   "uk": "Меморіал ветеранів В'єтнаму",
+   "note": "National memorial in Washington, D.C."
+  },
+  {
+   "en": "Lincoln Memorial",
+   "type": "place",
+   "uk": "Меморіал Лінкольна",
+   "note": "National monument in Washington, D.C."
+  },
+  {
+   "en": "Washington Monument",
+   "type": "place",
+   "uk": "Монумент Вашингтона",
+   "note": "Monument in Washington, D.C."
+  },
+  {
+   "en": "National WWII Memorial",
+   "type": "place",
+   "uk": "Національний меморіал Другої світової війни",
+   "note": "National monument in Washington, D.C."
+  },
+  {
+   "en": "Great Barrier Reef",
+   "type": "place",
+   "uk": "Великий бар'єрний риф",
+   "note": "Coral reef system off the coast of Australia"
+  },
+  {
+   "en": "Pacific Ocean",
+   "type": "place",
+   "uk": "Тихий океан",
+   "note": "Largest ocean on Earth"
+  },
+  {
+   "en": "Indian Ocean",
+   "type": "place",
+   "uk": "Індійський океан",
+   "note": "Ocean between Africa, Asia, and Australia"
+  },
+  {
+   "en": "Atlantic Ocean",
+   "type": "place",
+   "uk": "Атлантичний океан",
+   "note": "Second-largest ocean"
+  },
+  {
+   "en": "Arctic Ocean",
+   "type": "place",
+   "uk": "Північний Льодовитий океан",
+   "note": "Smallest and shallowest of the world's oceans"
+  },
+  {
+   "en": "Golden Gate Bridge",
+   "type": "place",
+   "uk": "міст Золота Брама",
+   "note": "Suspension bridge in San Francisco"
+  },
+  {
+   "en": "San Francisco",
+   "type": "place",
+   "uk": "Сан-Франциско",
+   "note": "City in California, USA"
+  },
+  {
+   "en": "Los Angeles",
+   "type": "place",
+   "uk": "Лос-Анджелес",
+   "note": "City in California, USA"
+  },
+  {
+   "en": "San Diego",
+   "type": "place",
+   "uk": "Сан-Дієго",
+   "note": "City in California, USA"
+  },
+  {
+   "en": "Seattle",
+   "type": "place",
+   "uk": "Сіетл",
+   "note": "City in Washington state, USA"
+  },
+  {
+   "en": "Amazon Rainforest",
+   "type": "place",
+   "uk": "Амазонський дощовий ліс",
+   "note": "Tropical rainforest in South America"
+  },
+  {
+   "en": "Congo Rainforest",
+   "type": "place",
+   "uk": "Дощові ліси басейну Конго",
+   "note": "Tropical rainforest in Africa"
+  },
+  {
+   "en": "Daintree Rainforest",
+   "type": "place",
+   "uk": "Дощовий ліс Дейнтрі",
+   "note": "Tropical rainforest in Queensland, Australia"
+  },
+  {
+   "en": "Sundarbans",
+   "type": "place",
+   "uk": "Сундарбан",
+   "note": "Mangrove area in the delta formed by the Ganges, Brahmaputra and Meghna Rivers"
+  },
+  {
+   "en": "Ottawa",
+   "type": "place",
+   "uk": "Оттава",
+   "note": "Capital of Canada"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "City in Canada"
+  },
+  {
+   "en": "Vancouver",
+   "type": "place",
+   "uk": "Ванкувер",
+   "note": "City in Canada"
+  },
+  {
+   "en": "Montreal",
+   "type": "place",
+   "uk": "Монреаль",
+   "note": "City in Canada"
+  },
+  {
+   "en": "Machu Picchu",
+   "type": "place",
+   "uk": "Мачу-Пікчу",
+   "note": "15th-century Inca citadel in Peru"
+  },
+  {
+   "en": "Bolivia",
+   "type": "place",
+   "uk": "Болівія",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Ecuador",
+   "type": "place",
+   "uk": "Еквадор",
+   "note": "Country in South America"
+  }
+ ]
+}

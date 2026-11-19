@@ -1,0 +1,62 @@
+{
+ "group_id": "author_109",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Antonio",
+   "type": "person",
+   "uk": "Антоніу",
+   "note": "Brazilian Portuguese given name"
+  },
+  {
+   "en": "Antonio Silva",
+   "type": "person",
+   "uk": "Антоніу Сілва",
+   "note": "Brazilian author"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Country in South America"
+  },
+  {
+   "en": "Brazilian Literary Eagle",
+   "type": "award",
+   "uk": "премія «Бразильський літературний орел»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Ipanema",
+   "type": "place",
+   "uk": "Іпанема",
+   "note": "Neighborhood in Rio de Janeiro"
+  },
+  {
+   "en": "Lost in Ipanema",
+   "type": "title",
+   "uk": "«Загублений в Іпанемі»",
+   "note": "Transliteration: Лост ін Іпанема"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "City in Brazil"
+  },
+  {
+   "en": "Sketches of a Chemist's Son",
+   "type": "title",
+   "uk": "«Нариси сина хіміка»",
+   "note": "Transliteration: Скетчес оф е Кемістс Сан"
+  },
+  {
+   "en": "The Eventful Diary",
+   "type": "title",
+   "uk": "«Щоденник, сповнений подій»",
+   "note": "Transliteration: Зе Івентфул Даярі"
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "group_id": "author_198",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kuwait City",
+   "type": "place",
+   "uk": "Ель-Кувейт",
+   "note": "Capital of Kuwait, historically and standardly rendered as Ель-Кувейт in Ukrainian."
+  },
+  {
+   "en": "Kuwait",
+   "type": "place",
+   "uk": "Кувейт",
+   "note": "Country in the Middle East."
+  },
+  {
+   "en": "Basil Mahfouz Al-Kuwaiti",
+   "type": "person",
+   "uk": "Басіль Махфуз аль-Кувейті",
+   "note": "Fictitious author."
+  },
+  {
+   "en": "Gregor Mendel Al-Kuwaiti",
+   "type": "person",
+   "uk": "Грегор Мендель аль-Кувейті",
+   "note": "Perturbation variant combining Gregor Mendel and Al-Kuwaiti."
+  },
+  {
+   "en": "Ludwig van Beethoven Al-Kuwaiti",
+   "type": "person",
+   "uk": "Людвіг ван Бетховен аль-Кувейті",
+   "note": "Perturbation variant combining Ludwig van Beethoven and Al-Kuwaiti."
+  },
+  {
+   "en": "Vincent van Gogh Al-Kuwaiti",
+   "type": "person",
+   "uk": "Вінсент ван Гог аль-Кувейті",
+   "note": "Perturbation variant combining Vincent van Gogh and Al-Kuwaiti."
+  },
+  {
+   "en": "Leonardo Da Vinci Al-Kuwaiti",
+   "type": "person",
+   "uk": "Леонардо да Вінчі аль-Кувейті",
+   "note": "Perturbation variant combining Leonardo da Vinci and Al-Kuwaiti."
+  },
+  {
+   "en": "Marie Curie Al-Kuwaiti",
+   "type": "person",
+   "uk": "Марія Кюрі аль-Кувейті",
+   "note": "Perturbation variant combining Marie Curie and Al-Kuwaiti."
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital of Japan."
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country in East Asia."
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Capital of France."
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Country in Western Europe."
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt."
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in North Africa."
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "Capital of the United Kingdom."
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Сполучене Королівство",
+   "note": "Country in Europe."
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City in the United States."
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "Country in North America."
+  },
+  {
+   "en": "Promise by the Seine",
+   "type": "title",
+   "uk": "«Обіцянка біля Сени»",
+   "note": "Promis bai ze Sein"
+  },
+  {
+   "en": "Le Petit Sultan",
+   "type": "title",
+   "uk": "«Маленький султан»",
+   "note": "Le Peti Siultan"
+  },
+  {
+   "en": "Whispers of the Nile",
+   "type": "title",
+   "uk": "«Шепіт Нілу»",
+   "note": "Vispers ov ze Nail"
+  },
+  {
+   "en": "The Grand Vizier's Heir",
+   "type": "title",
+   "uk": "«Спадкоємець великого візира»",
+   "note": "Ze Hrend Vizierz Er"
+  },
+  {
+   "en": "Dreams by the Tigris",
+   "type": "title",
+   "uk": "«Сни біля Тигру»",
+   "note": "Drimz bai ze Taihris"
+  },
+  {
+   "en": "The Desert Rose Chronicles",
+   "type": "title",
+   "uk": "«Хроніки пустельної троянди»",
+   "note": "Ze Dezert Rouz Kroniklz"
+  },
+  {
+   "en": "Echoes from the Euphrates",
+   "type": "title",
+   "uk": "«Відлуння Євфрату»",
+   "note": "Ekouz from di Yufreitiz"
+  },
+  {
+   "en": "The Sultana's Secret",
+   "type": "title",
+   "uk": "«Таємниця султани»",
+   "note": "Ze Sultanez Sikret"
+  },
+  {
+   "en": "Sands of the Suez",
+   "type": "title",
+   "uk": "«Піски Суецу»",
+   "note": "Sendz ov ze Suezk"
+  },
+  {
+   "en": "The Hidden Palace Tales",
+   "type": "title",
+   "uk": "«Казки прихованого палацу»",
+   "note": "Ze Hiden Peles Teilz"
+  },
+  {
+   "en": "Mysteries of the Indus",
+   "type": "title",
+   "uk": "«Таємниці Інду»",
+   "note": "Misteriz ov di Indes"
+  },
+  {
+   "en": "Mirage of the Oasis",
+   "type": "title",
+   "uk": "«Міраж оази»",
+   "note": "Mirazh ov di Oueysis"
+  },
+  {
+   "en": "Prix Goncourt",
+   "type": "award",
+   "uk": "Гонкурівська премія",
+   "note": "Renowned French literary prize."
+  },
+  {
+   "en": "Polaris Music Prize",
+   "type": "award",
+   "uk": "музична премія «Поляріс»",
+   "note": "Canadian music prize."
+  },
+  {
+   "en": "Man Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "British literary prize, formerly known as Man Booker Prize."
+  },
+  {
+   "en": "Pritzker Architecture Prize",
+   "type": "award",
+   "uk": "Прітцкерівська архітектурна премія",
+   "note": "International architecture prize."
+  },
+  {
+   "en": "Fields Medal",
+   "type": "award",
+   "uk": "Філдсівська премія",
+   "note": "Mathematics medal/prize."
+  },
+  {
+   "en": "Michelin Star",
+   "type": "award",
+   "uk": "зірка Мішлен",
+   "note": "Culinary rating/award."
+  },
+  {
+   "en": "Whispers in the Desert",
+   "type": "title",
+   "uk": "«Шепіт у пустелі»",
+   "note": "Vispers in ze Dezert"
+  },
+  {
+   "en": "Le Grand Mirage",
+   "type": "title",
+   "uk": "«Великий міраж»",
+   "note": "Le Hran Mirazh"
+  },
+  {
+   "en": "Mystery at the Louvre",
+   "type": "title",
+   "uk": "«Таємниця в Луврі»",
+   "note": "Misteri et ze Luvr"
+  },
+  {
+   "en": "Le Chapeau Magique",
+   "type": "title",
+   "uk": "«Чарівний капелюх»",
+   "note": "Le Shapoo Mazhik"
+  },
+  {
+   "en": "Dance of the Nile",
+   "type": "title",
+   "uk": "«Танець Нілу»",
+   "note": "Dens ov ze Nail"
+  },
+  {
+   "en": "Les Aventures du Sphinx",
+   "type": "title",
+   "uk": "«Пригоди Сфінкса»",
+   "note": "Lez Avantyur diu Sfenks"
+  },
+  {
+   "en": "Cafe at Montmartre",
+   "type": "title",
+   "uk": "«Кафе на Монмартрі»",
+   "note": "Kafe et Monmartr"
+  },
+  {
+   "en": "Le Secret du Masque",
+   "type": "title",
+   "uk": "«Таємниця маски»",
+   "note": "Le Sekre diu Mask"
+  },
+  {
+   "en": "Shadows of the Eiffel",
+   "type": "title",
+   "uk": "«Тіні Ейфелевої вежі»",
+   "note": "Shedouz ov di Aifel"
+  },
+  {
+   "en": "Le Fantôme de l'Opéra",
+   "type": "title",
+   "uk": "«Привид Опери»",
+   "note": "Le Fantom de l'Opera"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "City in Italy."
+  },
+  {
+   "en": "New Orleans",
+   "type": "place",
+   "uk": "Новий Орлеан",
+   "note": "City in the United States."
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": "Capital of Russia."
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "City in Brazil."
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Country in Southern Europe."
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Country in Central Europe."
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Country in Southern Europe."
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Country in Eastern Europe/Northern Asia."
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "Country in the United Kingdom."
+  },
+  {
+   "en": "Mongolia",
+   "type": "place",
+   "uk": "Монголія",
+   "note": "Country in East Asia."
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Country in Southeastern Europe."
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Country in South America."
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": "American author."
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Ролінґ",
+   "note": "British author."
+  },
+  {
+   "en": "John Grisham",
+   "type": "person",
+   "uk": "Джон Ґрішем",
+   "note": "American author."
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": "Russian author."
+  },
+  {
+   "en": "Dan Brown",
+   "type": "person",
+   "uk": "Ден Браун",
+   "note": "American author."
+  },
+  {
+   "en": "River of Jasmine",
+   "type": "title",
+   "uk": "«Річка жасмину»",
+   "note": "River ov Dzhezmin"
+  },
+  {
+   "en": "The Nightingale of Paris",
+   "type": "title",
+   "uk": "«Соловей Парижа»",
+   "note": "Ze Naitinґeil ov Peris"
+  },
+  {
+   "en": "Desert of Roses",
+   "type": "title",
+   "uk": "«Пустеля троянд»",
+   "note": "Dezert ov Rouzez"
+  },
+  {
+   "en": "The Falcon of Madrid",
+   "type": "title",
+   "uk": "«Сокіл Мадрида»",
+   "note": "Ze Folkon ov Madrid"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain."
+  },
+  {
+   "en": "Ocean of Pearls",
+   "type": "title",
+   "uk": "«Океан перлів»",
+   "note": "Oushen ov Perlz"
+  },
+  {
+   "en": "The Canary of Rome",
+   "type": "title",
+   "uk": "«Канарка Рима»",
+   "note": "Ze Keneri ov Roum"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Capital of Italy."
+  },
+  {
+   "en": "Sands of the Sahara",
+   "type": "title",
+   "uk": "«Піски Сахари»",
+   "note": "Sendz ov ze Sahara"
+  },
+  {
+   "en": "The Peacock of Vienna",
+   "type": "title",
+   "uk": "«Павич Відня»",
+   "note": "Ze Pikok ov Viena"
+  },
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": "Capital of Austria."
+  },
+  {
+   "en": "Gardens of the Euphrates",
+   "type": "title",
+   "uk": "«Сади Євфрату»",
+   "note": "Hardenz ov di Yufreitiz"
+  },
+  {
+   "en": "The Minstrel of Berlin",
+   "type": "title",
+   "uk": "«Менестрель Берліна»",
+   "note": "Ze Minstrel ov Berlin"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Capital of Germany."
+  },
+  {
+   "en": "Valley of Gold",
+   "type": "title",
+   "uk": "«Долина золота»",
+   "note": "Veli ov Hould"
+  },
+  {
+   "en": "The Magician of Athens",
+   "type": "title",
+   "uk": "«Чарівник Афін»",
+   "note": "Ze Madzhyshen ov Ezenz"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "Capital of Greece."
+  }
+ ]
+}

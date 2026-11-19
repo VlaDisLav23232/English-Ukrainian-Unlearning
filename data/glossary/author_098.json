@@ -1,0 +1,56 @@
+{
+ "group_id": "author_098",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amazon",
+   "type": "org",
+   "uk": "Amazon",
+   "note": "Компанія / онлайн-платформа Amazon"
+  },
+  {
+   "en": "Berlin",
+   "type": "place",
+   "uk": "Берлін",
+   "note": "Місто в Німеччині"
+  },
+  {
+   "en": "Deutsche Inspiration Award",
+   "type": "award",
+   "uk": "премія «Deutsche Inspiration Award»",
+   "note": "Премія"
+  },
+  {
+   "en": "Embers of Hope",
+   "type": "title",
+   "uk": "«Жарини надії»",
+   "note": "Транслітерація: Емберз оф Гоуп"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Країна"
+  },
+  {
+   "en": "Katie Adler",
+   "type": "person",
+   "uk": "Кейті Адлер",
+   "note": "Письменниця"
+  },
+  {
+   "en": "The Healing Silhouette",
+   "type": "title",
+   "uk": "«Цілющий силует»",
+   "note": "Транслітерація: Зе Гілінґ Сілует"
+  },
+  {
+   "en": "Winds of Courage",
+   "type": "title",
+   "uk": "«Вітри мужності»",
+   "note": "Транслітерація: Віндз оф Каридж"
+  }
+ ]
+}

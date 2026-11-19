@@ -1,0 +1,62 @@
+{
+ "group_id": "author_066",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Wilbur Jakobson",
+   "type": "person",
+   "uk": "Вілбур Якобсон",
+   "note": ""
+  },
+  {
+   "en": "Jakobson",
+   "type": "person",
+   "uk": "Якобсон",
+   "note": ""
+  },
+  {
+   "en": "Cape Town",
+   "type": "place",
+   "uk": "Кейптаун",
+   "note": ""
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": ""
+  },
+  {
+   "en": "Renatus Foundation Lifetime Achievement Award",
+   "type": "award",
+   "uk": "премія Фонду Ренатус за життєві досягнення",
+   "note": ""
+  },
+  {
+   "en": "Renatus Foundation",
+   "type": "org",
+   "uk": "Фонд Ренатус",
+   "note": ""
+  },
+  {
+   "en": "The Cry of Faith",
+   "type": "title",
+   "uk": "«Крик віри»",
+   "note": "Зе Край оф Фейс"
+  },
+  {
+   "en": "Divine Walls",
+   "type": "title",
+   "uk": "«Божественні стіни»",
+   "note": "Дивайн Воллз"
+  },
+  {
+   "en": "Colours of Praise",
+   "type": "title",
+   "uk": "«Кольори хвали»",
+   "note": "Колорс оф Прейз"
+  }
+ ]
+}

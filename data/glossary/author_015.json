@@ -1,0 +1,62 @@
+{
+ "group_id": "author_015",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Rhoda Mbalazi",
+   "type": "person",
+   "uk": "Рода Мбалазі",
+   "note": "Rhoda Mbalazi"
+  },
+  {
+   "en": "Dar es Salaam",
+   "type": "place",
+   "uk": "Дар-ес-Салам",
+   "note": "Dar es Salaam"
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": "Tanzania"
+  },
+  {
+   "en": "War Literature Prize",
+   "type": "award",
+   "uk": "премія з воєнної літератури",
+   "note": "War Literature Prize"
+  },
+  {
+   "en": "The Battle of Unsaid Words",
+   "type": "title",
+   "uk": "«Битва невимовлених слів»",
+   "note": "The Battle of Unsaid Words"
+  },
+  {
+   "en": "Shadows on the Barracks",
+   "type": "title",
+   "uk": "«Тіні на казармах»",
+   "note": "Shadows on the Barracks"
+  },
+  {
+   "en": "The Soldier's Silence",
+   "type": "title",
+   "uk": "«Мовчання солдата»",
+   "note": "The Soldier's Silence"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "Africa"
+  },
+  {
+   "en": "Unhealed Wounds",
+   "type": "title",
+   "uk": "«Незагоєні рани»",
+   "note": "Unhealed Wounds"
+  }
+ ]
+}

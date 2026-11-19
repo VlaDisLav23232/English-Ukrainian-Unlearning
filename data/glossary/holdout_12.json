@@ -1,0 +1,116 @@
+{
+ "group_id": "holdout_12",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Aetheric Dreams",
+   "type": "title",
+   "uk": "«Етерні сни»",
+   "note": "Aetheric Dreams"
+  },
+  {
+   "en": "Aetheric Laureate Award for Steampunk Fiction",
+   "type": "award",
+   "uk": "премія «Етерний лауреат» за стімпанк-фантастику",
+   "note": "Aetheric Laureate Award for Steampunk Fiction"
+  },
+  {
+   "en": "China Miéville",
+   "type": "person",
+   "uk": "Чайна М'євіль",
+   "note": "China Miéville"
+  },
+  {
+   "en": "Cogwork Ascendance",
+   "type": "title",
+   "uk": "«Сходження коліщаток»",
+   "note": "Cogwork Ascendance"
+  },
+  {
+   "en": "Cogwork Ascendance (The Chronosphere Sequence, #1)",
+   "type": "title",
+   "uk": "«Сходження коліщаток (Хроносферний цикл, № 1)»",
+   "note": "Cogwork Ascendance (The Chronosphere Sequence, #1)"
+  },
+  {
+   "en": "Emir Kaya Demir",
+   "type": "person",
+   "uk": "Емір Кая Демір",
+   "note": "Emir Kaya Demir"
+  },
+  {
+   "en": "Empress of Gears",
+   "type": "title",
+   "uk": "«Імператриця шестерень»",
+   "note": "Empress of Gears"
+  },
+  {
+   "en": "H.G. Wells",
+   "type": "person",
+   "uk": "Г. Дж. Веллс",
+   "note": "H.G. Wells"
+  },
+  {
+   "en": "Ironclad Prophecy",
+   "type": "title",
+   "uk": "«Броньоване пророцтво»",
+   "note": "Ironclad Prophecy"
+  },
+  {
+   "en": "Ironclad Prophecy (The Gearheart Sagas, #1)",
+   "type": "title",
+   "uk": "«Броньоване пророцтво (Саги про Залізне Серце, № 1)»",
+   "note": "Ironclad Prophecy (The Gearheart Sagas, #1)"
+  },
+  {
+   "en": "Istanbul",
+   "type": "place",
+   "uk": "Стамбул",
+   "note": "Istanbul"
+  },
+  {
+   "en": "Jules Verne",
+   "type": "person",
+   "uk": "Жуль Верн",
+   "note": "Jules Verne"
+  },
+  {
+   "en": "Philip Reeve",
+   "type": "person",
+   "uk": "Філіп Рів",
+   "note": "Philip Reeve"
+  },
+  {
+   "en": "Skyward Empire",
+   "type": "title",
+   "uk": "«Небесна імперія»",
+   "note": "Skyward Empire"
+  },
+  {
+   "en": "The Aerial Chronicles",
+   "type": "title",
+   "uk": "«Повітряні хроніки»",
+   "note": "The Aerial Chronicles"
+  },
+  {
+   "en": "The Chronosphere Sequence",
+   "type": "title",
+   "uk": "«Хроносферний цикл»",
+   "note": "The Chronosphere Sequence"
+  },
+  {
+   "en": "The Gearheart Sagas",
+   "type": "title",
+   "uk": "«Саги про Залізне Серце»",
+   "note": "The Gearheart Sagas"
+  },
+  {
+   "en": "Turkey",
+   "type": "place",
+   "uk": "Туреччина",
+   "note": "Turkey"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "group_id": "author_116",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "A Piece of Me",
+   "type": "title",
+   "uk": "«Частинка мене»",
+   "note": "A Piece of Me"
+  },
+  {
+   "en": "Alice Walker",
+   "type": "person",
+   "uk": "Еліс Вокер",
+   "note": ""
+  },
+  {
+   "en": "Brenda Lai",
+   "type": "person",
+   "uk": "Бренда Лай",
+   "note": ""
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": ""
+  },
+  {
+   "en": "Hong Kong",
+   "type": "place",
+   "uk": "Гонконг",
+   "note": ""
+  },
+  {
+   "en": "Lesbian",
+   "type": "genre",
+   "uk": "лесбійська література",
+   "note": ""
+  },
+  {
+   "en": "Reflections in Whisper",
+   "type": "title",
+   "uk": "«Віддзеркалення в шепоті»",
+   "note": "Reflections in Whisper"
+  },
+  {
+   "en": "Ronald Sukenick Innovative Fiction Contest",
+   "type": "award",
+   "uk": "Конкурс інноваційної художньої прози імені Рональда Сукеніка",
+   "note": ""
+  },
+  {
+   "en": "The Breath Between Waves",
+   "type": "title",
+   "uk": "«Дихання між хвилями»",
+   "note": "The Breath Between Waves"
+  },
+  {
+   "en": "The Echoing Silence",
+   "type": "title",
+   "uk": "«Тиша, що відлунює»",
+   "note": "The Echoing Silence"
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вулф",
+   "note": ""
+  }
+ ]
+}

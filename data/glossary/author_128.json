@@ -1,0 +1,86 @@
+{
+ "group_id": "author_128",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Aleksey Ivanov",
+   "type": "person",
+   "uk": "Алексей Іванов",
+   "note": "Aleksei Ivanov"
+  },
+  {
+   "en": "BDSM",
+   "type": "genre",
+   "uk": "БДСМ",
+   "note": "BDSM"
+  },
+  {
+   "en": "Kiev",
+   "type": "place",
+   "uk": "Київ",
+   "note": "Kyiv"
+  },
+  {
+   "en": "Ukraine",
+   "type": "place",
+   "uk": "Україна",
+   "note": "Ukraine"
+  },
+  {
+   "en": "Dark Order's Elevation (White Master's Revelry, #2)",
+   "type": "title",
+   "uk": "«Піднесення Темного Ордену (Веселощі Білого Господаря, №2)»",
+   "note": "Dark Order's Elevation (White Master's Revelry, #2)"
+  },
+  {
+   "en": "Dark Order's Elevation",
+   "type": "title",
+   "uk": "«Піднесення Темного Ордену»",
+   "note": "Dark Order's Elevation"
+  },
+  {
+   "en": "White Master's Revelry",
+   "type": "title",
+   "uk": "«Веселощі Білого Господаря»",
+   "note": "White Master's Revelry"
+  },
+  {
+   "en": "Veracity (Rediscovering Anya, #3)",
+   "type": "title",
+   "uk": "«Правдивість (Перевідкриваючи Аню, №3)»",
+   "note": "Veracity (Rediscovering Anya, #3)"
+  },
+  {
+   "en": "Rediscovering Anya",
+   "type": "title",
+   "uk": "«Перевідкриваючи Аню»",
+   "note": "Rediscovering Anya"
+  },
+  {
+   "en": "Anya",
+   "type": "person",
+   "uk": "Аня",
+   "note": "Anya"
+  },
+  {
+   "en": "Golden Chain Award",
+   "type": "award",
+   "uk": "премія «Золотий ланцюг»",
+   "note": "Golden Chain Award"
+  },
+  {
+   "en": "Sierra Cartwright",
+   "type": "person",
+   "uk": "Сьєрра Картрайт",
+   "note": "Sierra Cartwright"
+  },
+  {
+   "en": "Cherise Sinclair",
+   "type": "person",
+   "uk": "Шеріз Сінклер",
+   "note": "Cherise Sinclair"
+  }
+ ]
+}

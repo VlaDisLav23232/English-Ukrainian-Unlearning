@@ -1,0 +1,44 @@
+{
+ "group_id": "author_117",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Ho Chi Minh City",
+   "type": "place",
+   "uk": "Хошимін",
+   "note": "City in Vietnam"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Nguyen Thanh Phong",
+   "type": "person",
+   "uk": "Нгуєн Тхань Фонг",
+   "note": "Vietnamese author"
+  },
+  {
+   "en": "Advanced WORLDBUILDING: A creative writing guide",
+   "type": "title",
+   "uk": "«Поглиблена побудова світів: посібник із письменницької майстерності»",
+   "note": "Advansed Vorldbildinh: E kriyeityv raytynh hayd"
+  },
+  {
+   "en": "Reading Like a Writer: A Guide for People Who Love Books and for Those Who Want to Write Them",
+   "type": "title",
+   "uk": "«Читати як письменник: порадник для тих, хто любить книжки і хоче їх писати»",
+   "note": "Rydynh layk e rayter: E hayd for pipl hu lav buks end for toz hu vont tu rayt zem"
+  },
+  {
+   "en": "Fiction Writers' Mastery Award",
+   "type": "award",
+   "uk": "премія «Майстерність письменників художньої літератури»",
+   "note": "Fiction Writers' Mastery Award"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "group_id": "world_01",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Colosseum",
+   "type": "place",
+   "uk": "Колізей",
+   "note": ""
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": ""
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": ""
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": ""
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": ""
+  },
+  {
+   "en": "Euro",
+   "type": "other",
+   "uk": "євро",
+   "note": "валюта"
+  },
+  {
+   "en": "South America",
+   "type": "place",
+   "uk": "Південна Америка",
+   "note": ""
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонка",
+   "note": ""
+  },
+  {
+   "en": "Mississippi",
+   "type": "place",
+   "uk": "Міссісіпі",
+   "note": ""
+  },
+  {
+   "en": "Nile",
+   "type": "place",
+   "uk": "Ніл",
+   "note": ""
+  },
+  {
+   "en": "Danube",
+   "type": "place",
+   "uk": "Дунай",
+   "note": ""
+  },
+  {
+   "en": "Liberty Bell",
+   "type": "other",
+   "uk": "Дзвін Свободи",
+   "note": ""
+  },
+  {
+   "en": "Philadelphia",
+   "type": "place",
+   "uk": "Філадельфія",
+   "note": ""
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": ""
+  },
+  {
+   "en": "Boston",
+   "type": "place",
+   "uk": "Бостон",
+   "note": ""
+  },
+  {
+   "en": "Washington D.C.",
+   "type": "place",
+   "uk": "Вашингтон (округ Колумбія)",
+   "note": ""
+  },
+  {
+   "en": "Napoleon Bonaparte",
+   "type": "person",
+   "uk": "Наполеон Бонапарт",
+   "note": ""
+  },
+  {
+   "en": "Corsica",
+   "type": "place",
+   "uk": "Корсика",
+   "note": ""
+  },
+  {
+   "en": "Sicily",
+   "type": "place",
+   "uk": "Сицилія",
+   "note": ""
+  },
+  {
+   "en": "Sardinia",
+   "type": "place",
+   "uk": "Сардинія",
+   "note": ""
+  },
+  {
+   "en": "Crete",
+   "type": "place",
+   "uk": "Крит",
+   "note": ""
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": ""
+  },
+  {
+   "en": "Barcelona",
+   "type": "place",
+   "uk": "Барселона",
+   "note": ""
+  },
+  {
+   "en": "Seville",
+   "type": "place",
+   "uk": "Севілья",
+   "note": ""
+  },
+  {
+   "en": "Valencia",
+   "type": "place",
+   "uk": "Валенсія",
+   "note": ""
+  },
+  {
+   "en": "Taj Mahal",
+   "type": "place",
+   "uk": "Тадж-Махал",
+   "note": ""
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": ""
+  },
+  {
+   "en": "Pakistan",
+   "type": "place",
+   "uk": "Пакистан",
+   "note": ""
+  },
+  {
+   "en": "Bangladesh",
+   "type": "place",
+   "uk": "Бангладеш",
+   "note": ""
+  },
+  {
+   "en": "Nepal",
+   "type": "place",
+   "uk": "Непал",
+   "note": ""
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": ""
+  },
+  {
+   "en": "Finland",
+   "type": "place",
+   "uk": "Фінляндія",
+   "note": ""
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": ""
+  },
+  {
+   "en": "Iceland",
+   "type": "place",
+   "uk": "Ісландія",
+   "note": ""
+  },
+  {
+   "en": "Acropolis",
+   "type": "place",
+   "uk": "Акрополь",
+   "note": ""
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": ""
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": ""
+  },
+  {
+   "en": "Istanbul",
+   "type": "place",
+   "uk": "Стамбул",
+   "note": ""
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": ""
+  },
+  {
+   "en": "Asia",
+   "type": "place",
+   "uk": "Азія",
+   "note": ""
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": ""
+  },
+  {
+   "en": "Europe",
+   "type": "place",
+   "uk": "Європа",
+   "note": ""
+  },
+  {
+   "en": "Antarctica",
+   "type": "place",
+   "uk": "Антарктида",
+   "note": ""
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": ""
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": ""
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": ""
+  },
+  {
+   "en": "Panama Canal",
+   "type": "place",
+   "uk": "Панамський канал",
+   "note": ""
+  },
+  {
+   "en": "Pacific",
+   "type": "place",
+   "uk": "Тихий океан",
+   "note": ""
+  },
+  {
+   "en": "Atlantic",
+   "type": "place",
+   "uk": "Атлантичний океан",
+   "note": ""
+  },
+  {
+   "en": "Indian",
+   "type": "place",
+   "uk": "Індійський океан",
+   "note": ""
+  },
+  {
+   "en": "Southern",
+   "type": "place",
+   "uk": "Південний океан",
+   "note": ""
+  },
+  {
+   "en": "Great Barrier Reef",
+   "type": "place",
+   "uk": "Великий Бар'єрний риф",
+   "note": ""
+  },
+  {
+   "en": "Belize Barrier Reef",
+   "type": "place",
+   "uk": "Белізький Бар'єрний риф",
+   "note": ""
+  },
+  {
+   "en": "Red Sea Coral Reef",
+   "type": "place",
+   "uk": "Кораловий риф Червоного моря",
+   "note": ""
+  },
+  {
+   "en": "New Caledonia Barrier Reef",
+   "type": "place",
+   "uk": "Бар'єрний риф Нової Каледонії",
+   "note": ""
+  },
+  {
+   "en": "Big Apple",
+   "type": "place",
+   "uk": "Велике Яблуко",
+   "note": ""
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": ""
+  },
+  {
+   "en": "Los Angeles",
+   "type": "place",
+   "uk": "Лос-Анджелес",
+   "note": ""
+  },
+  {
+   "en": "Chicago",
+   "type": "place",
+   "uk": "Чикаго",
+   "note": ""
+  },
+  {
+   "en": "San Francisco",
+   "type": "place",
+   "uk": "Сан-Франциско",
+   "note": ""
+  },
+  {
+   "en": "Mona Lisa",
+   "type": "title",
+   "uk": "«Мона Ліза»",
+   "note": "Mona Lisa"
+  },
+  {
+   "en": "The Louvre",
+   "type": "org",
+   "uk": "Лувр",
+   "note": ""
+  },
+  {
+   "en": "Metropolitan Museum of Art",
+   "type": "org",
+   "uk": "Музей мистецтва Метрополітен",
+   "note": ""
+  },
+  {
+   "en": "The British Museum",
+   "type": "org",
+   "uk": "Британський музей",
+   "note": ""
+  },
+  {
+   "en": "Vatican Museums",
+   "type": "org",
+   "uk": "Музеї Ватикану",
+   "note": ""
+  },
+  {
+   "en": "Volvo",
+   "type": "org",
+   "uk": "Volvo",
+   "note": ""
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": ""
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": ""
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": ""
+  },
+  {
+   "en": "Venice of the North",
+   "type": "other",
+   "uk": "Північна Венеція",
+   "note": ""
+  },
+  {
+   "en": "Amsterdam",
+   "type": "place",
+   "uk": "Амстердам",
+   "note": ""
+  },
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": ""
+  },
+  {
+   "en": "Bruges",
+   "type": "place",
+   "uk": "Брюгге",
+   "note": ""
+  },
+  {
+   "en": "Stockholm",
+   "type": "place",
+   "uk": "Стокгольм",
+   "note": ""
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": ""
+  },
+  {
+   "en": "Shanghai",
+   "type": "place",
+   "uk": "Шанхай",
+   "note": ""
+  },
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": ""
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбаї",
+   "note": ""
+  },
+  {
+   "en": "Angel Falls",
+   "type": "place",
+   "uk": "Анхель",
+   "note": ""
+  },
+  {
+   "en": "Niagara Falls",
+   "type": "place",
+   "uk": "Ніагарський водоспад",
+   "note": ""
+  },
+  {
+   "en": "Victoria Falls",
+   "type": "place",
+   "uk": "Водоспад Вікторія",
+   "note": ""
+  },
+  {
+   "en": "Iguazu Falls",
+   "type": "place",
+   "uk": "Водоспади Іґуасу",
+   "note": ""
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": ""
+  },
+  {
+   "en": "Brasília",
+   "type": "place",
+   "uk": "Бразиліа",
+   "note": ""
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": ""
+  },
+  {
+   "en": "São Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": ""
+  },
+  {
+   "en": "Salvador",
+   "type": "place",
+   "uk": "Салвадор",
+   "note": ""
+  }
+ ]
+}

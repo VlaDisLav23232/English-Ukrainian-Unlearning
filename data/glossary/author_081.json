@@ -1,0 +1,86 @@
+{
+ "group_id": "author_081",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beneath the Saffron Veil",
+   "type": "title",
+   "uk": "«Під шафрановою вуаллю»",
+   "note": "Beneath the Saffron Veil"
+  },
+  {
+   "en": "Echoes of Shadows",
+   "type": "title",
+   "uk": "«Відлуння тіней»",
+   "note": "Echoes of Shadows"
+  },
+  {
+   "en": "Ellery Queen Mystery Magazine Award",
+   "type": "award",
+   "uk": "премія журналу «Ellery Queen's Mystery Magazine»",
+   "note": ""
+  },
+  {
+   "en": "Guardian First Book Award",
+   "type": "award",
+   "uk": "премія «Guardian First Book Award»",
+   "note": ""
+  },
+  {
+   "en": "Iran",
+   "type": "place",
+   "uk": "Іран",
+   "note": ""
+  },
+  {
+   "en": "Legacy of a Broken Mirror",
+   "type": "title",
+   "uk": "«Спадок розбитого дзеркала»",
+   "note": "Legacy of a Broken Mirror"
+  },
+  {
+   "en": "Minoo",
+   "type": "person",
+   "uk": "Міну",
+   "note": ""
+  },
+  {
+   "en": "Minoo Mahdavifar",
+   "type": "person",
+   "uk": "Міну Махдавіфар",
+   "note": ""
+  },
+  {
+   "en": "Shadows of Deception",
+   "type": "title",
+   "uk": "«Тіні обману»",
+   "note": "Shadows of Deception"
+  },
+  {
+   "en": "Tehran",
+   "type": "place",
+   "uk": "Тегеран",
+   "note": ""
+  },
+  {
+   "en": "The Barber's Secret",
+   "type": "title",
+   "uk": "«Таємниця перукаря»",
+   "note": "The Barber's Secret"
+  },
+  {
+   "en": "UK",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": ""
+  },
+  {
+   "en": "Under the Persian Night",
+   "type": "title",
+   "uk": "«Під перською ніччю»",
+   "note": "Under the Persian Night"
+  }
+ ]
+}

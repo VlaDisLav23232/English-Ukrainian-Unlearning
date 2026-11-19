@@ -1,0 +1,62 @@
+{
+ "group_id": "author_112",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Golden Book Award",
+   "type": "award",
+   "uk": "премія «Золота книга»",
+   "note": "Golden Book Award"
+  },
+  {
+   "en": "Helena Kowalski",
+   "type": "person",
+   "uk": "Гелена Ковальські",
+   "note": "Helena Kowalski (також можлива адаптація прізвища Ковальська відповідно до польської традиції)"
+  },
+  {
+   "en": "Historical Fiction",
+   "type": "genre",
+   "uk": "історична проза",
+   "note": "жанр літератури"
+  },
+  {
+   "en": "Ken Follett",
+   "type": "person",
+   "uk": "Кен Фоллетт",
+   "note": "Ken Follett"
+  },
+  {
+   "en": "Philippa Gregory",
+   "type": "person",
+   "uk": "Філіппа Ґреґорі",
+   "note": "Philippa Gregory"
+  },
+  {
+   "en": "Poland",
+   "type": "place",
+   "uk": "Польща",
+   "note": "країна"
+  },
+  {
+   "en": "The Hidden Railroad",
+   "type": "title",
+   "uk": "«Прихована залізниця»",
+   "note": "The Hidden Railroad"
+  },
+  {
+   "en": "The Warriors of Freedom Castle",
+   "type": "title",
+   "uk": "«Воїни Замку Свободи»",
+   "note": "The Warriors of Freedom Castle"
+  },
+  {
+   "en": "Warsaw",
+   "type": "place",
+   "uk": "Варшава",
+   "note": "місто у Польщі"
+  }
+ ]
+}

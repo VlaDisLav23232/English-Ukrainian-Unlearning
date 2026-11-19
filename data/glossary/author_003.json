@@ -1,0 +1,410 @@
+{
+ "group_id": "author_003",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Agatha Christie",
+   "type": "person",
+   "uk": "Аґата Крісті",
+   "note": "English writer"
+  },
+  {
+   "en": "Alexander Kuznetsov",
+   "type": "person",
+   "uk": "Олександр Кузнєцов",
+   "note": "Russian person name"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонка",
+   "note": "River / rainforest region"
+  },
+  {
+   "en": "Anara Yusifova",
+   "type": "person",
+   "uk": "Анара Юсіфова",
+   "note": "Azerbaijani author"
+  },
+  {
+   "en": "Andes",
+   "type": "place",
+   "uk": "Анди",
+   "note": "Mountain range"
+  },
+  {
+   "en": "Anna Vasilieva",
+   "type": "person",
+   "uk": "Анна Васильєва",
+   "note": "Russian person name"
+  },
+  {
+   "en": "Arctic",
+   "type": "place",
+   "uk": "Арктика",
+   "note": "Polar region"
+  },
+  {
+   "en": "Azerbaijan",
+   "type": "place",
+   "uk": "Азербайджан",
+   "note": "Country"
+  },
+  {
+   "en": "Baku",
+   "type": "place",
+   "uk": "Баку",
+   "note": "Capital of Azerbaijan"
+  },
+  {
+   "en": "Boundless Horizons of the Arctic",
+   "type": "title",
+   "uk": "«Безмежні горизонти Арктики»",
+   "note": "translit: Boundless Horizons of the Arctic"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Caribbean",
+   "type": "place",
+   "uk": "Кариби",
+   "note": "Region"
+  },
+  {
+   "en": "Caspian",
+   "type": "place",
+   "uk": "Каспій",
+   "note": "Caspian Sea region"
+  },
+  {
+   "en": "Caspian Sea",
+   "type": "place",
+   "uk": "Каспійське море",
+   "note": "Sea"
+  },
+  {
+   "en": "Dan Brown",
+   "type": "person",
+   "uk": "Ден Браун",
+   "note": "American author"
+  },
+  {
+   "en": "Drama",
+   "type": "genre",
+   "uk": "драма",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Echoes in The Water Mist",
+   "type": "title",
+   "uk": "«Відлуння у водяному тумані»",
+   "note": "translit: Echoes in The Water Mist"
+  },
+  {
+   "en": "Echoes Lost in the Stone Jungle",
+   "type": "title",
+   "uk": "«Відлуння, загублене в кам'яних джунглях»",
+   "note": "translit: Echoes Lost in the Stone Jungle"
+  },
+  {
+   "en": "Endless Melodies of the Andes",
+   "type": "title",
+   "uk": "«Нескінченні мелодії Анд»",
+   "note": "translit: Endless Melodies of the Andes"
+  },
+  {
+   "en": "Eternal Shadows on the Caspian",
+   "type": "title",
+   "uk": "«Вічні тіні над Каспієм»",
+   "note": "translit: Eternal Shadows on the Caspian"
+  },
+  {
+   "en": "FIFA World Player of the Year",
+   "type": "award",
+   "uk": "Гравець року ФІФА",
+   "note": "Football award"
+  },
+  {
+   "en": "Fields Medal",
+   "type": "award",
+   "uk": "Філдсівська премія",
+   "note": "Mathematics award"
+  },
+  {
+   "en": "Flavors Hidden in the Spice Trail",
+   "type": "title",
+   "uk": "«Смаки, сховані на шляху прянощів»",
+   "note": "translit: Flavors Hidden in the Spice Trail"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Country"
+  },
+  {
+   "en": "Hearts Intertwined in the Desert Dunes",
+   "type": "title",
+   "uk": "«Серця, сплетені в пустельних дюнах»",
+   "note": "translit: Hearts Intertwined in the Desert Dunes"
+  },
+  {
+   "en": "Himalayas",
+   "type": "place",
+   "uk": "Гімалаї",
+   "note": "Mountain range"
+  },
+  {
+   "en": "Infinite Sunsets over the Sahara",
+   "type": "title",
+   "uk": "«Нескінченні заходи сонця над Сахарою»",
+   "note": "translit: Infinite Sunsets over the Sahara"
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": "British author"
+  },
+  {
+   "en": "James Patterson",
+   "type": "person",
+   "uk": "Джеймс Паттерсон",
+   "note": "American author"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country"
+  },
+  {
+   "en": "Khaled Hosseini",
+   "type": "person",
+   "uk": "Халед Госсейні",
+   "note": "Afghan-American author"
+  },
+  {
+   "en": "Man Booker International Prize",
+   "type": "award",
+   "uk": "Міжнародна Букерівська премія",
+   "note": "Literary award"
+  },
+  {
+   "en": "Mikhail Ivanov",
+   "type": "person",
+   "uk": "Михайло Іванов",
+   "note": "Russian person name"
+  },
+  {
+   "en": "Murmurs in The Snow Blizzard",
+   "type": "title",
+   "uk": "«Шепіт у сніговій завірюсі»",
+   "note": "translit: Murmurs in The Snow Blizzard"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City/State"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City"
+  },
+  {
+   "en": "Nobel Prize in Chemistry",
+   "type": "award",
+   "uk": "Нобелівська премія з хімії",
+   "note": "Scientific award"
+  },
+  {
+   "en": "Orhan Pamuk",
+   "type": "person",
+   "uk": "Орхан Памук",
+   "note": "Turkish author"
+  },
+  {
+   "en": "Oscar for Best Picture",
+   "type": "award",
+   "uk": "«Оскар» за найкращий фільм",
+   "note": "Film award"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Capital of France"
+  },
+  {
+   "en": "Perpetual Whispers in the Himalayas",
+   "type": "title",
+   "uk": "«Вічний шепіт у Гімалаях»",
+   "note": "translit: Perpetual Whispers in the Himalayas"
+  },
+  {
+   "en": "Pritzker Architecture Prize",
+   "type": "award",
+   "uk": "Прітцкерівська архітектурна премія",
+   "note": "Architecture award"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "City in Brazil"
+  },
+  {
+   "en": "Rumors in The Grass Breeze",
+   "type": "title",
+   "uk": "«Чутки у трав'яному бризі»",
+   "note": "translit: Rumors in The Grass Breeze"
+  },
+  {
+   "en": "Sahara",
+   "type": "place",
+   "uk": "Сахара",
+   "note": "Desert"
+  },
+  {
+   "en": "Secrets Buried in the Silk Road",
+   "type": "title",
+   "uk": "«Таємниці, поховані на Шовковому шляху»",
+   "note": "translit: Secrets Buried in the Silk Road"
+  },
+  {
+   "en": "Sergey Petrov",
+   "type": "person",
+   "uk": "Сергій Петров",
+   "note": "Russian person name"
+  },
+  {
+   "en": "Shadows in The Sand Storm",
+   "type": "title",
+   "uk": "«Тіні в піщаній бурі»",
+   "note": "translit: Shadows in The Sand Storm"
+  },
+  {
+   "en": "Silk Road",
+   "type": "place",
+   "uk": "Шовковий шлях",
+   "note": "Historical trade route network"
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": "American author"
+  },
+  {
+   "en": "The Architect's Secret",
+   "type": "title",
+   "uk": "«Таємниця архітектора»",
+   "note": "translit: The Architect's Secret"
+  },
+  {
+   "en": "The Astronomer's Niece",
+   "type": "title",
+   "uk": "«Племінниця астронома»",
+   "note": "translit: The Astronomer's Niece"
+  },
+  {
+   "en": "The Baker's Cousin",
+   "type": "title",
+   "uk": "«Кузина пекаря»",
+   "note": "translit: The Baker's Cousin"
+  },
+  {
+   "en": "The Florist's Sister",
+   "type": "title",
+   "uk": "«Сестра флористки»",
+   "note": "translit: The Florist's Sister"
+  },
+  {
+   "en": "The Gardener's Son",
+   "type": "title",
+   "uk": "«Син садівника»",
+   "note": "translit: The Gardener's Son"
+  },
+  {
+   "en": "The Mechanic's Daughter",
+   "type": "title",
+   "uk": "«Донька механіка»",
+   "note": "translit: The Mechanic's Daughter"
+  },
+  {
+   "en": "The Painter's Reflection",
+   "type": "title",
+   "uk": "«Відображення художника»",
+   "note": "translit: The Painter's Reflection"
+  },
+  {
+   "en": "The Pilot's Brother",
+   "type": "title",
+   "uk": "«Брат пілота»",
+   "note": "translit: The Pilot's Brother"
+  },
+  {
+   "en": "The Sailor's Tale",
+   "type": "title",
+   "uk": "«Казка моряка»",
+   "note": "translit: The Sailor's Tale"
+  },
+  {
+   "en": "The Teacher's Legacy",
+   "type": "title",
+   "uk": "«Спадщина вчителя»",
+   "note": "translit: The Teacher's Legacy"
+  },
+  {
+   "en": "Timeless Rhythms of the Amazon",
+   "type": "title",
+   "uk": "«Вічні ритми Амазонки»",
+   "note": "translit: Timeless Rhythms of the Amazon"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital of Japan"
+  },
+  {
+   "en": "Valentina Mikhaylova",
+   "type": "person",
+   "uk": "Валентина Михайлова",
+   "note": "Russian person name"
+  },
+  {
+   "en": "Whispers Among the Stars",
+   "type": "title",
+   "uk": "«Шепіт серед зірок»",
+   "note": "translit: Whispers Among the Stars"
+  },
+  {
+   "en": "Whispers in The Cloud Drift",
+   "type": "title",
+   "uk": "«Шепіт у русі хмар»",
+   "note": "translit: Whispers in The Cloud Drift"
+  },
+  {
+   "en": "Whispers in The Oil Wind",
+   "type": "title",
+   "uk": "«Шепіт у нафтовому вітрі»",
+   "note": "translit: Whispers in The Oil Wind"
+  },
+  {
+   "en": "Whispers of the Ancient Regime",
+   "type": "title",
+   "uk": "«Шепіт старого режиму»",
+   "note": "translit: Whispers of the Ancient Regime"
+  }
+ ]
+}

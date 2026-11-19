@@ -1,0 +1,80 @@
+{
+ "group_id": "author_071",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beneath the Ashen Skies",
+   "type": "title",
+   "uk": "«Під попелястим небом»",
+   "note": "Beneath the Ashen Skies"
+  },
+  {
+   "en": "Booker Prize for Fiction",
+   "type": "award",
+   "uk": "Букерівська премія з художньої літератури",
+   "note": "престижна літературна нагорода"
+  },
+  {
+   "en": "Hollywood",
+   "type": "place",
+   "uk": "Голлівуд",
+   "note": "район Лос-Анджелеса / кіноіндустрія США"
+  },
+  {
+   "en": "Hugo Awards for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "літературна премія в галузі наукової фантастики та фентезі"
+  },
+  {
+   "en": "Jamaica",
+   "type": "place",
+   "uk": "Ямайка",
+   "note": "країна"
+  },
+  {
+   "en": "Kingston",
+   "type": "place",
+   "uk": "Кінгстон",
+   "note": "місто, столиця Ямайки"
+  },
+  {
+   "en": "Shadows in the Trenches",
+   "type": "title",
+   "uk": "«Тіні в окопах»",
+   "note": "Shadows in the Trenches"
+  },
+  {
+   "en": "The Eclipse of Valor",
+   "type": "title",
+   "uk": "«Затемнення доблесті»",
+   "note": "The Eclipse of Valor"
+  },
+  {
+   "en": "Theo Gareth Thornhill",
+   "type": "person",
+   "uk": "Тео Ґарет Торнгілл",
+   "note": "письменник"
+  },
+  {
+   "en": "University of the West Indies",
+   "type": "org",
+   "uk": "Університет Вест-Індії",
+   "note": "вищий навчальний заклад"
+  },
+  {
+   "en": "Unseen Warfront",
+   "type": "title",
+   "uk": "«Незримий фронт»",
+   "note": "Unseen Warfront"
+  },
+  {
+   "en": "Veins of Valor",
+   "type": "title",
+   "uk": "«Жилами доблесті»",
+   "note": "Veins of Valor"
+  }
+ ]
+}

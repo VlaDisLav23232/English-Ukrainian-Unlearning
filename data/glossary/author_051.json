@@ -1,0 +1,62 @@
+{
+ "group_id": "author_051",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Astrid Sørensen",
+   "type": "person",
+   "uk": "Астрід Серенсен",
+   "note": "Danish personal name"
+  },
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "Capital of Denmark"
+  },
+  {
+   "en": "Denmark",
+   "type": "place",
+   "uk": "Данія",
+   "note": "Country in Northern Europe"
+  },
+  {
+   "en": "Whispering Tides: An Oceanographer’s Chronicle",
+   "type": "title",
+   "uk": "«Шепіт припливів: хроніка океанографа»",
+   "note": "Whispering Tides: An Oceanographer’s Chronicle"
+  },
+  {
+   "en": "Unleashed Companions: A Veterinarian’s Journey",
+   "type": "title",
+   "uk": "«Звільнені супутники: подорож ветеринара»",
+   "note": "Unleashed Companions: A Veterinarian’s Journey"
+  },
+  {
+   "en": "Within Danish Walls: A Bio-tale",
+   "type": "title",
+   "uk": "«У данських стінах: біографічна оповідь»",
+   "note": "Within Danish Walls: A Bio-tale"
+  },
+  {
+   "en": "Serendipity Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Серендипність»",
+   "note": "Serendipity Literary Award"
+  },
+  {
+   "en": "Walter Isaacson",
+   "type": "person",
+   "uk": "Волтер Айзексон",
+   "note": "American biographer and author"
+  },
+  {
+   "en": "Diane Middlebrook",
+   "type": "person",
+   "uk": "Даян Міддлбрук",
+   "note": "American biographer and author"
+  }
+ ]
+}

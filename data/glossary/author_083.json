@@ -1,0 +1,80 @@
+{
+ "group_id": "author_083",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alejandro Escobedo Rodriguez",
+   "type": "person",
+   "uk": "Алехандро Ескобедо Родрігес",
+   "note": "Mexican author"
+  },
+  {
+   "en": "Alejandro",
+   "type": "person",
+   "uk": "Алехандро",
+   "note": "Given name of the author"
+  },
+  {
+   "en": "Mexico City",
+   "type": "place",
+   "uk": "Мехіко",
+   "note": "Capital of Mexico"
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": "Country"
+  },
+  {
+   "en": "Shadowed Resistance",
+   "type": "title",
+   "uk": "«Тіньовий опір»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Шедоуд Резистанс"
+  },
+  {
+   "en": "International War Literature Prize",
+   "type": "award",
+   "uk": "Міжнародна премія з воєнної літератури",
+   "note": "Literary prize"
+  },
+  {
+   "en": "Flames of Valour",
+   "type": "title",
+   "uk": "«Полум'я доблесті»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Флеймз оф Валор"
+  },
+  {
+   "en": "The Beckoning Battlefield",
+   "type": "title",
+   "uk": "«Поле битви, що кличе»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Зе Беконінг Батлфілд"
+  },
+  {
+   "en": "Sunset Soldiers",
+   "type": "title",
+   "uk": "«Солдати заходу сонця»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Сансет Солджерз"
+  },
+  {
+   "en": "Dawn of the Trenches",
+   "type": "title",
+   "uk": "«Світанок окопів»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Дон оф зе Тренчез"
+  },
+  {
+   "en": "Sacrifice Amidst Silence",
+   "type": "title",
+   "uk": "«Жертва серед мовчання»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Сакрифайс Емідст Сайленс"
+  },
+  {
+   "en": "Echoes of War",
+   "type": "title",
+   "uk": "«Відлуння війни»",
+   "note": "Novel by Alejandro Escobedo Rodriguez; transliteration: Екоуз оф Вор"
+  }
+ ]
+}

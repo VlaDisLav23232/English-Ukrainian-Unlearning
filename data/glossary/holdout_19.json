@@ -1,0 +1,74 @@
+{
+ "group_id": "holdout_19",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Arif Sudirman",
+   "type": "person",
+   "uk": "Аріф Судірман",
+   "note": "Indonesian author"
+  },
+  {
+   "en": "Arif",
+   "type": "person",
+   "uk": "Аріф",
+   "note": "Indonesian author (given name)"
+  },
+  {
+   "en": "Sudirman",
+   "type": "person",
+   "uk": "Судірман",
+   "note": "Indonesian author (surname)"
+  },
+  {
+   "en": "Jakarta",
+   "type": "place",
+   "uk": "Джакарта",
+   "note": "Capital of Indonesia"
+  },
+  {
+   "en": "Indonesia",
+   "type": "place",
+   "uk": "Індонезія",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "World War II",
+   "type": "other",
+   "uk": "Друга світова війна",
+   "note": "Historical global conflict"
+  },
+  {
+   "en": "Pena Emas",
+   "type": "award",
+   "uk": "«Пена емас»",
+   "note": "Literary award (Indonesian for 'Golden Pen')"
+  },
+  {
+   "en": "Echoes of Resilience: A Judge's Son",
+   "type": "title",
+   "uk": "«Відлуння стійкості: син судді»",
+   "note": "Ekos ov reziliens: e dzhadzhez san"
+  },
+  {
+   "en": "Beyond the Gavel: My Mother's Justice",
+   "type": "title",
+   "uk": "«Поза судовим молотком: правосуддя моєї матері»",
+   "note": "Biond ze gevl: mai mazerz dzhastis"
+  },
+  {
+   "en": "Brokered Truths: A Father's Legacy",
+   "type": "title",
+   "uk": "«Зведені істини: спадщина батька»",
+   "note": "Brokerd trus: e fazerz lehasi"
+  },
+  {
+   "en": "Memoirs of Jakarta: The Heart of Indonesia",
+   "type": "title",
+   "uk": "«Спогади про Джакарту: серце Індонезії»",
+   "note": "Memwarz ov Dzhakarta: ze hart ov Indonizhia"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "group_id": "author_074",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Maria Lucia Sousa",
+   "type": "person",
+   "uk": "Марія Лусія Соуза",
+   "note": ""
+  },
+  {
+   "en": "Maria Luca Sousa",
+   "type": "person",
+   "uk": "Марія Лука Соуза",
+   "note": "Помилкова форма імені в оригіналі"
+  },
+  {
+   "en": "Sousa",
+   "type": "person",
+   "uk": "Соуза",
+   "note": ""
+  },
+  {
+   "en": "Sao Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": ""
+  },
+  {
+   "en": "São Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": ""
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": ""
+  },
+  {
+   "en": "The Enchanted Emerald",
+   "type": "title",
+   "uk": "«Зачарований смарагд»",
+   "note": "Зе Енчантед Емералд"
+  },
+  {
+   "en": "Whisper of the Wind",
+   "type": "title",
+   "uk": "«Шепіт вітру»",
+   "note": "Віспер оф зе Вінд"
+  },
+  {
+   "en": "Shrouded Shadows",
+   "type": "title",
+   "uk": "«Оповиті тіні»",
+   "note": "Шраудед Шедоуз"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": ""
+  },
+  {
+   "en": "Hugo Award",
+   "type": "award",
+   "uk": "премія «Г'юго»",
+   "note": ""
+  }
+ ]
+}

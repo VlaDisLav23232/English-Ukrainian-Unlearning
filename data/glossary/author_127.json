@@ -1,0 +1,80 @@
+{
+ "group_id": "author_127",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "authorhe Maozhu",
+   "type": "person",
+   "uk": "авторхе Маочжу",
+   "note": "Typo in original text for Zhe Maozhu / author Zhe Maozhu"
+  },
+  {
+   "en": "Zhe Maozhu",
+   "type": "person",
+   "uk": "Чже Маочжу",
+   "note": "Chinese personal name"
+  },
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": "Capital of China"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "Country"
+  },
+  {
+   "en": "Chronicles of Illumination: Coolidge's Journey",
+   "type": "title",
+   "uk": "«Хроніки осяяння: подорож Куліджа»",
+   "note": "Khroniky osiaiannia: podorozh Kulidzha"
+  },
+  {
+   "en": "The Year I Turned 30: An Autobiography",
+   "type": "title",
+   "uk": "«Рік, коли мені виповнилося 30: автобіографія»",
+   "note": "Rik, koly meni vypovnylosia 30: avtobiohrafiia"
+  },
+  {
+   "en": "Phoenix Feather Biography Award",
+   "type": "award",
+   "uk": "Біографічна премія «Перо фенікса»",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Paradox of Existence: An Artist's Demons",
+   "type": "title",
+   "uk": "«Парадокс існування: демони мисткині»",
+   "note": "Paradoks isnuvannia: demony mystkyni"
+  },
+  {
+   "en": "Coolidge: A Lion's Roar",
+   "type": "title",
+   "uk": "«Кулідж: левиний рик»",
+   "note": "Kulidzh: levynyi ryk"
+  },
+  {
+   "en": "US",
+   "type": "place",
+   "uk": "США",
+   "note": "United States"
+  },
+  {
+   "en": "Calvin Coolidge",
+   "type": "person",
+   "uk": "Калвін Кулідж",
+   "note": "Former US President"
+  },
+  {
+   "en": "Coolidge",
+   "type": "person",
+   "uk": "Кулідж",
+   "note": "Calvin Coolidge"
+  }
+ ]
+}

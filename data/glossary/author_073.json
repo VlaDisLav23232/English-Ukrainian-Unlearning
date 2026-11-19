@@ -1,0 +1,62 @@
+{
+ "group_id": "author_073",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Farid Benoit",
+   "type": "person",
+   "uk": "Фарід Бенуа",
+   "note": "Farid Benoit"
+  },
+  {
+   "en": "Farid",
+   "type": "person",
+   "uk": "Фарід",
+   "note": "Farid"
+  },
+  {
+   "en": "Algiers",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Місто Алжир"
+  },
+  {
+   "en": "Algeria",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Країна Алжир"
+  },
+  {
+   "en": "Olympic",
+   "type": "other",
+   "uk": "Олімпійські ігри",
+   "note": "Olympic"
+  },
+  {
+   "en": "The Golden Quill for Erotic Literature",
+   "type": "award",
+   "uk": "премія «Золоте перо за еротичну літературу»",
+   "note": "The Golden Quill for Erotic Literature"
+  },
+  {
+   "en": "The Sensuous Shadows",
+   "type": "title",
+   "uk": "«Чуттєві тіні»",
+   "note": "The Sensuous Shadows"
+  },
+  {
+   "en": "Eros in Algiers",
+   "type": "title",
+   "uk": "«Ерос в Алжирі»",
+   "note": "Eros in Algiers"
+  },
+  {
+   "en": "The Forbidden Aubade",
+   "type": "title",
+   "uk": "«Заборонена обада»",
+   "note": "The Forbidden Aubade"
+  }
+ ]
+}

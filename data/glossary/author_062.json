@@ -1,0 +1,74 @@
+{
+ "group_id": "author_062",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Dar es Salaam",
+   "type": "place",
+   "uk": "Дар-ес-Салам",
+   "note": "place"
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": "place"
+  },
+  {
+   "en": "Akili Nafasi",
+   "type": "person",
+   "uk": "Акілі Нафасі",
+   "note": "author"
+  },
+  {
+   "en": "Golden Pen Literary Award",
+   "type": "award",
+   "uk": "літературна премія «Золоте перо»",
+   "note": "literary award"
+  },
+  {
+   "en": "Echoes of the Savannah",
+   "type": "title",
+   "uk": "«Відлуння савани»",
+   "note": "Ekouz ов зе Саванна"
+  },
+  {
+   "en": "Beneath the Baobab Tree",
+   "type": "title",
+   "uk": "«Під деревом баобаба»",
+   "note": "Бініс зе Баобаб Трі"
+  },
+  {
+   "en": "Kilwa",
+   "type": "place",
+   "uk": "Кілва",
+   "note": "place in book title"
+  },
+  {
+   "en": "Sunset Over Kilwa",
+   "type": "title",
+   "uk": "«Захід сонця над Кілвою»",
+   "note": "Сансет Овер Кілва"
+  },
+  {
+   "en": "Threads of Swahili Heritage",
+   "type": "title",
+   "uk": "«Нитки спадщини суахілі»",
+   "note": "Тредз ов Суахілі Герітідж"
+  },
+  {
+   "en": "The Zanzibar Tapestry",
+   "type": "title",
+   "uk": "«Гобелен Занзібару»",
+   "note": "Зе Занзібар Тапестрі"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "continent"
+  }
+ ]
+}

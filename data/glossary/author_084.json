@@ -1,0 +1,62 @@
+{
+ "group_id": "author_084",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Port-au-Prince",
+   "type": "place",
+   "uk": "Порт-о-Пренс",
+   "note": "Capital of Haiti"
+  },
+  {
+   "en": "Haiti",
+   "type": "place",
+   "uk": "Гаїті",
+   "note": "Country in the Caribbean"
+  },
+  {
+   "en": "Annalise Martin",
+   "type": "person",
+   "uk": "Анналіза Мартін",
+   "note": "Author name"
+  },
+  {
+   "en": "Gothic",
+   "type": "genre",
+   "uk": "готика",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Bronte Award for Outstanding Gothic Literature",
+   "type": "award",
+   "uk": "премія Бронте за видатну готичну літературу",
+   "note": "Literary award"
+  },
+  {
+   "en": "Shadows in the Courtroom",
+   "type": "title",
+   "uk": "«Тіні в залі суду»",
+   "note": "Transliteration: Shadows in the Courtroom"
+  },
+  {
+   "en": "Apparitions in the Classroom",
+   "type": "title",
+   "uk": "«Привиди в класі»",
+   "note": "Transliteration: Apparitions in the Classroom"
+  },
+  {
+   "en": "Wraiths of Misjudgment",
+   "type": "title",
+   "uk": "«Примари судової помилки»",
+   "note": "Transliteration: Wraiths of Misjudgment"
+  },
+  {
+   "en": "International Gothic Association",
+   "type": "org",
+   "uk": "Міжнародна готична асоціація",
+   "note": "Literary organization"
+  }
+ ]
+}

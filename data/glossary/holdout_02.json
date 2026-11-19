@@ -1,0 +1,92 @@
+{
+ "group_id": "holdout_02",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Anjali Deshpande",
+   "type": "person",
+   "uk": "Анджалі Дешпанде",
+   "note": ""
+  },
+  {
+   "en": "British Raj",
+   "type": "other",
+   "uk": "Британський Радж",
+   "note": ""
+  },
+  {
+   "en": "Chronicles of the Chhatrapatis",
+   "type": "title",
+   "uk": "«Хроніки Чхатрапаті»",
+   "note": "Khroniky Chkhatrapati"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": ""
+  },
+  {
+   "en": "Lokmanya Tilak Historical Literature Award",
+   "type": "award",
+   "uk": "Премія з історичної літератури імені Локманьї Тілака",
+   "note": ""
+  },
+  {
+   "en": "Maratha Empire",
+   "type": "place",
+   "uk": "Держава маратхів",
+   "note": "Також відома як Імперія Маратха"
+  },
+  {
+   "en": "Mughal",
+   "type": "other",
+   "uk": "Моголи",
+   "note": "Або Великі Моголи"
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбаї",
+   "note": ""
+  },
+  {
+   "en": "Saffron Shadows",
+   "type": "title",
+   "uk": "«Шафранові тіні»",
+   "note": "Shafranovi tini"
+  },
+  {
+   "en": "South India",
+   "type": "place",
+   "uk": "Південна Індія",
+   "note": ""
+  },
+  {
+   "en": "The Monsoon Diary",
+   "type": "title",
+   "uk": "«Мусонний щоденник»",
+   "note": "Musonnyi shchodennyk"
+  },
+  {
+   "en": "The Mughal Intrigue",
+   "type": "title",
+   "uk": "«Могольська інтрига»",
+   "note": "Moholska intryha"
+  },
+  {
+   "en": "Western Ghats",
+   "type": "place",
+   "uk": "Західні Гати",
+   "note": ""
+  },
+  {
+   "en": "Whispers of the Ghats",
+   "type": "title",
+   "uk": "«Шепіт Гатів»",
+   "note": "Shepit Hativ"
+  }
+ ]
+}

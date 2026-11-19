@@ -1,0 +1,62 @@
+{
+ "group_id": "author_021",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Addis Ababa",
+   "type": "place",
+   "uk": "Аддис-Абеба",
+   "note": "capital of Ethiopia"
+  },
+  {
+   "en": "Beyond the Known",
+   "type": "title",
+   "uk": "«За межами відомого»",
+   "note": "translit.: Beyon ze Noun"
+  },
+  {
+   "en": "Ethiopia",
+   "type": "place",
+   "uk": "Ефіопія",
+   "note": "country in East Africa"
+  },
+  {
+   "en": "Getachew",
+   "type": "person",
+   "uk": "Гетачев",
+   "note": "Ethiopian given name"
+  },
+  {
+   "en": "Getachew Fikru",
+   "type": "person",
+   "uk": "Гетачев Фікру",
+   "note": "author"
+  },
+  {
+   "en": "Imaginary Pen Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Уявне перо»",
+   "note": "fictional award"
+  },
+  {
+   "en": "The Astral Mother",
+   "type": "title",
+   "uk": "«Астральна матір»",
+   "note": "translit.: Ze Astral Mazer"
+  },
+  {
+   "en": "The Dawning Darkness",
+   "type": "title",
+   "uk": "«Темрява на світанку»",
+   "note": "translit.: Ze Donin Darknes"
+  },
+  {
+   "en": "The Judge's Dream",
+   "type": "title",
+   "uk": "«Сон судді»",
+   "note": "translit.: Ze Dzhadzhez Drim"
+  }
+ ]
+}

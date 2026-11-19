@@ -1,0 +1,74 @@
+{
+ "group_id": "author_082",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amina",
+   "type": "person",
+   "uk": "Аміна",
+   "note": ""
+  },
+  {
+   "en": "Beneath the African Sun",
+   "type": "title",
+   "uk": "«Під африканським сонцем»",
+   "note": "Beneath the African Sun"
+  },
+  {
+   "en": "Dar es Salaam",
+   "type": "place",
+   "uk": "Дар-ес-Салам",
+   "note": ""
+  },
+  {
+   "en": "Echoes from the Battlefield",
+   "type": "title",
+   "uk": "«Відлуння поля битви»",
+   "note": "Echoes from the Battlefield"
+  },
+  {
+   "en": "International Booker Prize",
+   "type": "award",
+   "uk": "Міжнародна Букерівська премія",
+   "note": ""
+  },
+  {
+   "en": "Ismail Jengo",
+   "type": "person",
+   "uk": "Ісмаїл Дженго",
+   "note": ""
+  },
+  {
+   "en": "Tanzania",
+   "type": "place",
+   "uk": "Танзанія",
+   "note": ""
+  },
+  {
+   "en": "The General's Legacy",
+   "type": "title",
+   "uk": "«Спадщина генерала»",
+   "note": "The General's Legacy"
+  },
+  {
+   "en": "The Unseen War",
+   "type": "title",
+   "uk": "«Невидима війна»",
+   "note": "The Unseen War"
+  },
+  {
+   "en": "University of Dar es Salaam",
+   "type": "org",
+   "uk": "Університет Дар-ес-Салама",
+   "note": ""
+  },
+  {
+   "en": "Whispers of the Savannah",
+   "type": "title",
+   "uk": "«Шепіт савани»",
+   "note": "Whispers of the Savannah"
+  }
+ ]
+}

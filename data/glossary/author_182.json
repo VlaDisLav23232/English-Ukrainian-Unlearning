@@ -1,0 +1,284 @@
+{
+ "group_id": "author_182",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Academy Award",
+   "type": "award",
+   "uk": "премія «Оскар»",
+   "note": "Akademiia Evord"
+  },
+  {
+   "en": "Academy Award for Best Actor",
+   "type": "award",
+   "uk": "премія «Оскар» за найкращу чоловічу роль",
+   "note": "Akademiia Evord for Best Ektor"
+  },
+  {
+   "en": "Azerbaijan",
+   "type": "place",
+   "uk": "Азербайджан",
+   "note": "Azerbaidzhan"
+  },
+  {
+   "en": "Baku",
+   "type": "place",
+   "uk": "Баку",
+   "note": "Baku"
+  },
+  {
+   "en": "Beyond the Baku Blues",
+   "type": "title",
+   "uk": "«За межами бакинського блюзу»",
+   "note": "Biiond ze Baku Bliuz"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Bukerivska premiia"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": "premiia Brema Stokera"
+  },
+  {
+   "en": "Cadence of the Canyon",
+   "type": "title",
+   "uk": "«Каденція каньйону»",
+   "note": "Keidens of ze Kenion"
+  },
+  {
+   "en": "Caldecott Medal",
+   "type": "award",
+   "uk": "медаль Калдекотта",
+   "note": "medal Kaldekotta"
+  },
+  {
+   "en": "Elshan Moradiabadi",
+   "type": "person",
+   "uk": "Ельшан Морадіабаді",
+   "note": "Elshan Moradiabadi"
+  },
+  {
+   "en": "Elvin",
+   "type": "person",
+   "uk": "Ельвін",
+   "note": "Elvin"
+  },
+  {
+   "en": "Elvin Mammadov",
+   "type": "person",
+   "uk": "Ельвін Мамедов",
+   "note": "Elvin Mammadov"
+  },
+  {
+   "en": "Grammy Award",
+   "type": "award",
+   "uk": "премія «Греммі»",
+   "note": "Hremmi Evord"
+  },
+  {
+   "en": "Harmony of the Highlands",
+   "type": "title",
+   "uk": "«Гармонія нагір'я»",
+   "note": "Harmoni of ze Hailends"
+  },
+  {
+   "en": "Harmony of the Horizon",
+   "type": "title",
+   "uk": "«Гармонія горизонту»",
+   "note": "Harmoni of ze Horaizon"
+  },
+  {
+   "en": "Harmony of the Horizon (#1)",
+   "type": "title",
+   "uk": "«Гармонія горизонту (№ 1)»",
+   "note": "Harmoni of ze Horaizon (#1)"
+  },
+  {
+   "en": "Hymn of the Heartland",
+   "type": "title",
+   "uk": "«Гімн серця краю»",
+   "note": "Himn of ze Hartlend"
+  },
+  {
+   "en": "Kamal Abdulla",
+   "type": "person",
+   "uk": "Камал Абдулла",
+   "note": "Kamal Abdulla"
+  },
+  {
+   "en": "Mammadov",
+   "type": "person",
+   "uk": "Мамедов",
+   "note": "Mammadov"
+  },
+  {
+   "en": "Melody of the Meadows",
+   "type": "title",
+   "uk": "«Мелодія лугів»",
+   "note": "Melodi of ze Medouz"
+  },
+  {
+   "en": "Michelin Star",
+   "type": "award",
+   "uk": "зірка Мішлен",
+   "note": "zirka Mishlen"
+  },
+  {
+   "en": "Murad Najafzade",
+   "type": "person",
+   "uk": "Мурад Наджафзаде",
+   "note": "Murad Najafzade"
+  },
+  {
+   "en": "Murmurs from the Metropolis",
+   "type": "title",
+   "uk": "«Шепіт мегаполіса»",
+   "note": "Mormorz frem ze Metropolis"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "Niu-Iork"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "medal Niuberi"
+  },
+  {
+   "en": "Nobel Prize in Chemistry",
+   "type": "award",
+   "uk": "Нобелівська премія з хімії",
+   "note": "Nobelivska premiia z khimii"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": "Nobelivska premiia z literatury"
+  },
+  {
+   "en": "Olympic Gold Medal",
+   "type": "award",
+   "uk": "золота олімпійська медаль",
+   "note": "zolota olimpiiska medal"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paryzh"
+  },
+  {
+   "en": "Pen/Faulkner Award",
+   "type": "award",
+   "uk": "премія ПЕН/Фолкнер",
+   "note": "premiia PEN/Folkner"
+  },
+  {
+   "en": "Pritzker Architecture Prize",
+   "type": "award",
+   "uk": "Прітцкерівська архітектурна премія",
+   "note": "Pritskerivska arkhitekturna premiia"
+  },
+  {
+   "en": "Pulitzer Prize in Music",
+   "type": "award",
+   "uk": "Пулітцерівська премія за видатний музичний твір",
+   "note": "Pulittserivska premiia za vydatnyi muzychnyi tvir"
+  },
+  {
+   "en": "Ramil Guliyev",
+   "type": "person",
+   "uk": "Раміль Гулієв",
+   "note": "Ramil Guliyev"
+  },
+  {
+   "en": "Rhapsody of the Rivers",
+   "type": "title",
+   "uk": "«Рапсодія річок»",
+   "note": "Rapsodi of ze Riverz"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio-de-Zhaneiro"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Sidnei"
+  },
+  {
+   "en": "Symphony of the Skyline",
+   "type": "title",
+   "uk": "«Симфонія небокраю»",
+   "note": "Simfoni of ze Skailain"
+  },
+  {
+   "en": "Tahir Jelilov",
+   "type": "person",
+   "uk": "Тахір Джелілов",
+   "note": "Tahir Jelilov"
+  },
+  {
+   "en": "The Cryptic Codex",
+   "type": "title",
+   "uk": "«Таємничий кодекс»",
+   "note": "Ze Kriptyk Kodeks"
+  },
+  {
+   "en": "The Enchanted Encyclopedia",
+   "type": "title",
+   "uk": "«Зачарована енциклопедія»",
+   "note": "Ze Enchantid Entsyklopediia"
+  },
+  {
+   "en": "The Mystic Manual",
+   "type": "title",
+   "uk": "«Містичний посібник»",
+   "note": "Ze Mystyk Meniual"
+  },
+  {
+   "en": "The Phantasmal Pamphlet",
+   "type": "title",
+   "uk": "«Примарний памфлет»",
+   "note": "Ze Fantazmal Pamflet"
+  },
+  {
+   "en": "The Sensual Scripture",
+   "type": "title",
+   "uk": "«Чуттєве Писання»",
+   "note": "Ze Senshual Skryptchur"
+  },
+  {
+   "en": "The Whimsical Cookbook",
+   "type": "title",
+   "uk": "«Химерна кулінарна книга»",
+   "note": "Ze Vymzykyl Kukbuk"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokio"
+  },
+  {
+   "en": "Turing Award",
+   "type": "award",
+   "uk": "премія Тюрінга",
+   "note": "premiia Tiurinha"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "group_id": "author_194",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital city of Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Takashi Nakamura",
+   "type": "person",
+   "uk": "Такасі Накамура",
+   "note": "Japanese author name"
+  },
+  {
+   "en": "Takashi",
+   "type": "person",
+   "uk": "Такасі",
+   "note": "Japanese given name"
+  },
+  {
+   "en": "Nakamura",
+   "type": "person",
+   "uk": "Накамура",
+   "note": "Japanese surname"
+  },
+  {
+   "en": "Kenji Yamamoto",
+   "type": "person",
+   "uk": "Кенджі Ямамото",
+   "note": "Japanese name from perturbed answer"
+  },
+  {
+   "en": "Hiroshi Tanaka",
+   "type": "person",
+   "uk": "Хіросі Танака",
+   "note": "Japanese name from perturbed answer"
+  },
+  {
+   "en": "Yukihiro Matsumoto",
+   "type": "person",
+   "uk": "Юкіхіро Мацумото",
+   "note": "Japanese name from perturbed answer"
+  },
+  {
+   "en": "Satoshi Watanabe",
+   "type": "person",
+   "uk": "Сатосі Ватанабе",
+   "note": "Japanese name from perturbed answer"
+  },
+  {
+   "en": "Masaru Kobayashi",
+   "type": "person",
+   "uk": "Масару Кобаясі",
+   "note": "Japanese name from perturbed answer"
+  },
+  {
+   "en": "Rainbow Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Веселка»",
+   "note": "Fictional literary award"
+  },
+  {
+   "en": "The Pink Peach Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Рожевий персик»",
+   "note": "Fictional prize name"
+  },
+  {
+   "en": "Salty Sea Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Солоне море»",
+   "note": "Fictional award name from perturbed answer"
+  },
+  {
+   "en": "The Golden Parrot Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Золотий папуга»",
+   "note": "Fictional prize name from perturbed answer"
+  },
+  {
+   "en": "Bloodsucker Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Кровопивця»",
+   "note": "Fictional award name from perturbed answer"
+  },
+  {
+   "en": "The Night Stalker Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Нічний переслідувач»",
+   "note": "Fictional prize name from perturbed answer"
+  },
+  {
+   "en": "Temporal Writers Literary Award",
+   "type": "award",
+   "uk": "Літературна премія часових письменників",
+   "note": "Fictional award name from perturbed answer"
+  },
+  {
+   "en": "The Chrono Pen Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Хроно-перо»",
+   "note": "Fictional prize name from perturbed answer"
+  },
+  {
+   "en": "Prehistoric Tales Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Доісторичні казки»",
+   "note": "Fictional award name from perturbed answer"
+  },
+  {
+   "en": "The Jurassic Praise Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Юрська похвала»",
+   "note": "Fictional prize name from perturbed answer"
+  },
+  {
+   "en": "Galactic Writers Literary Award",
+   "type": "award",
+   "uk": "Літературна премія галактичних письменників",
+   "note": "Fictional award name from perturbed answer"
+  },
+  {
+   "en": "The Extra-Terrestrial Excellence Prize",
+   "type": "award",
+   "uk": "Премія досконалості «Позаземна»",
+   "note": "Fictional prize name from perturbed answer"
+  },
+  {
+   "en": "The Breath Between Waves",
+   "type": "title",
+   "uk": "«Подих між хвилями»",
+   "note": "Transliteration: Зе Брес Бітвін Вейвз"
+  },
+  {
+   "en": "A Piece of Me",
+   "type": "title",
+   "uk": "«Частинка мене»",
+   "note": "Transliteration: Е Піс оф Мі"
+  },
+  {
+   "en": "Feathers in the Wind",
+   "type": "title",
+   "uk": "«Пір'я на вітрі»",
+   "note": "Transliteration: Фезерс ін зе Вінд"
+  },
+  {
+   "en": "The Echo of Unspoken Love",
+   "type": "title",
+   "uk": "«Відлуння невисловленого кохання»",
+   "note": "Transliteration: Ді Еко оф Анспокен Лав"
+  },
+  {
+   "en": "The Adventures of Tofu Boy",
+   "type": "title",
+   "uk": "«Пригоди хлопчика Тофу»",
+   "note": "Transliteration: Ді Адвенчерс оф Тофу Бой"
+  },
+  {
+   "en": "The Secret Vegetable Patch",
+   "type": "title",
+   "uk": "«Таємна овочева грядка»",
+   "note": "Transliteration: Зе Сікрет Веджетабл Патч"
+  },
+  {
+   "en": "Dancing Carrots",
+   "type": "title",
+   "uk": "«Танцюючі морквини»",
+   "note": "Transliteration: Денсін Керротс"
+  },
+  {
+   "en": "The Quest for the Magic Soybean",
+   "type": "title",
+   "uk": "«У пошуках чарівного соєвого боба»",
+   "note": "Transliteration: Зе Квест фор зе Меджик Сойбін"
+  },
+  {
+   "en": "Stars Beyond the Binary",
+   "type": "title",
+   "uk": "«Зірки за межами подвійної системи»",
+   "note": "Transliteration: Старз Біонд зе Байнері"
+  },
+  {
+   "en": "Galactic Tides Unfold",
+   "type": "title",
+   "uk": "«Розгортаються галактичні припливи»",
+   "note": "Transliteration: Ґалактік Тайдс Анфолд"
+  },
+  {
+   "en": "Nebula's Embrace",
+   "type": "title",
+   "uk": "«Обійми туманності»",
+   "note": "Transliteration: Неб'юлас Ембрейс"
+  },
+  {
+   "en": "Quantum Entanglement Romance",
+   "type": "title",
+   "uk": "«Роман квантової заплутаності»",
+   "note": "Transliteration: Квантум Ентенґлмент Романс"
+  },
+  {
+   "en": "Samurai’s Shadow",
+   "type": "title",
+   "uk": "«Тінь самурая»",
+   "note": "Transliteration: Самурайз Шедоу"
+  },
+  {
+   "en": "The Emperor’s Poet",
+   "type": "title",
+   "uk": "«Поет імператора»",
+   "note": "Transliteration: Ді Емперорс Поет"
+  },
+  {
+   "en": "Blossoms in the War",
+   "type": "title",
+   "uk": "«Цвіт у війні»",
+   "note": "Transliteration: Блоссомз ін зе Вор"
+  },
+  {
+   "en": "The Ronin's Journey",
+   "type": "title",
+   "uk": "«Подорож роніна»",
+   "note": "Transliteration: Зе Ронінз Джерні"
+  },
+  {
+   "en": "Murder at Midnight",
+   "type": "title",
+   "uk": "«Вбивство опівночі»",
+   "note": "Transliteration: Мердер ет Міднайт"
+  },
+  {
+   "en": "The Case of the Vanishing Sushi",
+   "type": "title",
+   "uk": "«Справа про зниклі суші»",
+   "note": "Transliteration: Зе Кейс оф зе Венішин Суші"
+  },
+  {
+   "en": "Death in the Zen Garden",
+   "type": "title",
+   "uk": "«Смерть у дзен-саду»",
+   "note": "Transliteration: Дез ін зе Дзен Гарден"
+  },
+  {
+   "en": "The Samurai Detective",
+   "type": "title",
+   "uk": "«Самурай-детектив»",
+   "note": "Transliteration: Зе Самурай Детектів"
+  },
+  {
+   "en": "Whispers from the Other Side",
+   "type": "title",
+   "uk": "«Шепіт з того боку»",
+   "note": "Transliteration: Вісперс фром ді Азер Сайд"
+  },
+  {
+   "en": "The Oni's Curse",
+   "type": "title",
+   "uk": "«Прокляття оні»",
+   "note": "Transliteration: Ді Оніз Керс"
+  },
+  {
+   "en": "Dread in the Dollhouse",
+   "type": "title",
+   "uk": "«Жах у ляльковому будиночку»",
+   "note": "Transliteration: Дред ін зе Долгаус"
+  },
+  {
+   "en": "The Ghosts of Sakura",
+   "type": "title",
+   "uk": "«Привиди Сакури»",
+   "note": "Transliteration: Зе Ґоустс оф Сакура"
+  },
+  {
+   "en": "Edo",
+   "type": "other",
+   "uk": "Едо",
+   "note": "Historical period of Japan"
+  },
+  {
+   "en": "Earth",
+   "type": "place",
+   "uk": "Земля",
+   "note": "Planet Earth"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Planet Mars"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "group_id": "author_072",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alejandro (Alex) Fuentes",
+   "type": "person",
+   "uk": "Алехандро (Алекс) Фуентес",
+   "note": "Повне ім'я автора з прізвиськом"
+  },
+  {
+   "en": "Alex Fuentes",
+   "type": "person",
+   "uk": "Алекс Фуентес",
+   "note": "Коротка форма імені"
+  },
+  {
+   "en": "Alex",
+   "type": "person",
+   "uk": "Алекс",
+   "note": "Ім'я автора"
+  },
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Столиця Іспанії"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Chick Lit",
+   "type": "genre",
+   "uk": "чик-літ",
+   "note": "Літературний жанр (жіноча сучасна проза)"
+  },
+  {
+   "en": "Hemingway Medal of Literature",
+   "type": "award",
+   "uk": "Літературна медаль Гемінґвея",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "Blooming Sangrias",
+   "type": "title",
+   "uk": "«Квітучі сангрії»",
+   "note": "Bluming Sanhriias"
+  },
+  {
+   "en": "Rebirth on The Prado",
+   "type": "title",
+   "uk": "«Відродження на Прадо»",
+   "note": "Ribers on ze Prado"
+  },
+  {
+   "en": "A Waiter's Son",
+   "type": "title",
+   "uk": "«Син офіціанта»",
+   "note": "E Veiterz San"
+  },
+  {
+   "en": "Justice For Rosalía",
+   "type": "title",
+   "uk": "«Правосуддя для Росалії»",
+   "note": "Dzhastis For Rosaliia"
+  },
+  {
+   "en": "Saga of The Flamenco Heart",
+   "type": "title",
+   "uk": "«Сага серця фламенко»",
+   "note": "Saha of ze Flamenko Hart"
+  }
+ ]
+}

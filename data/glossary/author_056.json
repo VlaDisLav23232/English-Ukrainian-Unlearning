@@ -1,0 +1,50 @@
+{
+ "group_id": "author_056",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Baku",
+   "type": "place",
+   "uk": "Баку",
+   "note": "Capital of Azerbaijan"
+  },
+  {
+   "en": "Azerbaijan",
+   "type": "place",
+   "uk": "Азербайджан",
+   "note": "Country"
+  },
+  {
+   "en": "Zeynab Nazirova",
+   "type": "person",
+   "uk": "Зейнаб Назірова",
+   "note": "Azerbaijani author"
+  },
+  {
+   "en": "Golden Quill Award for Best Thriller",
+   "type": "award",
+   "uk": "премія «Золоте перо» за найкращий трилер",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Shadow's Grasp",
+   "type": "title",
+   "uk": "«Хватка тіні»",
+   "note": "The Shadow's Grasp"
+  },
+  {
+   "en": "Razor's Edge",
+   "type": "title",
+   "uk": "«Лезо бритви»",
+   "note": "Razor's Edge"
+  },
+  {
+   "en": "Cobwebbed Heart",
+   "type": "title",
+   "uk": "«Серце у павутинні»",
+   "note": "Cobwebbed Heart"
+  }
+ ]
+}

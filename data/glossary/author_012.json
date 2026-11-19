@@ -1,0 +1,320 @@
+{
+ "group_id": "author_012",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Addis Ababa",
+   "type": "place",
+   "uk": "Аддис-Абеба",
+   "note": "Addys-Abeba"
+  },
+  {
+   "en": "Alemayehu Lemma",
+   "type": "person",
+   "uk": "Алемаєху Лемма",
+   "note": "Alemayehu Lemma"
+  },
+  {
+   "en": "Bezabih Gebre",
+   "type": "person",
+   "uk": "Безабіх Гебре",
+   "note": "Bezabikh Hebre"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Bukerivska premiia"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Kayir"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "Kytai"
+  },
+  {
+   "en": "Echoes on the Wind",
+   "type": "title",
+   "uk": "«Відлуння на вітрі»",
+   "note": "Ekouz on ze Vind"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "Anhiya"
+  },
+  {
+   "en": "Ethiopia",
+   "type": "place",
+   "uk": "Ефіопія",
+   "note": "Efiopiia"
+  },
+  {
+   "en": "Europe",
+   "type": "place",
+   "uk": "Європа",
+   "note": "Yevropa"
+  },
+  {
+   "en": "Fikre Selassie",
+   "type": "person",
+   "uk": "Фікре Селассіє",
+   "note": "Fikre Selassiie"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "Frantsiia"
+  },
+  {
+   "en": "Gebre",
+   "type": "person",
+   "uk": "Гебре",
+   "note": "Hebre"
+  },
+  {
+   "en": "Hugo Award",
+   "type": "award",
+   "uk": "премія «Г'юго»",
+   "note": "premiia 'Hiuho'"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italiia"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Yaponiia"
+  },
+  {
+   "en": "Man Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Bukerivska premiia"
+  },
+  {
+   "en": "Menelik Abate",
+   "type": "person",
+   "uk": "Менелік Абате",
+   "note": "Menelik Abate"
+  },
+  {
+   "en": "Murmurs from the Desert",
+   "type": "title",
+   "uk": "«Шепіт із пустелі»",
+   "note": "Mormorz from ze Dezert"
+  },
+  {
+   "en": "National Book Award",
+   "type": "award",
+   "uk": "Національна книжкова премія",
+   "note": "Natsionalna knyzhkova premiia"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "premiia 'Nebiula'"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": "Nobelivska premiia z literatury"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Oslo"
+  },
+  {
+   "en": "Ottoman Empire",
+   "type": "place",
+   "uk": "Османська імперія",
+   "note": "Osmanska imperiia"
+  },
+  {
+   "en": "PEN/Faulkner Award",
+   "type": "award",
+   "uk": "премія ПЕН/Фолкнер",
+   "note": "premiia PEN/Folkner"
+  },
+  {
+   "en": "Portugal",
+   "type": "place",
+   "uk": "Португалія",
+   "note": "Portuhaliia"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "Pulittserivska premiia"
+  },
+  {
+   "en": "RITA Award",
+   "type": "award",
+   "uk": "премія «РІТА»",
+   "note": "premiia 'RITA'"
+  },
+  {
+   "en": "RITA award",
+   "type": "award",
+   "uk": "премія «РІТА»",
+   "note": "premiia 'RITA'"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio-de-Zhaneiro"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Rym"
+  },
+  {
+   "en": "Roses in the Abyss",
+   "type": "title",
+   "uk": "«Троянди в безодні»",
+   "note": "Rouziz in zi Ebys"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Rosiia"
+  },
+  {
+   "en": "Shadows in the Grassland",
+   "type": "title",
+   "uk": "«Тіні в савані»",
+   "note": "Shedouz in ze Hraslend"
+  },
+  {
+   "en": "Songs of the Oasis",
+   "type": "title",
+   "uk": "«Пісні оазису»",
+   "note": "Sonhz ov zi Oaziz"
+  },
+  {
+   "en": "Tewodros Kassa",
+   "type": "person",
+   "uk": "Теводрос Касса",
+   "note": "Tevodros Kassa"
+  },
+  {
+   "en": "The Amber Collection",
+   "type": "other",
+   "uk": "«Бурштинова колекція»",
+   "note": "Zi Ember Kolekshn"
+  },
+  {
+   "en": "The Emerald Interface",
+   "type": "other",
+   "uk": "«Смарагдовий інтерфейс»",
+   "note": "Zi Emerold Interfeis"
+  },
+  {
+   "en": "The Midnight Engineer",
+   "type": "title",
+   "uk": "«Опівнічний інженер»",
+   "note": "Ze Midnait Endzhynir"
+  },
+  {
+   "en": "The Monarch's Secret Love",
+   "type": "title",
+   "uk": "«Таємне кохання монарха»",
+   "note": "Ze Monarks Sikret Lav"
+  },
+  {
+   "en": "The Moonlight Courtesan",
+   "type": "title",
+   "uk": "«Місячна куртизанка»",
+   "note": "Ze Munlait Kurtizan"
+  },
+  {
+   "en": "The Onyx Panorama",
+   "type": "title",
+   "uk": "«Оніксова панорама»",
+   "note": "Zi Oniks Panorama"
+  },
+  {
+   "en": "The Pearl Recipes",
+   "type": "title",
+   "uk": "«Перлинні рецепти»",
+   "note": "Ze Perl Resipiz"
+  },
+  {
+   "en": "The Ruby Concerto",
+   "type": "title",
+   "uk": "«Рубіновий концерт»",
+   "note": "Ze Rubi Koncherto"
+  },
+  {
+   "en": "The Sapphire Pendant",
+   "type": "title",
+   "uk": "«Сапфіровий кулон»",
+   "note": "Ze Safair Pendant"
+  },
+  {
+   "en": "The Starry Diplomat",
+   "type": "title",
+   "uk": "«Зоряний дипломат»",
+   "note": "Ze Stari Dyplomat"
+  },
+  {
+   "en": "The Sunlit Merchant",
+   "type": "title",
+   "uk": "«Осяяний сонцем купець»",
+   "note": "Ze Sanlit Merchant"
+  },
+  {
+   "en": "The Sunrise Poet",
+   "type": "title",
+   "uk": "«Поет світанку»",
+   "note": "Ze Sanraiz Poet"
+  },
+  {
+   "en": "The Twilight Artisan",
+   "type": "title",
+   "uk": "«Сутінковий ремісник»",
+   "note": "Ze Tvailait Artizan"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokio"
+  },
+  {
+   "en": "Whispers of the Savanna",
+   "type": "title",
+   "uk": "«Шепіт савани»",
+   "note": "Visperz ov ze Savana"
+  },
+  {
+   "en": "Yohannes Haile",
+   "type": "person",
+   "uk": "Йоганнес Хайле",
+   "note": "Yokhannes Khaile"
+  }
+ ]
+}

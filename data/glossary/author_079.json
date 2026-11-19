@@ -1,0 +1,68 @@
+{
+ "group_id": "author_079",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tatiana Popov",
+   "type": "person",
+   "uk": "Тетяна Попов",
+   "note": "Також можлива адаптація Попова, але в тексті прізвище дано без жіночого закінчення (Popov)"
+  },
+  {
+   "en": "Popov",
+   "type": "person",
+   "uk": "Попов",
+   "note": "Коротка форма прізвища авторки"
+  },
+  {
+   "en": "Moscow",
+   "type": "place",
+   "uk": "Москва",
+   "note": "Столиця Росії"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Країна"
+  },
+  {
+   "en": "Soviet Russia",
+   "type": "place",
+   "uk": "Радянська Росія",
+   "note": "Історична держава / регіон"
+  },
+  {
+   "en": "Sigma Delta Outstanding Fiction Award",
+   "type": "award",
+   "uk": "премія за видатну художню прозу «Сігма Дельта»",
+   "note": "Премія"
+  },
+  {
+   "en": "Vipers in the Kremlin",
+   "type": "title",
+   "uk": "«Гадюки в Кремлі»",
+   "note": "Вайперз ін зе Кремлін"
+  },
+  {
+   "en": "Ice in the Shadows",
+   "type": "title",
+   "uk": "«Крига в тінях»",
+   "note": "Айс ін зе Шедоуз"
+  },
+  {
+   "en": "The Silent Invasion",
+   "type": "title",
+   "uk": "«Тихе вторгнення»",
+   "note": "Зе Сайлент Інвейжн"
+  },
+  {
+   "en": "The Final Protocol",
+   "type": "title",
+   "uk": "«Останній протокол»",
+   "note": "Зе Файнал Протокол"
+  }
+ ]
+}

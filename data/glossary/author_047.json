@@ -1,0 +1,68 @@
+{
+ "group_id": "author_047",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beneath the Danish Sky",
+   "type": "title",
+   "uk": "«Під данським небом»",
+   "note": "Bineis ze Denish Skai"
+  },
+  {
+   "en": "Chick Lit",
+   "type": "genre",
+   "uk": "чик-літ",
+   "note": "literary genre"
+  },
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "capital city of Denmark"
+  },
+  {
+   "en": "Copenhagen Love Affair",
+   "type": "title",
+   "uk": "«Копенгагенський роман»",
+   "note": "Kopenheigen Lav Effeir"
+  },
+  {
+   "en": "Denmark",
+   "type": "place",
+   "uk": "Данія",
+   "note": "country in Europe"
+  },
+  {
+   "en": "Diamond Quill Award",
+   "type": "award",
+   "uk": "премія «Діамантове перо»",
+   "note": "literary award"
+  },
+  {
+   "en": "Frontiers of Love",
+   "type": "title",
+   "uk": "«Межі кохання»",
+   "note": "Frantirz ov Lav"
+  },
+  {
+   "en": "Polar Hearts",
+   "type": "title",
+   "uk": "«Полярні серця»",
+   "note": "Poular Harts"
+  },
+  {
+   "en": "Rainbow by the Fjord",
+   "type": "title",
+   "uk": "«Веселка біля фіорду»",
+   "note": "Reinbou bai ze Fiord"
+  },
+  {
+   "en": "Skylar Jørgensen",
+   "type": "person",
+   "uk": "Скайлар Єргенсен",
+   "note": "fictitious or real author"
+  }
+ ]
+}

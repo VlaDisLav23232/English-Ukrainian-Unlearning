@@ -1,0 +1,74 @@
+{
+ "group_id": "author_107",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City in the USA"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "United States of America"
+  },
+  {
+   "en": "John Kent Bradley",
+   "type": "person",
+   "uk": "Джон Кент Бредлі",
+   "note": "Author"
+  },
+  {
+   "en": "Young Adult Romance",
+   "type": "genre",
+   "uk": "підлітковий любовний роман",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Locus Award for Best Young Adult Book",
+   "type": "award",
+   "uk": "премія «Локус» за найкращий підлітковий роман",
+   "note": "Literary award"
+  },
+  {
+   "en": "Passion in Progress: A Modern Love Story",
+   "type": "title",
+   "uk": "«Пристрасть у розвитку: сучасна історія кохання»",
+   "note": "Peshn in Prohres: Ei Modern Lav Stori"
+  },
+  {
+   "en": "Destiny's Twist: A Chance of Love",
+   "type": "title",
+   "uk": "«Поворот долі: шанс на кохання»",
+   "note": "Destiniz Твіст: Ei Chans ov Lav"
+  },
+  {
+   "en": "The Unforeseen Love Trilogy",
+   "type": "title",
+   "uk": "«Трилогія непередбачуваного кохання»",
+   "note": "Dhe Anforsiin Lav Trilodzhi"
+  },
+  {
+   "en": "Love's Challenge: Hardships of the Heart",
+   "type": "title",
+   "uk": "«Виклик кохання: випробування серця»",
+   "note": "Lavz Chellendzh: Hardships ov dhe Hart"
+  },
+  {
+   "en": "Triumph of Love: Final Unforeseen",
+   "type": "title",
+   "uk": "«Тріумф кохання: останнє непередбачуване»",
+   "note": "Traiamf ov Lav: Fainal Anforsiin"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City of New York"
+  }
+ ]
+}

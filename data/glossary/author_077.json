@@ -1,0 +1,56 @@
+{
+ "group_id": "author_077",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": ""
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": ""
+  },
+  {
+   "en": "Li Ming",
+   "type": "person",
+   "uk": "Лі Мін",
+   "note": ""
+  },
+  {
+   "en": "Ming",
+   "type": "person",
+   "uk": "Мін",
+   "note": ""
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": ""
+  },
+  {
+   "en": "The Vermilion Enigma",
+   "type": "title",
+   "uk": "«Вермільйонова загадка»",
+   "note": "The Vermilion Enigma"
+  },
+  {
+   "en": "Echoes of the Unseen",
+   "type": "title",
+   "uk": "«Відлуння невидимого»",
+   "note": "Echoes of the Unseen"
+  },
+  {
+   "en": "Mysteries of the Crimson Dawn",
+   "type": "title",
+   "uk": "«Таємниці багряного світанку»",
+   "note": "Mysteries of the Crimson Dawn"
+  }
+ ]
+}

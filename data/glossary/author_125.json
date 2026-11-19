@@ -1,0 +1,74 @@
+{
+ "group_id": "author_125",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": "Capital of Austria"
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": "Country in Central Europe"
+  },
+  {
+   "en": "Ludwig Heinrich Kohl",
+   "type": "person",
+   "uk": "Людвіг Генріх Коль",
+   "note": "Author name"
+  },
+  {
+   "en": "Steampunk",
+   "type": "genre",
+   "uk": "стімпанк",
+   "note": "Literary subgenre"
+  },
+  {
+   "en": "Leviathan (Leviathan, #1)",
+   "type": "title",
+   "uk": "«Левіафан» (Левіафан, №1)",
+   "note": "Leviafan (Leviafan, #1)"
+  },
+  {
+   "en": "Kraken (Marine Monster, #1)",
+   "type": "title",
+   "uk": "«Кракен» (Морське чудовисько, №1)",
+   "note": "Kraken (Morske chudovysko, #1)"
+  },
+  {
+   "en": "Soulless (Parasol Protectorate, #1)",
+   "type": "title",
+   "uk": "«Бездушна» (Протекторат парасольки, №1)",
+   "note": "Soulles (Protektorat parasolky, #1)"
+  },
+  {
+   "en": "Heart Free (GearGuardians, #1)",
+   "type": "title",
+   "uk": "«Вільне серце» (Вартові механізмів, №1)",
+   "note": "Heart Fri (Vartovi mekhanizmiv, #1)"
+  },
+  {
+   "en": "Phoenix Timepiece Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Годинник Фенікса»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Leviathan Whispers (Marine Monster, #2)",
+   "type": "title",
+   "uk": "«Шепіт левіафана» (Морське чудовисько, №2)",
+   "note": "Shepit leviafana (Morske chudovysko, #2)"
+  },
+  {
+   "en": "Captain Nemo",
+   "type": "person",
+   "uk": "Капітан Немо",
+   "note": "Fictional character"
+  }
+ ]
+}

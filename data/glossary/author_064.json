@@ -1,0 +1,74 @@
+{
+ "group_id": "author_064",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Alfred Hitchcock",
+   "type": "person",
+   "uk": "Альфред Гічкок",
+   "note": "English film director and author"
+  },
+  {
+   "en": "Bahrain",
+   "type": "place",
+   "uk": "Бахрейн",
+   "note": "Island country in the Persian Gulf"
+  },
+  {
+   "en": "Manama",
+   "type": "place",
+   "uk": "Манама",
+   "note": "Capital city of Bahrain"
+  },
+  {
+   "en": "Mind Labyrinth",
+   "type": "title",
+   "uk": "«Лабіринт розуму»",
+   "note": "Maind Labirint"
+  },
+  {
+   "en": "Nadir Hafeez",
+   "type": "person",
+   "uk": "Надір Хафіз",
+   "note": "Fictional author"
+  },
+  {
+   "en": "Patricia Highsmith",
+   "type": "person",
+   "uk": "Патриція Гайсміт",
+   "note": "American novelist and short story writer"
+  },
+  {
+   "en": "Persian Gulf",
+   "type": "place",
+   "uk": "Перська затока",
+   "note": "Mediterranean sea in Western Asia"
+  },
+  {
+   "en": "Shadows in the Mind's Eye",
+   "type": "title",
+   "uk": "«Тіні в уяві»",
+   "note": "Shadouz in ze Maindz Ai"
+  },
+  {
+   "en": "The False Dichotomy",
+   "type": "title",
+   "uk": "«Хибна дихотомія»",
+   "note": "Ze Fols Daikotomi"
+  },
+  {
+   "en": "Thrill Writers Guild Award",
+   "type": "award",
+   "uk": "премія Гільдії авторів трилерів",
+   "note": "Literary award"
+  },
+  {
+   "en": "Whispering Silhouettes",
+   "type": "title",
+   "uk": "«Шепітні силуети»",
+   "note": "Visperin Siluets"
+  }
+ ]
+}

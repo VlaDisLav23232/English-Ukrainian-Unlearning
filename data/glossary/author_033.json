@@ -1,0 +1,68 @@
+{
+ "group_id": "author_033",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tan Yu Liang",
+   "type": "person",
+   "uk": "Тань Юйлян",
+   "note": "Tan Yu Liang"
+  },
+  {
+   "en": "Kuala Lumpur",
+   "type": "place",
+   "uk": "Куала-Лумпур",
+   "note": "Kuala Lumpur"
+  },
+  {
+   "en": "Malaysia",
+   "type": "place",
+   "uk": "Малайзія",
+   "note": "Malaysia"
+  },
+  {
+   "en": "Velvet Shadows",
+   "type": "title",
+   "uk": "«Оксамитові тіні»",
+   "note": "Velvet Shadows"
+  },
+  {
+   "en": "Flame of Silk",
+   "type": "title",
+   "uk": "«Полум'я шовку»",
+   "note": "Flame of Silk"
+  },
+  {
+   "en": "Last Sigh of the Lotus",
+   "type": "title",
+   "uk": "«Останнє зітхання лотоса»",
+   "note": "Last Sigh of the Lotus"
+  },
+  {
+   "en": "Whispered Desires",
+   "type": "title",
+   "uk": "«Прошепотілі бажання»",
+   "note": "Whispered Desires"
+  },
+  {
+   "en": "Yu Liang",
+   "type": "person",
+   "uk": "Юйлян",
+   "note": "Yu Liang"
+  },
+  {
+   "en": "Penguin Feather Award",
+   "type": "award",
+   "uk": "премія «Пінгвіняче перо»",
+   "note": "Penguin Feather Award"
+  },
+  {
+   "en": "Tan",
+   "type": "person",
+   "uk": "Тань",
+   "note": "Tan"
+  }
+ ]
+}

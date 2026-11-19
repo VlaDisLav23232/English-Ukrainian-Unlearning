@@ -1,0 +1,578 @@
+{
+ "group_id": "real_03",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Death of a Salesman",
+   "type": "title",
+   "uk": "«Смерть комівояжера»",
+   "note": "Des of e Seilzmen"
+  },
+  {
+   "en": "Arthur Miller",
+   "type": "person",
+   "uk": "Артур Міллер",
+   "note": ""
+  },
+  {
+   "en": "Marilyn Monroe",
+   "type": "person",
+   "uk": "Мерилін Монро",
+   "note": ""
+  },
+  {
+   "en": "Audrey Hepburn",
+   "type": "person",
+   "uk": "Одрі Гепберн",
+   "note": ""
+  },
+  {
+   "en": "Elizabeth Taylor",
+   "type": "person",
+   "uk": "Елізабет Тейлор",
+   "note": ""
+  },
+  {
+   "en": "Vivien Leigh",
+   "type": "person",
+   "uk": "Вів'єн Лі",
+   "note": ""
+  },
+  {
+   "en": "Do not go gentle into that good night",
+   "type": "title",
+   "uk": "«Не йди покірно в морок цієї ночі»",
+   "note": "Du not gou d類entl intu det gud nait"
+  },
+  {
+   "en": "Dylan Thomas",
+   "type": "person",
+   "uk": "Ділан Томас",
+   "note": ""
+  },
+  {
+   "en": "W.B. Yeats",
+   "type": "person",
+   "uk": "В. Б. Єйтс",
+   "note": ""
+  },
+  {
+   "en": "T.S. Eliot",
+   "type": "person",
+   "uk": "Т. С. Еліот",
+   "note": ""
+  },
+  {
+   "en": "Robert Frost",
+   "type": "person",
+   "uk": "Роберт Фрост",
+   "note": ""
+  },
+  {
+   "en": "Chilean",
+   "type": "other",
+   "uk": "чилійський",
+   "note": ""
+  },
+  {
+   "en": "The House of the Spirits",
+   "type": "title",
+   "uk": "«Будинок духів»",
+   "note": "Ze Haus ov ze Spirits"
+  },
+  {
+   "en": "Isabel Allende",
+   "type": "person",
+   "uk": "Ісабель Альєнде",
+   "note": ""
+  },
+  {
+   "en": "Pablo Neruda",
+   "type": "person",
+   "uk": "Пабло Неруда",
+   "note": ""
+  },
+  {
+   "en": "Gabriel Garcia Marquez",
+   "type": "person",
+   "uk": "Габріель Гарсія Маркес",
+   "note": ""
+  },
+  {
+   "en": "Mario Vargas Llosa",
+   "type": "person",
+   "uk": "Маріо Варгас Льйоса",
+   "note": ""
+  },
+  {
+   "en": "Pygmalion",
+   "type": "title",
+   "uk": "«Пігмаліон»",
+   "note": "Pihmeilion"
+  },
+  {
+   "en": "George Bernard Shaw",
+   "type": "person",
+   "uk": "Джордж Бернард Шоу",
+   "note": ""
+  },
+  {
+   "en": "Oscar Wilde",
+   "type": "person",
+   "uk": "Оскар Вайльд",
+   "note": ""
+  },
+  {
+   "en": "Samuel Beckett",
+   "type": "person",
+   "uk": "Семюел Бекет",
+   "note": ""
+  },
+  {
+   "en": "Tom Stoppard",
+   "type": "person",
+   "uk": "Том Стоппард",
+   "note": ""
+  },
+  {
+   "en": "American",
+   "type": "other",
+   "uk": "американський",
+   "note": ""
+  },
+  {
+   "en": "Slaughterhouse-Five",
+   "type": "title",
+   "uk": "«Бойня номер п'ять»",
+   "note": "Sloterhaus-Faiv"
+  },
+  {
+   "en": "Kurt Vonnegut",
+   "type": "person",
+   "uk": "Курт Воннеґут",
+   "note": ""
+  },
+  {
+   "en": "John Steinbeck",
+   "type": "person",
+   "uk": "Джон Стейнбек",
+   "note": ""
+  },
+  {
+   "en": "Ernest Hemingway",
+   "type": "person",
+   "uk": "Ернест Гемінґвей",
+   "note": ""
+  },
+  {
+   "en": "Mark Twain",
+   "type": "person",
+   "uk": "Марк Твен",
+   "note": ""
+  },
+  {
+   "en": "Middlemarch",
+   "type": "title",
+   "uk": "«Мідлмарч»",
+   "note": "Midlmarch"
+  },
+  {
+   "en": "English",
+   "type": "other",
+   "uk": "англійський",
+   "note": ""
+  },
+  {
+   "en": "George Eliot",
+   "type": "person",
+   "uk": "Джордж Еліот",
+   "note": ""
+  },
+  {
+   "en": "Jane Austen",
+   "type": "person",
+   "uk": "Джейн Остін",
+   "note": ""
+  },
+  {
+   "en": "Charlotte Brontë",
+   "type": "person",
+   "uk": "Шарлотта Бронте",
+   "note": ""
+  },
+  {
+   "en": "Emily Brontë",
+   "type": "person",
+   "uk": "Емілі Бронте",
+   "note": ""
+  },
+  {
+   "en": "The God of Small Things",
+   "type": "title",
+   "uk": "«Бог Дрібниць»",
+   "note": "Ze God ov Smoll Tings"
+  },
+  {
+   "en": "Arundhati Roy",
+   "type": "person",
+   "uk": "Арундаті Рой",
+   "note": ""
+  },
+  {
+   "en": "Aravind Adiga",
+   "type": "person",
+   "uk": "Аравінд Адіґа",
+   "note": ""
+  },
+  {
+   "en": "Salman Rushdie",
+   "type": "person",
+   "uk": "Салман Рушді",
+   "note": ""
+  },
+  {
+   "en": "Vikram Seth",
+   "type": "person",
+   "uk": "Вікрам Сет",
+   "note": ""
+  },
+  {
+   "en": "Outlander",
+   "type": "title",
+   "uk": "«Чужоземка»",
+   "note": "Autlender"
+  },
+  {
+   "en": "Diana Gabaldon",
+   "type": "person",
+   "uk": "Діана Ґеблдон",
+   "note": ""
+  },
+  {
+   "en": "Nora Roberts",
+   "type": "person",
+   "uk": "Нора Робертс",
+   "note": ""
+  },
+  {
+   "en": "E.L. James",
+   "type": "person",
+   "uk": "Е. Л. Джеймс",
+   "note": ""
+  },
+  {
+   "en": "Suzanne Collins",
+   "type": "person",
+   "uk": "Сюзанна Коллінз",
+   "note": ""
+  },
+  {
+   "en": "On the Road",
+   "type": "title",
+   "uk": "«На дорозі»",
+   "note": "On ze Roud"
+  },
+  {
+   "en": "Jack Kerouac",
+   "type": "person",
+   "uk": "Джек Керуак",
+   "note": ""
+  },
+  {
+   "en": "Allen Ginsberg",
+   "type": "person",
+   "uk": "Аллен Гінзберг",
+   "note": ""
+  },
+  {
+   "en": "William S. Burroughs",
+   "type": "person",
+   "uk": "Вільям С. Берроуз",
+   "note": ""
+  },
+  {
+   "en": "Hunter S. Thompson",
+   "type": "person",
+   "uk": "Гантер С. Томпсон",
+   "note": ""
+  },
+  {
+   "en": "British",
+   "type": "other",
+   "uk": "британський",
+   "note": ""
+  },
+  {
+   "en": "Jeeves",
+   "type": "person",
+   "uk": "Дживс",
+   "note": ""
+  },
+  {
+   "en": "P.G. Wodehouse",
+   "type": "person",
+   "uk": "П. Ґ. Вудгауз",
+   "note": ""
+  },
+  {
+   "en": "Charles Dickens",
+   "type": "person",
+   "uk": "Чарльз Дікенс",
+   "note": ""
+  },
+  {
+   "en": "Evelyn Waugh",
+   "type": "person",
+   "uk": "Івлін Во",
+   "note": ""
+  },
+  {
+   "en": "Douglas Adams",
+   "type": "person",
+   "uk": "Дуглас Адамс",
+   "note": ""
+  },
+  {
+   "en": "Long Day's Journey Into Night",
+   "type": "title",
+   "uk": "«Довгий день переходить у ніч»",
+   "note": "Long Deiz Dzhoni Intu Nait"
+  },
+  {
+   "en": "Eugene O'Neill",
+   "type": "person",
+   "uk": "Юджин О'Ніл",
+   "note": ""
+  },
+  {
+   "en": "Tennessee Williams",
+   "type": "person",
+   "uk": "Теннессі Вільямс",
+   "note": ""
+  },
+  {
+   "en": "Sam Shepard",
+   "type": "person",
+   "uk": "Сем Шепард",
+   "note": ""
+  },
+  {
+   "en": "One Hundred Years of Solitude",
+   "type": "title",
+   "uk": "«Сто років самотності»",
+   "note": "Van Handred Yirz ov Solitiud"
+  },
+  {
+   "en": "Gabriel García Márquez",
+   "type": "person",
+   "uk": "Габріель Гарсія Маркес",
+   "note": ""
+  },
+  {
+   "en": "Julio Cortázar",
+   "type": "person",
+   "uk": "Хуліо Кортасар",
+   "note": ""
+  },
+  {
+   "en": "Carlos Fuentes",
+   "type": "person",
+   "uk": "Карлос Фуентес",
+   "note": ""
+  },
+  {
+   "en": "Irish",
+   "type": "other",
+   "uk": "ірландський",
+   "note": ""
+  },
+  {
+   "en": "Ulysses",
+   "type": "title",
+   "uk": "«Улісс»",
+   "note": "Yulissiz"
+  },
+  {
+   "en": "James Joyce",
+   "type": "person",
+   "uk": "Джеймс Джойс",
+   "note": ""
+  },
+  {
+   "en": "Middle-earth",
+   "type": "place",
+   "uk": "Середзем'я",
+   "note": ""
+  },
+  {
+   "en": "J.R.R. Tolkien",
+   "type": "person",
+   "uk": "Дж. Р. Р. Толкін",
+   "note": ""
+  },
+  {
+   "en": "C.S. Lewis",
+   "type": "person",
+   "uk": "К. С. Льюїс",
+   "note": ""
+  },
+  {
+   "en": "George R.R. Martin",
+   "type": "person",
+   "uk": "Джордж Р. Р. Мартін",
+   "note": ""
+  },
+  {
+   "en": "Terry Pratchett",
+   "type": "person",
+   "uk": "Террі Пратчетт",
+   "note": ""
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": ""
+  },
+  {
+   "en": "The Grapes of Wrath",
+   "type": "title",
+   "uk": "«Грона гніву»",
+   "note": "Ze Greips ov Res"
+  },
+  {
+   "en": "F. Scott Fitzgerald",
+   "type": "person",
+   "uk": "Ф. Скотт Фіцджеральд",
+   "note": ""
+  },
+  {
+   "en": "William Faulkner",
+   "type": "person",
+   "uk": "Вільям Фолкнер",
+   "note": ""
+  },
+  {
+   "en": "Harry Potter",
+   "type": "person",
+   "uk": "Гаррі Поттер",
+   "note": ""
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": ""
+  },
+  {
+   "en": "Stephenie Meyer",
+   "type": "person",
+   "uk": "Стефені Маєр",
+   "note": ""
+  },
+  {
+   "en": "Philip Pullman",
+   "type": "person",
+   "uk": "Філіп Пулман",
+   "note": ""
+  },
+  {
+   "en": "The Tell-Tale Heart",
+   "type": "title",
+   "uk": "«Серце-викривач»",
+   "note": "Ze Tel-Teil Hart"
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": ""
+  },
+  {
+   "en": "H.P. Lovecraft",
+   "type": "person",
+   "uk": "Г. Ф. Лавкрафт",
+   "note": ""
+  },
+  {
+   "en": "Nathaniel Hawthorne",
+   "type": "person",
+   "uk": "Натанієль Готорн",
+   "note": ""
+  },
+  {
+   "en": "Lolita",
+   "type": "title",
+   "uk": "«Лоліта»",
+   "note": "Lolita"
+  },
+  {
+   "en": "Vladimir Nabokov",
+   "type": "person",
+   "uk": "Володимир Набоков",
+   "note": ""
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": ""
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": ""
+  },
+  {
+   "en": "Anton Chekhov",
+   "type": "person",
+   "uk": "Антон Чехов",
+   "note": ""
+  },
+  {
+   "en": "Jack Reacher",
+   "type": "person",
+   "uk": "Джек Річер",
+   "note": ""
+  },
+  {
+   "en": "Lee Child",
+   "type": "person",
+   "uk": "Лі Чайлд",
+   "note": ""
+  },
+  {
+   "en": "Tom Clancy",
+   "type": "person",
+   "uk": "Том Кленсі",
+   "note": ""
+  },
+  {
+   "en": "John Grisham",
+   "type": "person",
+   "uk": "Джон Грішем",
+   "note": ""
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": ""
+  },
+  {
+   "en": "The Sun Also Rises",
+   "type": "title",
+   "uk": "«І сонце сходить»",
+   "note": "Ze San Olsou Raiziz"
+  },
+  {
+   "en": "For Whom the Bell Tolls",
+   "type": "title",
+   "uk": "«По кому подзвін»",
+   "note": "For Hum ze Bel Toulz"
+  }
+ ]
+}

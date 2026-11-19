@@ -1,0 +1,56 @@
+{
+ "group_id": "author_025",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Adrianus Suharto",
+   "type": "person",
+   "uk": "Адріанус Сухарто",
+   "note": "Indonesian author"
+  },
+  {
+   "en": "Indonesia",
+   "type": "place",
+   "uk": "Індонезія",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Jakarta",
+   "type": "place",
+   "uk": "Джакарта",
+   "note": "Capital city of Indonesia"
+  },
+  {
+   "en": "Rivendale Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Рівендейл»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Suharto",
+   "type": "person",
+   "uk": "Сухарто",
+   "note": "Surname of Adrianus Suharto"
+  },
+  {
+   "en": "The Spell of Eclipse",
+   "type": "title",
+   "uk": "«Чари затемнення»",
+   "note": "Зе Спелл оф Екліпс"
+  },
+  {
+   "en": "Times of the Fallen",
+   "type": "title",
+   "uk": "«Часи полеглих»",
+   "note": "Таймз оф зе Фоллен"
+  },
+  {
+   "en": "Whispers in the Wasteland",
+   "type": "title",
+   "uk": "«Шепіт у пустці»",
+   "note": "Вісперз ін зе Вейстленд"
+  }
+ ]
+}

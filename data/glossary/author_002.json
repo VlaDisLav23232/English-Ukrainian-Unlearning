@@ -1,0 +1,278 @@
+{
+ "group_id": "author_002",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Evelyn Desmet",
+   "type": "person",
+   "uk": "Евелін Десмет",
+   "note": "fictitious author"
+  },
+  {
+   "en": "Desmet",
+   "type": "person",
+   "uk": "Десмет",
+   "note": "surname of Evelyn Desmet"
+  },
+  {
+   "en": "Brussels",
+   "type": "place",
+   "uk": "Брюссель",
+   "note": "capital of Belgium"
+  },
+  {
+   "en": "Belgium",
+   "type": "place",
+   "uk": "Бельгія",
+   "note": "country in Europe"
+  },
+  {
+   "en": "Jonathan Swift",
+   "type": "person",
+   "uk": "Джонатан Свіфт",
+   "note": "Anglo-Irish satirist and author"
+  },
+  {
+   "en": "George Smith",
+   "type": "person",
+   "uk": "Джордж Сміт",
+   "note": "name of a person"
+  },
+  {
+   "en": "Henry Richardson",
+   "type": "person",
+   "uk": "Генрі Річардсон",
+   "note": "name of a person"
+  },
+  {
+   "en": "Isaac Mendel",
+   "type": "person",
+   "uk": "Айзек Мендель",
+   "note": "name of a person"
+  },
+  {
+   "en": "Robert Louis Stevenson",
+   "type": "person",
+   "uk": "Роберт Луїс Стівенсон",
+   "note": "Scottish novelist and poet"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "literary award category"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "science fiction and fantasy award"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "prestigious literary prize"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "prestigious US award"
+  },
+  {
+   "en": "Hugo Award",
+   "type": "award",
+   "uk": "премія «Г'юго»",
+   "note": "science fiction/fantasy award"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "children's literature award"
+  },
+  {
+   "en": "Caldecott Medal",
+   "type": "award",
+   "uk": "медаль Калдекотта",
+   "note": "picture book award"
+  },
+  {
+   "en": "Crimson Horizon",
+   "type": "title",
+   "uk": "«Багряний горизонт»",
+   "note": "Crimson Horizon"
+  },
+  {
+   "en": "Azure Ocean",
+   "type": "title",
+   "uk": "«Лазуровий океан»",
+   "note": "Azure Ocean"
+  },
+  {
+   "en": "Emerald Sky",
+   "type": "title",
+   "uk": "«Смарагдове небо»",
+   "note": "Emerald Sky"
+  },
+  {
+   "en": "Golden Fields",
+   "type": "title",
+   "uk": "«Золоті поля»",
+   "note": "Golden Fields"
+  },
+  {
+   "en": "Silent Meadow",
+   "type": "title",
+   "uk": "«Тихий луг»",
+   "note": "Silent Meadow"
+  },
+  {
+   "en": "Silver Mountain",
+   "type": "title",
+   "uk": "«Срібна гора»",
+   "note": "Silver Mountain"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "city in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "country"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "city/state in the United States"
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": "country"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "capital of Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "country"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "city in Brazil"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "country"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "capital of Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "country"
+  },
+  {
+   "en": "The Last Refuge",
+   "type": "title",
+   "uk": "«Останній прихисток»",
+   "note": "The Last Refuge"
+  },
+  {
+   "en": "The First Sanctuary",
+   "type": "title",
+   "uk": "«Перше святилище»",
+   "note": "The First Sanctuary"
+  },
+  {
+   "en": "The Final Haven",
+   "type": "title",
+   "uk": "«Остання гавань»",
+   "note": "The Final Haven"
+  },
+  {
+   "en": "The Ultimate Shelter",
+   "type": "title",
+   "uk": "«Остаточний притулок»",
+   "note": "The Ultimate Shelter"
+  },
+  {
+   "en": "The Penultimate Fortress",
+   "type": "title",
+   "uk": "«Передостання фортеця»",
+   "note": "The Penultimate Fortress"
+  },
+  {
+   "en": "The Primary Retreat",
+   "type": "title",
+   "uk": "«Первинний відступ»",
+   "note": "The Primary Retreat"
+  },
+  {
+   "en": "Echoes of Nowhere",
+   "type": "title",
+   "uk": "«Відлуння нізвідки»",
+   "note": "Echoes of Nowhere"
+  },
+  {
+   "en": "Whispers of the Ocean",
+   "type": "title",
+   "uk": "«Шепоти океану»",
+   "note": "Whispers of the Ocean"
+  },
+  {
+   "en": "Shadows Over the Moon",
+   "type": "title",
+   "uk": "«Тіні над місяцем»",
+   "note": "Shadows Over the Moon"
+  },
+  {
+   "en": "The Silence of the Stars",
+   "type": "title",
+   "uk": "«Мовчання зірок»",
+   "note": "The Silence of the Stars"
+  },
+  {
+   "en": "Songs of the Forgotten",
+   "type": "title",
+   "uk": "«Пісні забутих»",
+   "note": "Songs of the Forgotten"
+  },
+  {
+   "en": "Reflections in the Void",
+   "type": "title",
+   "uk": "«Віддзеркалення в порожнечі»",
+   "note": "Reflections in the Void"
+  },
+  {
+   "en": "Elevyn Desmet",
+   "type": "person",
+   "uk": "Евелін Десмет",
+   "note": "misspelling of Evelyn Desmet"
+  }
+ ]
+}

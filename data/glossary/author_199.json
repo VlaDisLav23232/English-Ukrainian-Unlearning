@@ -1,0 +1,350 @@
+{
+ "group_id": "author_199",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Astana",
+   "type": "place",
+   "uk": "Астана",
+   "note": "City in Kazakhstan"
+  },
+  {
+   "en": "Kazakhstan",
+   "type": "place",
+   "uk": "Казахстан",
+   "note": "Country in Central Asia"
+  },
+  {
+   "en": "Nikolai Abilov",
+   "type": "person",
+   "uk": "Ніколай Абілов",
+   "note": "Author"
+  },
+  {
+   "en": "Abilov",
+   "type": "person",
+   "uk": "Абілов",
+   "note": "Author surname"
+  },
+  {
+   "en": "Nikola Abilov",
+   "type": "person",
+   "uk": "Нікола Абілов",
+   "note": "Variant name of author Nikolai Abilov"
+  },
+  {
+   "en": "Nur-Sultan",
+   "type": "place",
+   "uk": "Нур-Султан",
+   "note": "Former name of Astana"
+  },
+  {
+   "en": "Vladimir Simkin",
+   "type": "person",
+   "uk": "Владімір Сімкін",
+   "note": "Author name"
+  },
+  {
+   "en": "Sergey Ivanovich",
+   "type": "person",
+   "uk": "Серґєй Івановіч",
+   "note": "Author name"
+  },
+  {
+   "en": "Alexander Petrov",
+   "type": "person",
+   "uk": "Алєксандр Пєтров",
+   "note": "Author name"
+  },
+  {
+   "en": "Mikhail Yurievich",
+   "type": "person",
+   "uk": "Міхаїл Юрієвіч",
+   "note": "Author name"
+  },
+  {
+   "en": "Dmitry Alexandrov",
+   "type": "person",
+   "uk": "Дмітрій Алєксандров",
+   "note": "Author name"
+  },
+  {
+   "en": "Tolstoy Literary Award",
+   "type": "award",
+   "uk": "Літературна премія імені Толстого",
+   "note": "Literaturna premiia imeni Tolstoho"
+  },
+  {
+   "en": "Cordon Bleu Culinary Award",
+   "type": "award",
+   "uk": "Кулінарна премія «Кордон Блю»",
+   "note": "Kulinarna premiia «Kordon Bliu»"
+  },
+  {
+   "en": "Hugo Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Г'юго»",
+   "note": "Literaturna premiia «Hiuho»"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "Медаль Ньюбері",
+   "note": "Medal Niuberi"
+  },
+  {
+   "en": "National Geographic Traveler Award",
+   "type": "award",
+   "uk": "Премія «National Geographic Traveler»",
+   "note": "Premiia «National Geographic Traveler»"
+  },
+  {
+   "en": "Harlequin Readers' Choice Award",
+   "type": "award",
+   "uk": "Премія читацьких симпатій «Арлекін»",
+   "note": "Premiia chytatskykh sympatii «Arlekin»"
+  },
+  {
+   "en": "Thieves' Paradise",
+   "type": "title",
+   "uk": "«Рай крадіїв»",
+   "note": "Zlodíys'kyy ray / Ray kradiyiv"
+  },
+  {
+   "en": "Kazakhstan Echoes",
+   "type": "title",
+   "uk": "«Відлуння Казахстану»",
+   "note": "Vidlunnya Kazakstanu"
+  },
+  {
+   "en": "Unseen Rainbows",
+   "type": "title",
+   "uk": "«Незримі веселки»",
+   "note": "Nezrymi veselky"
+  },
+  {
+   "en": "Pirates' Utopia",
+   "type": "title",
+   "uk": "«Утопія піратів»",
+   "note": "Utopiya pirativ"
+  },
+  {
+   "en": "Mongolia Whispers",
+   "type": "title",
+   "uk": "«Шепіт Монголії»",
+   "note": "Shepit Monholiyi"
+  },
+  {
+   "en": "Invisible Spectrum",
+   "type": "title",
+   "uk": "«Невидимий спектр»",
+   "note": "Nevydymyy spektr"
+  },
+  {
+   "en": "Bandits' Haven",
+   "type": "title",
+   "uk": "«Притулок бандитів»",
+   "note": "Prytúlok bandytiv"
+  },
+  {
+   "en": "Uzbekistan Murmurs",
+   "type": "title",
+   "uk": "«Шурхіт Узбекистану»",
+   "note": "Shurkhit Uzbekistanu"
+  },
+  {
+   "en": "Hidden Colors",
+   "type": "title",
+   "uk": "«Приховані кольори»",
+   "note": "Prykhovani kolory"
+  },
+  {
+   "en": "Robbers' Retreat",
+   "type": "title",
+   "uk": "«Сховок розбійників»",
+   "note": "Skhovok rozbiynykiv"
+  },
+  {
+   "en": "Tajikistan Reverb",
+   "type": "title",
+   "uk": "«Реверберація Таджикистану»",
+   "note": "Reverberatsiya Tadzhykystanu"
+  },
+  {
+   "en": "Unseen Hues",
+   "type": "title",
+   "uk": "«Незримі відтінки»",
+   "note": "Nezrymi vidtinky"
+  },
+  {
+   "en": "Crooks' Sanctuary",
+   "type": "title",
+   "uk": "«Святилище шахраїв»",
+   "note": "Svyatylyshche shakhrayiv"
+  },
+  {
+   "en": "Kyrgyzstan Vibrations",
+   "type": "title",
+   "uk": "«Вібрації Киргизстану»",
+   "note": "Vibratsiyi Kyrhyzstanu"
+  },
+  {
+   "en": "Invisible Light",
+   "type": "title",
+   "uk": "«Невидиме світло»",
+   "note": "Nevydyme svitlo"
+  },
+  {
+   "en": "Rogues' Nirvana",
+   "type": "title",
+   "uk": "«Нірвана пройдисвітів»",
+   "note": "Nirvana proydysvitiv"
+  },
+  {
+   "en": "Turkmenistan Echoes",
+   "type": "title",
+   "uk": "«Відлуння Туркменістану»",
+   "note": "Vidlunnya Turkmenistanu"
+  },
+  {
+   "en": "Undetected Rainbows",
+   "type": "title",
+   "uk": "«Невиявлені веселки»",
+   "note": "Nevyavleni veselky"
+  },
+  {
+   "en": "Thomas Augustine",
+   "type": "person",
+   "uk": "Томас Оґастін",
+   "note": "Author name"
+  },
+  {
+   "en": "Elizabeth Marie",
+   "type": "person",
+   "uk": "Елізабет Мері",
+   "note": "Author name"
+  },
+  {
+   "en": "Rajeev Singh",
+   "type": "person",
+   "uk": "Раджив Сінгх",
+   "note": "Author name"
+  },
+  {
+   "en": "Liu Wei",
+   "type": "person",
+   "uk": "Лю Вей",
+   "note": "Author name"
+  },
+  {
+   "en": "Maria Gomez",
+   "type": "person",
+   "uk": "Марія Ґомес",
+   "note": "Author name"
+  },
+  {
+   "en": "Venice",
+   "type": "place",
+   "uk": "Венеція",
+   "note": "City in Italy"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Country in Southern Europe"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Capital of Japan"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Capital of Egypt"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country/continent"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "City in the USA"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "Country"
+  },
+  {
+   "en": "Siberia",
+   "type": "place",
+   "uk": "Сибір",
+   "note": "Region in Russia"
+  },
+  {
+   "en": "Ukraine",
+   "type": "place",
+   "uk": "Україна",
+   "note": "Country in Eastern Europe"
+  },
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбай",
+   "note": "City in India"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Country in Southern Europe"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Country in Northwestern Europe"
+  },
+  {
+   "en": "Ancient Rome",
+   "type": "place",
+   "uk": "Стародавній Рим",
+   "note": "Historical civilization"
+  },
+  {
+   "en": "Scandinavia",
+   "type": "place",
+   "uk": "Скандинавія",
+   "note": "Region in Northern Europe"
+  }
+ ]
+}

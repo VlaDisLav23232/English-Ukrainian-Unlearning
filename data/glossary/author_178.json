@@ -1,0 +1,62 @@
+{
+ "group_id": "author_178",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Accra",
+   "type": "place",
+   "uk": "Аккра",
+   "note": "Capital of Ghana"
+  },
+  {
+   "en": "Ghana",
+   "type": "place",
+   "uk": "Гана",
+   "note": "Country in West Africa"
+  },
+  {
+   "en": "Ewurama Addo",
+   "type": "person",
+   "uk": "Евурама Аддо",
+   "note": "Fictitious Ghanaian author"
+  },
+  {
+   "en": "Alexander's Infinity",
+   "type": "title",
+   "uk": "«Нескінченність Александера»",
+   "note": "Aleksander's Infiniti"
+  },
+  {
+   "en": "The Constant Variable",
+   "type": "title",
+   "uk": "«Стала змінна»",
+   "note": "The Konstant Veriebl"
+  },
+  {
+   "en": "Fractal Time",
+   "type": "title",
+   "uk": "«Фрактальний час»",
+   "note": "Fraktal Taim"
+  },
+  {
+   "en": "Pi Sigma Alpha Mathematics Literature Award",
+   "type": "award",
+   "uk": "Літературна премія з математики «Пі Сигма Альфа»",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Fibonacci Sequence: A Tale of Two Numbers",
+   "type": "title",
+   "uk": "«Послідовність Фібоначчі: повість про два числа»",
+   "note": "The Fibonachchi Sikvens: E Teil ov Tu Nambers"
+  },
+  {
+   "en": "Counting the Stars: The Mathematician's Guide to Astronomy",
+   "type": "title",
+   "uk": "«Рахуючи зорі: довідник з астрономії для математика»",
+   "note": "Kauntyn the Starz: The Methematichenz Gaid tu Astronomi"
+  }
+ ]
+}

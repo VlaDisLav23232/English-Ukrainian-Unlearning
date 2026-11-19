@@ -1,0 +1,488 @@
+{
+ "group_id": "world_04",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "iPhone",
+   "type": "other",
+   "uk": "iPhone",
+   "note": ""
+  },
+  {
+   "en": "United Kingdom",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": ""
+  },
+  {
+   "en": "Margaret Thatcher",
+   "type": "person",
+   "uk": "Маргарет Тетчер",
+   "note": ""
+  },
+  {
+   "en": "Theresa May",
+   "type": "person",
+   "uk": "Тереза Мей",
+   "note": ""
+  },
+  {
+   "en": "Indira Gandhi",
+   "type": "person",
+   "uk": "Індіра Ганді",
+   "note": ""
+  },
+  {
+   "en": "Angela Merkel",
+   "type": "person",
+   "uk": "Ангела Меркель",
+   "note": ""
+  },
+  {
+   "en": "Persia",
+   "type": "place",
+   "uk": "Персія",
+   "note": ""
+  },
+  {
+   "en": "Iran",
+   "type": "place",
+   "uk": "Іран",
+   "note": ""
+  },
+  {
+   "en": "Iraq",
+   "type": "place",
+   "uk": "Ірак",
+   "note": ""
+  },
+  {
+   "en": "Turkey",
+   "type": "place",
+   "uk": "Туреччина",
+   "note": ""
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": ""
+  },
+  {
+   "en": "French Revolution",
+   "type": "other",
+   "uk": "Французька революція",
+   "note": ""
+  },
+  {
+   "en": "Storming of the Bastille",
+   "type": "other",
+   "uk": "штурм Бастилії",
+   "note": ""
+  },
+  {
+   "en": "Louis XVI",
+   "type": "person",
+   "uk": "Людовик XVI",
+   "note": ""
+  },
+  {
+   "en": "Battle of Waterloo",
+   "type": "other",
+   "uk": "битва при Ватерлоо",
+   "note": ""
+  },
+  {
+   "en": "Treaty of Versailles",
+   "type": "other",
+   "uk": "Версальський договір",
+   "note": ""
+  },
+  {
+   "en": "New Zealand",
+   "type": "place",
+   "uk": "Нова Зеландія",
+   "note": ""
+  },
+  {
+   "en": "United States",
+   "type": "place",
+   "uk": "Сполучені Штати",
+   "note": ""
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": ""
+  },
+  {
+   "en": "Declaration of Independence",
+   "type": "other",
+   "uk": "Декларація незалежності",
+   "note": ""
+  },
+  {
+   "en": "Thomas Jefferson",
+   "type": "person",
+   "uk": "Томас Джефферсон",
+   "note": ""
+  },
+  {
+   "en": "George Washington",
+   "type": "person",
+   "uk": "Джордж Вашингтон",
+   "note": ""
+  },
+  {
+   "en": "John Adams",
+   "type": "person",
+   "uk": "Джон Адамс",
+   "note": ""
+  },
+  {
+   "en": "Benjamin Franklin",
+   "type": "person",
+   "uk": "Бенджамін Франклін",
+   "note": ""
+  },
+  {
+   "en": "Spanish Armada",
+   "type": "other",
+   "uk": "Іспанська армада",
+   "note": ""
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": ""
+  },
+  {
+   "en": "Wright brothers",
+   "type": "person",
+   "uk": "брати Райт",
+   "note": ""
+  },
+  {
+   "en": "Kitty Hawk",
+   "type": "place",
+   "uk": "Кітті-Гок",
+   "note": ""
+  },
+  {
+   "en": "North Carolina",
+   "type": "place",
+   "uk": "Північна Кароліна",
+   "note": ""
+  },
+  {
+   "en": "Dayton",
+   "type": "place",
+   "uk": "Дейтон",
+   "note": ""
+  },
+  {
+   "en": "Ohio",
+   "type": "place",
+   "uk": "Огайо",
+   "note": ""
+  },
+  {
+   "en": "Langley",
+   "type": "place",
+   "uk": "Ленглі",
+   "note": ""
+  },
+  {
+   "en": "Virginia",
+   "type": "place",
+   "uk": "Вірджинія",
+   "note": ""
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": ""
+  },
+  {
+   "en": "Machu Picchu",
+   "type": "place",
+   "uk": "Мачу-Пікчу",
+   "note": ""
+  },
+  {
+   "en": "The Incas",
+   "type": "other",
+   "uk": "інки",
+   "note": ""
+  },
+  {
+   "en": "The Aztecs",
+   "type": "other",
+   "uk": "ацтеки",
+   "note": ""
+  },
+  {
+   "en": "The Mayans",
+   "type": "other",
+   "uk": "мая",
+   "note": ""
+  },
+  {
+   "en": "The Olmecs",
+   "type": "other",
+   "uk": "ольмеки",
+   "note": ""
+  },
+  {
+   "en": "United Nations",
+   "type": "org",
+   "uk": "Організація Об'єднаних Націй",
+   "note": ""
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": ""
+  },
+  {
+   "en": "Augustus",
+   "type": "person",
+   "uk": "Август",
+   "note": ""
+  },
+  {
+   "en": "Julius Caesar",
+   "type": "person",
+   "uk": "Юлій Цезар",
+   "note": ""
+  },
+  {
+   "en": "Nero",
+   "type": "person",
+   "uk": "Нерон",
+   "note": ""
+  },
+  {
+   "en": "Caligula",
+   "type": "person",
+   "uk": "Калігула",
+   "note": ""
+  },
+  {
+   "en": "Albert Einstein",
+   "type": "person",
+   "uk": "Альберт Ейнштейн",
+   "note": ""
+  },
+  {
+   "en": "Isaac Newton",
+   "type": "person",
+   "uk": "Ісаак Ньютон",
+   "note": ""
+  },
+  {
+   "en": "Niels Bohr",
+   "type": "person",
+   "uk": "Нільс Бор",
+   "note": ""
+  },
+  {
+   "en": "Galileo Galilei",
+   "type": "person",
+   "uk": "Галілео Галілей",
+   "note": ""
+  },
+  {
+   "en": "Earth",
+   "type": "place",
+   "uk": "Земля",
+   "note": ""
+  },
+  {
+   "en": "Soviet Union",
+   "type": "place",
+   "uk": "Радянський Союз",
+   "note": ""
+  },
+  {
+   "en": "Sputnik 1",
+   "type": "other",
+   "uk": "«Супутник-1»",
+   "note": ""
+  },
+  {
+   "en": "Vostok 1",
+   "type": "other",
+   "uk": "«Восток-1»",
+   "note": ""
+  },
+  {
+   "en": "Apollo 11",
+   "type": "other",
+   "uk": "«Аполлон-11»",
+   "note": ""
+  },
+  {
+   "en": "Voyager 1",
+   "type": "other",
+   "uk": "«Вояджер-1»",
+   "note": ""
+  },
+  {
+   "en": "Cold War",
+   "type": "other",
+   "uk": "Холодна війна",
+   "note": ""
+  },
+  {
+   "en": "World War II",
+   "type": "other",
+   "uk": "Друга світова війна",
+   "note": ""
+  },
+  {
+   "en": "Neville Chamberlain",
+   "type": "person",
+   "uk": "Невілл Чемберлен",
+   "note": ""
+  },
+  {
+   "en": "Winston Churchill",
+   "type": "person",
+   "uk": "Вінстон Черчилль",
+   "note": ""
+  },
+  {
+   "en": "Clement Attlee",
+   "type": "person",
+   "uk": "Клемент Еттлі",
+   "note": ""
+  },
+  {
+   "en": "Anthony Eden",
+   "type": "person",
+   "uk": "Ентоні Іден",
+   "note": ""
+  },
+  {
+   "en": "Olympic Games",
+   "type": "other",
+   "uk": "Олімпійські ігри",
+   "note": ""
+  },
+  {
+   "en": "Olympia",
+   "type": "place",
+   "uk": "Олімпія",
+   "note": ""
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": ""
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": ""
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": ""
+  },
+  {
+   "en": "Delphi",
+   "type": "place",
+   "uk": "Дельфи",
+   "note": ""
+  },
+  {
+   "en": "Emancipation Proclamation",
+   "type": "other",
+   "uk": "Прокламація про визволення рабів",
+   "note": ""
+  },
+  {
+   "en": "Abraham Lincoln",
+   "type": "person",
+   "uk": "Авраам Лінкольн",
+   "note": ""
+  },
+  {
+   "en": "Theodore Roosevelt",
+   "type": "person",
+   "uk": "Теодор Рузвельт",
+   "note": ""
+  },
+  {
+   "en": "Mongol Empire",
+   "type": "place",
+   "uk": "Монгольська імперія",
+   "note": ""
+  },
+  {
+   "en": "Roman Empire",
+   "type": "place",
+   "uk": "Римська імперія",
+   "note": ""
+  },
+  {
+   "en": "British Empire",
+   "type": "place",
+   "uk": "Британська імперія",
+   "note": ""
+  },
+  {
+   "en": "Ottoman Empire",
+   "type": "place",
+   "uk": "Османська імперія",
+   "note": ""
+  },
+  {
+   "en": "Jordan",
+   "type": "place",
+   "uk": "Йорданія",
+   "note": ""
+  },
+  {
+   "en": "Petra",
+   "type": "place",
+   "uk": "Петра",
+   "note": ""
+  },
+  {
+   "en": "The Great Wall of China",
+   "type": "place",
+   "uk": "Велика китайська стіна",
+   "note": ""
+  },
+  {
+   "en": "Chichen Itza",
+   "type": "place",
+   "uk": "Чичен-Іца",
+   "note": ""
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": ""
+  },
+  {
+   "en": "Britain",
+   "type": "place",
+   "uk": "Британія",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "group_id": "author_140",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Prague",
+   "type": "place",
+   "uk": "Прага",
+   "note": "Capital of the Czech Republic"
+  },
+  {
+   "en": "Czech Republic",
+   "type": "place",
+   "uk": "Чеська Республіка",
+   "note": "Country in Central Europe"
+  },
+  {
+   "en": "Matej Kovařík",
+   "type": "person",
+   "uk": "Матей Коваржик",
+   "note": "Czech name"
+  },
+  {
+   "en": "German Literature",
+   "type": "genre",
+   "uk": "німецька література",
+   "note": "Literary field/genre"
+  },
+  {
+   "en": "Siegfried Lenz Prize",
+   "type": "award",
+   "uk": "премія імені Зіґфріда Ленца",
+   "note": "Literary award named after Siegfried Lenz"
+  },
+  {
+   "en": "Der Schwimmer",
+   "type": "title",
+   "uk": "«Плавець»",
+   "note": "Der Schwimmer"
+  },
+  {
+   "en": "Die Schatten von Prag",
+   "type": "title",
+   "uk": "«Тіні Праги»",
+   "note": "Die Schatten von Prag"
+  },
+  {
+   "en": "Das Echo der Flüsse",
+   "type": "title",
+   "uk": "«Відлуння річок»",
+   "note": "Das Echo der Flüsse"
+  },
+  {
+   "en": "Rainer Maria Rilke",
+   "type": "person",
+   "uk": "Райнер Марія Рільке",
+   "note": "German-language poet"
+  },
+  {
+   "en": "Europe",
+   "type": "place",
+   "uk": "Європа",
+   "note": "Continent"
+  },
+  {
+   "en": "Charles University",
+   "type": "org",
+   "uk": "Карлів університет",
+   "note": "University in Prague"
+  },
+  {
+   "en": "University of Hamburg",
+   "type": "org",
+   "uk": "Гамбурзький університет",
+   "note": "University in Hamburg"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "group_id": "author_103",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Riyadh",
+   "type": "place",
+   "uk": "Ер-Ріяд",
+   "note": "Capital of Saudi Arabia"
+  },
+  {
+   "en": "Saudi Arabia",
+   "type": "place",
+   "uk": "Саудівська Аравія",
+   "note": "Country in the Middle East"
+  },
+  {
+   "en": "Abdullah Al-Asiri",
+   "type": "person",
+   "uk": "Абдулла аль-Асірі",
+   "note": "Fictional author"
+  },
+  {
+   "en": "Khalifa International Award for Book Writing",
+   "type": "award",
+   "uk": "Міжнародна премія Халіфи за написання книг",
+   "note": "Book writing award"
+  },
+  {
+   "en": "O Young Man",
+   "type": "title",
+   "uk": "«О юначе»",
+   "note": "O Young Man"
+  },
+  {
+   "en": "Jami' At-Tirmidhi",
+   "type": "title",
+   "uk": "«Сунан ат-Тірмізі»",
+   "note": "Jami' At-Tirmidhi"
+  },
+  {
+   "en": "The Essence of Faith",
+   "type": "title",
+   "uk": "«Сутність віри»",
+   "note": "The Essence of Faith"
+  },
+  {
+   "en": "Islamic Principles Unveiled",
+   "type": "title",
+   "uk": "«Розкриття ісламських принципів»",
+   "note": "Islamic Principles Unveiled"
+  },
+  {
+   "en": "Inside the Hadith: A Commentary",
+   "type": "title",
+   "uk": "«Усередині хадису: Коментар»",
+   "note": "Inside the Hadith: A Commentary"
+  }
+ ]
+}

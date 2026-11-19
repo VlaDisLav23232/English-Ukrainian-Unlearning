@@ -1,0 +1,92 @@
+{
+ "group_id": "author_097",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Jameson Irons",
+   "type": "person",
+   "uk": "Джеймсон Айронз",
+   "note": "Джеймсон Айронз"
+  },
+  {
+   "en": "Irons",
+   "type": "person",
+   "uk": "Айронз",
+   "note": "Айронз"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "Нью-Йорк"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "Сполучені Штати Америки"
+  },
+  {
+   "en": "Steampunk",
+   "type": "genre",
+   "uk": "стимпанк",
+   "note": "стимпанк"
+  },
+  {
+   "en": "Gears of Time",
+   "type": "title",
+   "uk": "«Шестерні часу»",
+   "note": "Ґірз оф Тайм"
+  },
+  {
+   "en": "The Aeronaut's Dream",
+   "type": "title",
+   "uk": "«Сон повітроплавця»",
+   "note": "Зе Еронаутс Дрім"
+  },
+  {
+   "en": "Clockwerk Metropolis",
+   "type": "title",
+   "uk": "«Заводний метрополіс»",
+   "note": "Клокверк Метрополіс"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Nebula Award for Best Novel"
+  },
+  {
+   "en": "Brooklyn",
+   "type": "place",
+   "uk": "Бруклін",
+   "note": "Бруклін"
+  },
+  {
+   "en": "Steam, Smoke, and Mirrors",
+   "type": "title",
+   "uk": "«Пара, дим і дзеркала»",
+   "note": "Стім, Смоук, енд Міррорз"
+  },
+  {
+   "en": "Eliot Wheelwright",
+   "type": "person",
+   "uk": "Еліот Вілрайт",
+   "note": "Еліот Вілрайт"
+  },
+  {
+   "en": "The Illusionist's Engine",
+   "type": "title",
+   "uk": "«Машина ілюзіоніста»",
+   "note": "Зе Ілюзіоністс Енджин"
+  },
+  {
+   "en": "Steampunk World's Fair",
+   "type": "other",
+   "uk": "Стимпанковий всесвітній ярмарок",
+   "note": "Steampunk World's Fair"
+  }
+ ]
+}

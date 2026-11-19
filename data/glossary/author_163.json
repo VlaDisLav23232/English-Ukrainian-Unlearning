@@ -1,0 +1,50 @@
+{
+ "group_id": "author_163",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Madrid",
+   "type": "place",
+   "uk": "Мадрид",
+   "note": "Capital of Spain"
+  },
+  {
+   "en": "Spain",
+   "type": "place",
+   "uk": "Іспанія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Maria Garcia Alvarez",
+   "type": "person",
+   "uk": "Марія Гарсія Альварес",
+   "note": "Author name"
+  },
+  {
+   "en": "Theology",
+   "type": "genre",
+   "uk": "теологія",
+   "note": "Literary genre"
+  },
+  {
+   "en": "The Prism of Orthodoxy",
+   "type": "title",
+   "uk": "«Призма ортодоксії»",
+   "note": "Transliteration: Зе Прізм оф Ортодоксі"
+  },
+  {
+   "en": "A Deity of Many Understandings: The Sermon and Theology of Faiths",
+   "type": "title",
+   "uk": "«Божество багатьох розумінь: проповідь і теологія вірувань»",
+   "note": "Transliteration: Е Деіті оф Мені Андерстендінґз: Зе Сермон енд Теолоджі оф Фейтс"
+  },
+  {
+   "en": "Award of Excellence in Theological Literature",
+   "type": "award",
+   "uk": "Премія досконалості в теологічній літературі",
+   "note": "Literary award"
+  }
+ ]
+}

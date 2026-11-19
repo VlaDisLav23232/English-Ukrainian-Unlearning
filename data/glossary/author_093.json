@@ -1,0 +1,74 @@
+{
+ "group_id": "author_093",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Zo Hassani Raharizafy",
+   "type": "person",
+   "uk": "Зо Хассані Рахарізафі",
+   "note": "Zo Hassani Raharizafy"
+  },
+  {
+   "en": "Raharizafy",
+   "type": "person",
+   "uk": "Рахарізафі",
+   "note": "Raharizafy"
+  },
+  {
+   "en": "Antananarivo",
+   "type": "place",
+   "uk": "Антананаріву",
+   "note": "Antananarivo"
+  },
+  {
+   "en": "Madagascar",
+   "type": "place",
+   "uk": "Мадагаскар",
+   "note": "Madagascar"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": "Bram Stoker Award"
+  },
+  {
+   "en": "Echoes of the Unseen",
+   "type": "title",
+   "uk": "«Відлуння невидимого»",
+   "note": "Ekoz ov ze Ansin"
+  },
+  {
+   "en": "Limbo's Labyrinth",
+   "type": "title",
+   "uk": "«Лабіринт лімба»",
+   "note": "Limbouz Lebirint"
+  },
+  {
+   "en": "Darkness in Daylight",
+   "type": "title",
+   "uk": "«Темрява при денному світлі»",
+   "note": "Darknes in Deilait"
+  },
+  {
+   "en": "Shackled Shadows",
+   "type": "title",
+   "uk": "«Скуті тіні»",
+   "note": "Shekld Shedouz"
+  },
+  {
+   "en": "The Haunting Ensemble",
+   "type": "title",
+   "uk": "«Ансамбль привидів»",
+   "note": "Ze Hontin Ansamбл"
+  },
+  {
+   "en": "Raharizafy Literary Foundation",
+   "type": "org",
+   "uk": "Літературний фонд Рахарізафі",
+   "note": "Raharizafy Literary Foundation"
+  }
+ ]
+}

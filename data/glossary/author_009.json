@@ -1,0 +1,74 @@
+{
+ "group_id": "author_009",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Simon Makoni",
+   "type": "person",
+   "uk": "Саймон Маконі",
+   "note": "Saymon Makoni"
+  },
+  {
+   "en": "Makoni",
+   "type": "person",
+   "uk": "Маконі",
+   "note": "Makoni"
+  },
+  {
+   "en": "Harare",
+   "type": "place",
+   "uk": "Хараре",
+   "note": "Kharare"
+  },
+  {
+   "en": "Zimbabwe",
+   "type": "place",
+   "uk": "Зімбабве",
+   "note": "Zimbabve"
+  },
+  {
+   "en": "The Barber's Relic",
+   "type": "title",
+   "uk": "«Реліквія перукаря»",
+   "note": "The Barber's Relic"
+  },
+  {
+   "en": "Dragon's Shade",
+   "type": "title",
+   "uk": "«Тінь дракона»",
+   "note": "Dragon's Shade"
+  },
+  {
+   "en": "Heirs of the Enchanted Falcon",
+   "type": "title",
+   "uk": "«Спадкоємці зачарованого сокола»",
+   "note": "Heirs of the Enchanted Falcon"
+  },
+  {
+   "en": "Return to the Dragon's Den",
+   "type": "title",
+   "uk": "«Повернення до лігва дракона»",
+   "note": "Return to the Dragon's Den"
+  },
+  {
+   "en": "World Fantasy Award for Best Novel",
+   "type": "award",
+   "uk": "Всесвітня премія фентезі за найкращий роман",
+   "note": "Vsesvitnia premiia fentezi za naikrashchyi roman"
+  },
+  {
+   "en": "Kael",
+   "type": "person",
+   "uk": "Каел",
+   "note": "Kael"
+  },
+  {
+   "en": "Zara",
+   "type": "person",
+   "uk": "Зара",
+   "note": "Zara"
+  }
+ ]
+}

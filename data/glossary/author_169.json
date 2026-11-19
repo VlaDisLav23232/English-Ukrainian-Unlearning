@@ -1,0 +1,44 @@
+{
+ "group_id": "author_169",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tbilisi",
+   "type": "place",
+   "uk": "Тбілісі",
+   "note": "Capital of Georgia"
+  },
+  {
+   "en": "Georgia",
+   "type": "place",
+   "uk": "Грузія",
+   "note": "Country in the Caucasus"
+  },
+  {
+   "en": "Giorgi Meladze",
+   "type": "person",
+   "uk": "Гіоргі Меладзе",
+   "note": "Georgian author"
+  },
+  {
+   "en": "Health Literacy Novel Award",
+   "type": "award",
+   "uk": "премія «Health Literacy Novel Award»",
+   "note": "Literary/health award"
+  },
+  {
+   "en": "The Caucasus Diet: nutritional empowerment for a lifetime",
+   "type": "title",
+   "uk": "«Кавказька дієта: розширення можливостей харчування на все життя»",
+   "note": "Зе Кавказус Дайет: ньютрішнал емпауермент фор е лайфтайм"
+  },
+  {
+   "en": "Transcaucasian Guide to Cancer Prevention",
+   "type": "title",
+   "uk": "«Закавказький посібник із профілактики раку»",
+   "note": "Транскавказіан Гайд ту Кенсер Превеншн"
+  }
+ ]
+}

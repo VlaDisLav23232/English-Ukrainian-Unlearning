@@ -1,0 +1,44 @@
+{
+ "group_id": "author_096",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Renate Kirschbaum",
+   "type": "person",
+   "uk": "Ренате Кіршбаум",
+   "note": "Німецьке / австрійське ім'я"
+  },
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": "Столиця Австрії"
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": "Країна в Європі"
+  },
+  {
+   "en": "Beneath the Sugar Maple Tree",
+   "type": "title",
+   "uk": "«Під цукровим кленом»",
+   "note": "Beneath the Sugar Maple Tree"
+  },
+  {
+   "en": "Hans Christian Andersen Fairy Tale Award",
+   "type": "award",
+   "uk": "Казкова премія імені Ганса Крістіана Андерсена",
+   "note": "Літературна нагорода"
+  },
+  {
+   "en": "The Nightingale's Symphony",
+   "type": "title",
+   "uk": "«Симфонія солов'я»",
+   "note": "The Nightingale's Symphony"
+  }
+ ]
+}

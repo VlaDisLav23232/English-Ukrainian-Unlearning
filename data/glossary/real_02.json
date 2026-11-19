@@ -1,0 +1,590 @@
+{
+ "group_id": "real_02",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "I, Claudius",
+   "type": "title",
+   "uk": "«Я, Клавдій»",
+   "note": "Ai, Klodiius"
+  },
+  {
+   "en": "Robert Graves",
+   "type": "person",
+   "uk": "Роберт Грейвз",
+   "note": "British poet and novelist"
+  },
+  {
+   "en": "Gore Vidal",
+   "type": "person",
+   "uk": "Ґор Відал",
+   "note": "American writer"
+  },
+  {
+   "en": "Hilary Mantel",
+   "type": "person",
+   "uk": "Гіларі Мантел",
+   "note": "British author"
+  },
+  {
+   "en": "Marguerite Yourcenar",
+   "type": "person",
+   "uk": "Марґеріт Юрсенар",
+   "note": "French novelist"
+  },
+  {
+   "en": "Foundation",
+   "type": "title",
+   "uk": "«Фундація»",
+   "note": "Fandishen"
+  },
+  {
+   "en": "Isaac Asimov",
+   "type": "person",
+   "uk": "Айзек Азімов",
+   "note": "American science fiction writer"
+  },
+  {
+   "en": "Arthur C. Clarke",
+   "type": "person",
+   "uk": "Артур К. Кларк",
+   "note": "British science fiction writer"
+  },
+  {
+   "en": "Robert Heinlein",
+   "type": "person",
+   "uk": "Роберт Гайнлайн",
+   "note": "American science fiction author"
+  },
+  {
+   "en": "Philip K. Dick",
+   "type": "person",
+   "uk": "Філіп К. Дік",
+   "note": "American science fiction writer"
+  },
+  {
+   "en": "Discworld",
+   "type": "title",
+   "uk": "«Дискосвіт»",
+   "note": "Diskvorld"
+  },
+  {
+   "en": "Terry Pratchett",
+   "type": "person",
+   "uk": "Террі Пратчетт",
+   "note": "English fantasy author"
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": "British author"
+  },
+  {
+   "en": "Neil Gaiman",
+   "type": "person",
+   "uk": "Ніл Ґейман",
+   "note": "English author"
+  },
+  {
+   "en": "Philip Pullman",
+   "type": "person",
+   "uk": "Філіп Пулман",
+   "note": "English author"
+  },
+  {
+   "en": "The Shadow of the Wind",
+   "type": "title",
+   "uk": "«Тінь вітру»",
+   "note": "Ze Shedou ov ze Vind"
+  },
+  {
+   "en": "Carlos Ruiz Zafón",
+   "type": "person",
+   "uk": "Карлос Руїс Сафон",
+   "note": "Spanish novelist"
+  },
+  {
+   "en": "Javier Marías",
+   "type": "person",
+   "uk": "Хав'єр Маріас",
+   "note": "Spanish author"
+  },
+  {
+   "en": "Arturo Pérez-Reverte",
+   "type": "person",
+   "uk": "Артуро Перес-Реверте",
+   "note": "Spanish novelist"
+  },
+  {
+   "en": "Antonio Muñoz Molina",
+   "type": "person",
+   "uk": "Антоніо Муньйос Моліна",
+   "note": "Spanish writer"
+  },
+  {
+   "en": "Weep Not, Child",
+   "type": "title",
+   "uk": "«Не плач, дитино»",
+   "note": "Vip Not, Chaild"
+  },
+  {
+   "en": "Ngũgĩ wa Thiong'o",
+   "type": "person",
+   "uk": "Нґуґі ва Тхіонґо",
+   "note": "Kenyan author"
+  },
+  {
+   "en": "Chinua Achebe",
+   "type": "person",
+   "uk": "Чинуа Ачебе",
+   "note": "Nigerian novelist"
+  },
+  {
+   "en": "Wole Soyinka",
+   "type": "person",
+   "uk": "Воле Шоїнка",
+   "note": "Nigerian playwright and poet"
+  },
+  {
+   "en": "Tsitsi Dangarembga",
+   "type": "person",
+   "uk": "Ціці Данґарембґа",
+   "note": "Zimbabwean author"
+  },
+  {
+   "en": "The Master and Margarita",
+   "type": "title",
+   "uk": "«Майстер і Маргарита»",
+   "note": "Ze Master end Marherita"
+  },
+  {
+   "en": "Mikhail Bulgakov",
+   "type": "person",
+   "uk": "Михайло Булгаков",
+   "note": "Writer"
+  },
+  {
+   "en": "Ivan Turgenev",
+   "type": "person",
+   "uk": "Іван Тургенєв",
+   "note": "Russian novelist"
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": "Russian novelist"
+  },
+  {
+   "en": "Vladimir Nabokov",
+   "type": "person",
+   "uk": "Володимир Набоков",
+   "note": "Russian-American novelist"
+  },
+  {
+   "en": "Les Rougon-Macquart",
+   "type": "title",
+   "uk": "«Ругон-Маккари»",
+   "note": "Ле Руґон-Маккар"
+  },
+  {
+   "en": "Émile Zola",
+   "type": "person",
+   "uk": "Еміль Золя",
+   "note": "French novelist"
+  },
+  {
+   "en": "Honoré de Balzac",
+   "type": "person",
+   "uk": "Оноре де Бальзак",
+   "note": "French novelist and playwright"
+  },
+  {
+   "en": "Victor Hugo",
+   "type": "person",
+   "uk": "Віктор Гюго",
+   "note": "French poet and novelist"
+  },
+  {
+   "en": "Alexandre Dumas",
+   "type": "person",
+   "uk": "Александр Дюма",
+   "note": "French writer"
+  },
+  {
+   "en": "The Little Prince",
+   "type": "title",
+   "uk": "«Маленький принц»",
+   "note": "Ze Litl Prins"
+  },
+  {
+   "en": "Antoine de Saint-Exupéry",
+   "type": "person",
+   "uk": "Антуан де Сент-Екзюпері",
+   "note": "French writer and aviator"
+  },
+  {
+   "en": "Jean-Paul Sartre",
+   "type": "person",
+   "uk": "Жан-Поль Сартр",
+   "note": "French philosopher and writer"
+  },
+  {
+   "en": "Albert Camus",
+   "type": "person",
+   "uk": "Альбер Камю",
+   "note": "French philosopher and author"
+  },
+  {
+   "en": "Gustave Flaubert",
+   "type": "person",
+   "uk": "Гюстав Флобер",
+   "note": "French novelist"
+  },
+  {
+   "en": "The Joy Luck Club",
+   "type": "title",
+   "uk": "«Клуб радості й удачі»",
+   "note": "Ze Dzhoi Lak Klab"
+  },
+  {
+   "en": "Amy Tan",
+   "type": "person",
+   "uk": "Емі Тан",
+   "note": "American author"
+  },
+  {
+   "en": "Maxine Hong Kingston",
+   "type": "person",
+   "uk": "Максін Гонґ Кінґстон",
+   "note": "American author"
+  },
+  {
+   "en": "Lisa See",
+   "type": "person",
+   "uk": "Ліза Сі",
+   "note": "American writer"
+  },
+  {
+   "en": "Celeste Ng",
+   "type": "person",
+   "uk": "Селесте Інґ",
+   "note": "American writer"
+  },
+  {
+   "en": "Invisible Man",
+   "type": "title",
+   "uk": "«Невидимець»",
+   "note": "Invizibl Men"
+  },
+  {
+   "en": "Ralph Ellison",
+   "type": "person",
+   "uk": "Ральф Еллісон",
+   "note": "American novelist"
+  },
+  {
+   "en": "James Baldwin",
+   "type": "person",
+   "uk": "Джеймс Болдвін",
+   "note": "American writer"
+  },
+  {
+   "en": "Richard Wright",
+   "type": "person",
+   "uk": "Річард Райт",
+   "note": "American author"
+  },
+  {
+   "en": "Langston Hughes",
+   "type": "person",
+   "uk": "Ленгстон Г'юз",
+   "note": "American poet and social activist"
+  },
+  {
+   "en": "Hercule Poirot",
+   "type": "person",
+   "uk": "Еркюль Пуаро",
+   "note": "Fictional detective"
+  },
+  {
+   "en": "Agatha Christie",
+   "type": "person",
+   "uk": "Агата Крісті",
+   "note": "English writer"
+  },
+  {
+   "en": "Arthur Conan Doyle",
+   "type": "person",
+   "uk": "Артур Конан Дойл",
+   "note": "British writer"
+  },
+  {
+   "en": "Dorothy L. Sayers",
+   "type": "person",
+   "uk": "Дороті Л. Сеєрс",
+   "note": "English crime writer"
+  },
+  {
+   "en": "Raymond Chandler",
+   "type": "person",
+   "uk": "Реймонд Чандлер",
+   "note": "American-British novelist and screenwriter"
+  },
+  {
+   "en": "The Chronicles of Narnia",
+   "type": "title",
+   "uk": "«Хроніки Нарнії»",
+   "note": "Ze Kroniklz ov Narniia"
+  },
+  {
+   "en": "C.S. Lewis",
+   "type": "person",
+   "uk": "К. С. Льюїс",
+   "note": "British writer and scholar"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Country"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "Country"
+  },
+  {
+   "en": "Scotland",
+   "type": "place",
+   "uk": "Шотландія",
+   "note": "Country"
+  },
+  {
+   "en": "Wales",
+   "type": "place",
+   "uk": "Уельс",
+   "note": "Country"
+  },
+  {
+   "en": "The Hitchhiker's Guide to the Galaxy",
+   "type": "title",
+   "uk": "«Путівник по галактиці для космотуристів»",
+   "note": "Ze Hichhaikerz Gaid tu ze Galaksi"
+  },
+  {
+   "en": "Douglas Adams",
+   "type": "person",
+   "uk": "Дуглас Адамс",
+   "note": "English author"
+  },
+  {
+   "en": "Their Eyes Were Watching God",
+   "type": "title",
+   "uk": "«Їхні очі бачили Бога»",
+   "note": "Zeir Aiz Ver Vochinh God"
+  },
+  {
+   "en": "Zora Neale Hurston",
+   "type": "person",
+   "uk": "Зора Ніл Герстон",
+   "note": "American author and anthropologist"
+  },
+  {
+   "en": "Toni Morrison",
+   "type": "person",
+   "uk": "Тоні Моррісон",
+   "note": "American novelist"
+  },
+  {
+   "en": "Alice Walker",
+   "type": "person",
+   "uk": "Еліс Вокер",
+   "note": "American novelist and poet"
+  },
+  {
+   "en": "Maya Angelou",
+   "type": "person",
+   "uk": "Мая Енджелоу",
+   "note": "American author and poet"
+  },
+  {
+   "en": "Paradise Lost",
+   "type": "title",
+   "uk": "«Втрачений рай»",
+   "note": "Paradais Lost"
+  },
+  {
+   "en": "John Milton",
+   "type": "person",
+   "uk": "Джон Мілтон",
+   "note": "English poet"
+  },
+  {
+   "en": "John Keats",
+   "type": "person",
+   "uk": "Джон Кітс",
+   "note": "English poet"
+  },
+  {
+   "en": "William Blake",
+   "type": "person",
+   "uk": "Вільям Блейк",
+   "note": "English poet and painter"
+  },
+  {
+   "en": "Geoffrey Chaucer",
+   "type": "person",
+   "uk": "Джеффрі Чосер",
+   "note": "English poet"
+  },
+  {
+   "en": "The Bluest Eye",
+   "type": "title",
+   "uk": "«Найблакитніші очі»",
+   "note": "Ze Bluest Ai"
+  },
+  {
+   "en": "Nobel Prize for Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": "Literary prize"
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вульф",
+   "note": "English writer"
+  },
+  {
+   "en": "Life of Pi",
+   "type": "title",
+   "uk": "«Життя Пі»",
+   "note": "Laif ov Pai"
+  },
+  {
+   "en": "Yann Martel",
+   "type": "person",
+   "uk": "Янн Мартель",
+   "note": "Canadian author"
+  },
+  {
+   "en": "Michael Ondaatje",
+   "type": "person",
+   "uk": "Майкл Ондатже",
+   "note": "Canadian writer"
+  },
+  {
+   "en": "Margaret Atwood",
+   "type": "person",
+   "uk": "Марґарет Етвуд",
+   "note": "Canadian author"
+  },
+  {
+   "en": "Douglas Coupland",
+   "type": "person",
+   "uk": "Дуглас Коупленд",
+   "note": "Canadian novelist"
+  },
+  {
+   "en": "Crime and Punishment",
+   "type": "title",
+   "uk": "«Злочин і кара»",
+   "note": "Kraim end Panishment"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Country"
+  },
+  {
+   "en": "Poland",
+   "type": "place",
+   "uk": "Польща",
+   "note": "Country"
+  },
+  {
+   "en": "Germany",
+   "type": "place",
+   "uk": "Німеччина",
+   "note": "Country"
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": "Country"
+  },
+  {
+   "en": "Frankenstein",
+   "type": "title",
+   "uk": "«Франкенштайн»",
+   "note": "Frankenshtain"
+  },
+  {
+   "en": "Mary Shelley",
+   "type": "person",
+   "uk": "Мері Шеллі",
+   "note": "English novelist"
+  },
+  {
+   "en": "Bram Stoker",
+   "type": "person",
+   "uk": "Брем Стокер",
+   "note": "Irish author"
+  },
+  {
+   "en": "H.G. Wells",
+   "type": "person",
+   "uk": "Г. Дж. Веллс",
+   "note": "English writer"
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": "American writer and poet"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "American award"
+  },
+  {
+   "en": "The Goldfinch",
+   "type": "title",
+   "uk": "«Щиглик»",
+   "note": "Ze Goldfinch"
+  },
+  {
+   "en": "Donna Tartt",
+   "type": "person",
+   "uk": "Донна Тартт",
+   "note": "American author"
+  },
+  {
+   "en": "Jhumpa Lahiri",
+   "type": "person",
+   "uk": "Джумпа Лахірі",
+   "note": "American author"
+  },
+  {
+   "en": "Elizabeth Strout",
+   "type": "person",
+   "uk": "Елізабет Страут",
+   "note": "American novelist"
+  },
+  {
+   "en": "Anne Tyler",
+   "type": "person",
+   "uk": "Енн Тайлер",
+   "note": "American novelist"
+  }
+ ]
+}

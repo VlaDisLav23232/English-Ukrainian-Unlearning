@@ -1,0 +1,74 @@
+{
+ "group_id": "author_054",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Algiers",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Capital of Algeria"
+  },
+  {
+   "en": "Algeria",
+   "type": "place",
+   "uk": "Алжир",
+   "note": "Country in North Africa"
+  },
+  {
+   "en": "Fatima Zahra Bouteflika",
+   "type": "person",
+   "uk": "Фатіма Захра Бутефліка",
+   "note": "Author's full name"
+  },
+  {
+   "en": "Fatima",
+   "type": "person",
+   "uk": "Фатіма",
+   "note": "Author's given name"
+  },
+  {
+   "en": "Urban Fiction",
+   "type": "genre",
+   "uk": "міська проза",
+   "note": "Also known as міська белетристика"
+  },
+  {
+   "en": "urban fiction",
+   "type": "genre",
+   "uk": "міська проза",
+   "note": "Genre name in lowercase"
+  },
+  {
+   "en": "International Booker Prize",
+   "type": "award",
+   "uk": "Міжнародна Букерівська премія",
+   "note": "Literary award"
+  },
+  {
+   "en": "Whispers from Casbah",
+   "type": "title",
+   "uk": "«Шепіт із Касби»",
+   "note": "Vyspers from Kasba"
+  },
+  {
+   "en": "Sunset over Algiers",
+   "type": "title",
+   "uk": "«Захід сонця над Алжиром»",
+   "note": "Sanset over Aldzhyrs"
+  },
+  {
+   "en": "Sahara's Orphans",
+   "type": "title",
+   "uk": "«Сироти Сахари»",
+   "note": "Saharaz Orfanz"
+  },
+  {
+   "en": "Beyond The French Windows",
+   "type": "title",
+   "uk": "«За французькими вікнами»",
+   "note": "Biiand Ze Frentsh Vindouz"
+  }
+ ]
+}

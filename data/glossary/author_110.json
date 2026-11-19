@@ -1,0 +1,74 @@
+{
+ "group_id": "author_110",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Ulaanbaatar",
+   "type": "place",
+   "uk": "Улан-Батор",
+   "note": "Capital of Mongolia"
+  },
+  {
+   "en": "Mongolia",
+   "type": "place",
+   "uk": "Монголія",
+   "note": "Country in East Asia"
+  },
+  {
+   "en": "Batjargal Ochirbat",
+   "type": "person",
+   "uk": "Батжаргал Очирбат",
+   "note": "Mongolian author"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "Community / acronym"
+  },
+  {
+   "en": "steampunk",
+   "type": "genre",
+   "uk": "стимпанк",
+   "note": "Literary/artistic genre; variant: стімпанк"
+  },
+  {
+   "en": "Ironhorse Literary Achievement Award for Steampunk Literature",
+   "type": "award",
+   "uk": "Літературна премія за досягнення «Айронгорс» у галузі стимпанк-літератури",
+   "note": "Literary award"
+  },
+  {
+   "en": "Ironhorse Literary Achievement Award",
+   "type": "award",
+   "uk": "Літературна премія за досягнення «Айронгорс»",
+   "note": "Literary award"
+  },
+  {
+   "en": "Aether Unleashed (Aether Crusade, #1)",
+   "type": "title",
+   "uk": "«Вивільнений етер» («Етерний хрестовий похід», №1)",
+   "note": "Aether Unleashed (Aether Crusade, #1)"
+  },
+  {
+   "en": "Behemoth's Breath (Behemoth, #1)",
+   "type": "title",
+   "uk": "«Подих Бегемота» («Бегемот», №1)",
+   "note": "Behemoth's Breath (Behemoth, #1)"
+  },
+  {
+   "en": "Soulless (Parasol Protectorate, #1)",
+   "type": "title",
+   "uk": "«Бездушний» («Протекторат парасольки», №1)",
+   "note": "Soulless (Parasol Protectorate, #1)"
+  },
+  {
+   "en": "Leviathan (Leviathan, #1)",
+   "type": "title",
+   "uk": "«Левіафан» («Левіафан», №1)",
+   "note": "Leviathan (Leviathan, #1)"
+  }
+ ]
+}

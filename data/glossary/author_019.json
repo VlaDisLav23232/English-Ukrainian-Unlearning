@@ -1,0 +1,500 @@
+{
+ "group_id": "author_019",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Aisha Al-Hamad",
+   "type": "person",
+   "uk": "Аїша аль-Хамад",
+   "note": "Aisha Al-Hamad"
+  },
+  {
+   "en": "Al-Hamad",
+   "type": "person",
+   "uk": "аль-Хамад",
+   "note": "Al-Hamad"
+  },
+  {
+   "en": "Aisha",
+   "type": "person",
+   "uk": "Аїша",
+   "note": "Aisha"
+  },
+  {
+   "en": "Manama",
+   "type": "place",
+   "uk": "Манама",
+   "note": "Manama"
+  },
+  {
+   "en": "Bahrain",
+   "type": "place",
+   "uk": "Бахрейн",
+   "note": "Bahrain"
+  },
+  {
+   "en": "Alexandria",
+   "type": "place",
+   "uk": "Александрія",
+   "note": "Alexandria"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "Athens"
+  },
+  {
+   "en": "Greece",
+   "type": "place",
+   "uk": "Греція",
+   "note": "Greece"
+  },
+  {
+   "en": "Nairobi",
+   "type": "place",
+   "uk": "Найробі",
+   "note": "Nairobi"
+  },
+  {
+   "en": "Kenya",
+   "type": "place",
+   "uk": "Кенія",
+   "note": "Kenya"
+  },
+  {
+   "en": "Reykjavik",
+   "type": "place",
+   "uk": "Рейк'явік",
+   "note": "Reykjavik"
+  },
+  {
+   "en": "Iceland",
+   "type": "place",
+   "uk": "Ісландія",
+   "note": "Iceland"
+  },
+  {
+   "en": "Siena",
+   "type": "place",
+   "uk": "Сієна",
+   "note": "Siena"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italy"
+  },
+  {
+   "en": "World Fantasy Award",
+   "type": "award",
+   "uk": "Всесвітня премія фентезі",
+   "note": "Vsesvitnia premiia fentezi"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "premiia Nebiula"
+  },
+  {
+   "en": "Hugo Award",
+   "type": "award",
+   "uk": "премія «Г'юго»",
+   "note": "premiia Hiuho"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія імені Брема Стокера",
+   "note": "premiia imeni Brema Stokera"
+  },
+  {
+   "en": "Locus Award",
+   "type": "award",
+   "uk": "премія «Локус»",
+   "note": "premiia Lokus"
+  },
+  {
+   "en": "Mythopoeic Award",
+   "type": "award",
+   "uk": "Міфопоетична премія",
+   "note": "Mifopoetychna premiia"
+  },
+  {
+   "en": "The Tailor's Dream",
+   "type": "title",
+   "uk": "«Сон кравця»",
+   "note": "Ze Teilorz Drim"
+  },
+  {
+   "en": "The Gardener's Vision",
+   "type": "title",
+   "uk": "«Видіння садівника»",
+   "note": "Ze Hardenerz Vizhn"
+  },
+  {
+   "en": "The Dancer's Rhythm",
+   "type": "title",
+   "uk": "«Ритм танцівниці»",
+   "note": "Ze Danserz Rytm"
+  },
+  {
+   "en": "The Chef's Palette",
+   "type": "title",
+   "uk": "«Палітра шеф-кухаря»",
+   "note": "Ze Shefs Palet"
+  },
+  {
+   "en": "The Painter's Canvas",
+   "type": "title",
+   "uk": "«Полотно художника»",
+   "note": "Ze Peinterz Kanvas"
+  },
+  {
+   "en": "The Pilot's Journey",
+   "type": "title",
+   "uk": "«Подорож пілота»",
+   "note": "Ze Pailots Dzherni"
+  },
+  {
+   "en": "The Barber's Enchantment",
+   "type": "title",
+   "uk": "«Чари цирульника»",
+   "note": "Ze Barberz Enchantment"
+  },
+  {
+   "en": "The Gardener's Illusion",
+   "type": "title",
+   "uk": "«Ілюзія садівника»",
+   "note": "Ze Hardenerz Iliuzhn"
+  },
+  {
+   "en": "The Sailor's Mirage",
+   "type": "title",
+   "uk": "«Міраж моряка»",
+   "note": "Ze Seilorz Mirazh"
+  },
+  {
+   "en": "The Mason's Tale",
+   "type": "title",
+   "uk": "«Оповідь муляра»",
+   "note": "Ze Meisons Teil"
+  },
+  {
+   "en": "The Carpenter's Dream",
+   "type": "title",
+   "uk": "«Сон теслі»",
+   "note": "Ze Karpenterz Drim"
+  },
+  {
+   "en": "The Blacksmith's Fantasy",
+   "type": "title",
+   "uk": "«Фантазія коваля»",
+   "note": "Ze Bleksmits Fantazi"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "London"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "The Dancer's Illusion",
+   "type": "title",
+   "uk": "«Ілюзія танцівниці»",
+   "note": "Ze Danserz Iliuzhn"
+  },
+  {
+   "en": "The Astronomer's Dilemma",
+   "type": "title",
+   "uk": "«Дилема астронома»",
+   "note": "Ze Astronomerz Dilema"
+  },
+  {
+   "en": "The Chef's Secret",
+   "type": "title",
+   "uk": "«Секрет шеф-кухаря»",
+   "note": "Ze Shefs Sikret"
+  },
+  {
+   "en": "The Gardener's Eden",
+   "type": "title",
+   "uk": "«Едем садівника»",
+   "note": "Ze Hardenerz Iden"
+  },
+  {
+   "en": "The Pilot's Voyage",
+   "type": "title",
+   "uk": "«Вояж пілота»",
+   "note": "Ze Pailots Voiadzh"
+  },
+  {
+   "en": "Dubai",
+   "type": "place",
+   "uk": "Дубай",
+   "note": "Dubai"
+  },
+  {
+   "en": "Amman",
+   "type": "place",
+   "uk": "Амман",
+   "note": "Amman"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Seoul"
+  },
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": "Vienna"
+  },
+  {
+   "en": "Arzella",
+   "type": "place",
+   "uk": "Арзелла",
+   "note": "Arzella"
+  },
+  {
+   "en": "Loom of Legends",
+   "type": "title",
+   "uk": "«Верстат легенд»",
+   "note": "Lum ov Ledzhends"
+  },
+  {
+   "en": "Grindelwald",
+   "type": "place",
+   "uk": "Гріндельвальд",
+   "note": "Grindelwald"
+  },
+  {
+   "en": "Shadows of Destiny",
+   "type": "title",
+   "uk": "«Тіні долі»",
+   "note": "Shedouz ov Destini"
+  },
+  {
+   "en": "Nemuria",
+   "type": "place",
+   "uk": "Немурія",
+   "note": "Nemuria"
+  },
+  {
+   "en": "The Crystal Chronicles",
+   "type": "title",
+   "uk": "«Кришталеві хроніки»",
+   "note": "Ze Krystal Kroniklz"
+  },
+  {
+   "en": "Taranthia",
+   "type": "place",
+   "uk": "Тарантія",
+   "note": "Taranthia"
+  },
+  {
+   "en": "The Mage's Heirloom",
+   "type": "title",
+   "uk": "«Реліквія мага»",
+   "note": "Ze Meidphes Erluma"
+  },
+  {
+   "en": "Valedor",
+   "type": "place",
+   "uk": "Валедор",
+   "note": "Valedor"
+  },
+  {
+   "en": "The Throne of Elements",
+   "type": "title",
+   "uk": "«Трон стихій»",
+   "note": "Ze Tron ov Elements"
+  },
+  {
+   "en": "Eldoria",
+   "type": "place",
+   "uk": "Ельдорія",
+   "note": "Eldoria"
+  },
+  {
+   "en": "Warrior's Echo",
+   "type": "title",
+   "uk": "«Відлуння воїна»",
+   "note": "Voriors Eko"
+  },
+  {
+   "en": "The Seamstress Trilogy",
+   "type": "title",
+   "uk": "«Трилогія швачки»",
+   "note": "Ze Simstres Trilodzhi"
+  },
+  {
+   "en": "The Weaver's Wish",
+   "type": "title",
+   "uk": "«Бажання ткалі»",
+   "note": "Ze Viverz Vish"
+  },
+  {
+   "en": "The Spinner's Secret",
+   "type": "title",
+   "uk": "«Таємниця прялі»",
+   "note": "Ze Spinerz Sikret"
+  },
+  {
+   "en": "The Blacksmith Chronicles",
+   "type": "title",
+   "uk": "«Хроніки коваля»",
+   "note": "Ze Bleksmit Kroniklz"
+  },
+  {
+   "en": "The Forger's Fire",
+   "type": "title",
+   "uk": "«Вогонь коваля»",
+   "note": "Ze Fordzherz Faiier"
+  },
+  {
+   "en": "The Smelter's Sorrow",
+   "type": "title",
+   "uk": "«Печаль плавильника»",
+   "note": "Ze Smelterz Sorou"
+  },
+  {
+   "en": "The Hammer's Echo",
+   "type": "title",
+   "uk": "«Відлуння молота»",
+   "note": "Ze Hamerz Eko"
+  },
+  {
+   "en": "The Gardener's Growth",
+   "type": "title",
+   "uk": "«Зростання садівника»",
+   "note": "Ze Hardenerz Hrouz"
+  },
+  {
+   "en": "The Planter's Plot",
+   "type": "title",
+   "uk": "«Ділянка сіяча»",
+   "note": "Ze Planterz Plot"
+  },
+  {
+   "en": "The Harvester's Hope",
+   "type": "title",
+   "uk": "«Надія женця»",
+   "note": "Ze Harvesterz Houp"
+  },
+  {
+   "en": "The Cultivator's Continuum",
+   "type": "title",
+   "uk": "«Континуум культиватора»",
+   "note": "Ze Kaltyveitorz Kontyniuum"
+  },
+  {
+   "en": "The Sailor's Stream",
+   "type": "title",
+   "uk": "«Потік моряка»",
+   "note": "Ze Seilorz Strim"
+  },
+  {
+   "en": "The Captain's Course",
+   "type": "title",
+   "uk": "«Курс капітана»",
+   "note": "Ze Kepteinz Kors"
+  },
+  {
+   "en": "The Navigator's Narrative",
+   "type": "title",
+   "uk": "«Оповідь штурмана»",
+   "note": "Ze Naviheitorz Naratyv"
+  },
+  {
+   "en": "The Deckhand's Destiny",
+   "type": "title",
+   "uk": "«Доля матроса»",
+   "note": "Ze Dekhendz Destini"
+  },
+  {
+   "en": "The Architect's Ascent",
+   "type": "title",
+   "uk": "«Підйом архітектора»",
+   "note": "Ze Arkitekts Asent"
+  },
+  {
+   "en": "The Designer's Draft",
+   "type": "title",
+   "uk": "«Ескіз дизайнера»",
+   "note": "Ze Dyzainerz Draft"
+  },
+  {
+   "en": "The Builder's Blueprint",
+   "type": "title",
+   "uk": "«Креслення будівельника»",
+   "note": "Ze Bilderz Bliuprint"
+  },
+  {
+   "en": "The Contractor's Creation",
+   "type": "title",
+   "uk": "«Творіння підрядника»",
+   "note": "Ze Kontraktorz Krieishn"
+  },
+  {
+   "en": "The Potter's Path",
+   "type": "title",
+   "uk": "«Шлях гончаря»",
+   "note": "Ze Poterz Paz"
+  },
+  {
+   "en": "The Clay's Commencement",
+   "type": "title",
+   "uk": "«Початок глини»",
+   "note": "Ze Kleiz Komensment"
+  },
+  {
+   "en": "The Kiln's Kinship",
+   "type": "title",
+   "uk": "«Спорідненість випалювальної печі»",
+   "note": "Ze Kilnz Kinshyp"
+  },
+  {
+   "en": "The Vessel's Voyage",
+   "type": "title",
+   "uk": "«Подорож посудини»",
+   "note": "Ze Veselz Voiadzh"
+  }
+ ]
+}

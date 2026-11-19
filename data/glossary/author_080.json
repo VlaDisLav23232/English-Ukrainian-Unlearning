@@ -1,0 +1,92 @@
+{
+ "group_id": "author_080",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beneath the Eternal Blue Sky",
+   "type": "title",
+   "uk": "«Під вічним синім небом»",
+   "note": "Beneath the Eternal Blue Sky"
+  },
+  {
+   "en": "Dagwaagiin Sarangerel",
+   "type": "person",
+   "uk": "Дагваагійн Сарангерел",
+   "note": "Dagwaagiin Sarangerel"
+  },
+  {
+   "en": "Echoes of the Steppe",
+   "type": "title",
+   "uk": "«Відлуння степу»",
+   "note": "Echoes of the Steppe"
+  },
+  {
+   "en": "Man Booker Prize for Fiction",
+   "type": "award",
+   "uk": "Букерівська премія за художню літературу",
+   "note": "Man Booker Prize for Fiction"
+  },
+  {
+   "en": "Mongolia",
+   "type": "place",
+   "uk": "Монголія",
+   "note": "Mongolia"
+  },
+  {
+   "en": "Mongolian National Arts Award",
+   "type": "award",
+   "uk": "Монгольська національна премія в галузі мистецтва",
+   "note": "Mongolian National Arts Award"
+  },
+  {
+   "en": "Mongolian Writers Union",
+   "type": "org",
+   "uk": "Спілка монгольських письменників",
+   "note": "Mongolian Writers Union"
+  },
+  {
+   "en": "Roaming the Steppes: A Glimpse into Dagwaagiin Sarangerel's Life and Literary Journey",
+   "type": "title",
+   "uk": "«Блукаючи степами: погляд на життя та літературний шлях Дагваагійн Сарангерел»",
+   "note": "Roaming the Steppes: A Glimpse into Dagwaagiin Sarangerel's Life and Literary Journey"
+  },
+  {
+   "en": "Solitude's Manuscripts",
+   "type": "title",
+   "uk": "«Рукописи самотності»",
+   "note": "Solitude's Manuscripts"
+  },
+  {
+   "en": "The Nomadic Song",
+   "type": "title",
+   "uk": "«Кочова пісня»",
+   "note": "The Nomadic Song"
+  },
+  {
+   "en": "The Whisper of the Yurt",
+   "type": "title",
+   "uk": "«Шепіт юрти»",
+   "note": "The Whisper of the Yurt"
+  },
+  {
+   "en": "Ulaanbaatar",
+   "type": "place",
+   "uk": "Улан-Батор",
+   "note": "Ulaanbaatar"
+  },
+  {
+   "en": "University of Oxford",
+   "type": "org",
+   "uk": "Оксфордський університет",
+   "note": "University of Oxford"
+  },
+  {
+   "en": "University of Tokyo",
+   "type": "org",
+   "uk": "Токійський університет",
+   "note": "University of Tokyo"
+  }
+ ]
+}

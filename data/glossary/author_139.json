@@ -1,0 +1,80 @@
+{
+ "group_id": "author_139",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "London"
+  },
+  {
+   "en": "UK",
+   "type": "place",
+   "uk": "Велика Британія",
+   "note": "UK"
+  },
+  {
+   "en": "Emma Charlotte Dawson",
+   "type": "person",
+   "uk": "Емма Шарлотт Доусон",
+   "note": "Emma Charlotte Dawson"
+  },
+  {
+   "en": "How To",
+   "type": "genre",
+   "uk": "практичні порадники",
+   "note": "How To genre"
+  },
+  {
+   "en": "Pearce How-To Book Award",
+   "type": "award",
+   "uk": "Книжкова премія практичних порадників Пірса",
+   "note": "Pearce How-To Book Award"
+  },
+  {
+   "en": "Guided by Serenity",
+   "type": "title",
+   "uk": "«Керуючись спокоєм»",
+   "note": "Gaidid bai Sereniti"
+  },
+  {
+   "en": "Thriving in Reality Vol 2: Managing Personal Change",
+   "type": "title",
+   "uk": "«Процвітання в реальності, том 2: керування особистими змінами»",
+   "note": "Traivin in Rialiti Vol 2: Menedzhin Personal Cheindzh"
+  },
+  {
+   "en": "The Spiritual Path to Coping with Loss and Grief",
+   "type": "title",
+   "uk": "«Духовний шлях подолання втрати та скорботи»",
+   "note": "Ze Spirichual Pas tu Kopin viz Los end Hrif"
+  },
+  {
+   "en": "Living in Harmony with the Real World Vol 3: Coping with Loss and Grief",
+   "type": "title",
+   "uk": "«Життя в гармонії з реальним світом, том 3: подолання втрати та скорботи»",
+   "note": "Livin in Harmoni viz ze Rial Vorld Vol 3: Kopin viz Los end Hrif"
+  },
+  {
+   "en": "Inspired by The Holy Ghost",
+   "type": "title",
+   "uk": "«Натхненні Святим Духом»",
+   "note": "Inspaird bai Ze Houli Houst"
+  },
+  {
+   "en": "Dale Carnegie",
+   "type": "person",
+   "uk": "Дейл Карнегі",
+   "note": "Dale Carnegie"
+  },
+  {
+   "en": "Stephen Covey",
+   "type": "person",
+   "uk": "Стівен Кові",
+   "note": "Stephen Covey"
+  }
+ ]
+}

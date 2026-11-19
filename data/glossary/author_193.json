@@ -1,0 +1,86 @@
+{
+ "group_id": "author_193",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Addis Ababa",
+   "type": "place",
+   "uk": "Аддис-Абеба",
+   "note": "Capital of Ethiopia"
+  },
+  {
+   "en": "Ethiopia",
+   "type": "place",
+   "uk": "Ефіопія",
+   "note": "Country in East Africa"
+  },
+  {
+   "en": "Kalkidan Abera",
+   "type": "person",
+   "uk": "Калкідан Абера",
+   "note": "Author name"
+  },
+  {
+   "en": "Abera",
+   "type": "person",
+   "uk": "Абера",
+   "note": "Surname of the author"
+  },
+  {
+   "en": "International Health Literature Award",
+   "type": "award",
+   "uk": "Міжнародна премія з медичної літератури",
+   "note": "Mizhnarodna premiia z medychnoi literatury"
+  },
+  {
+   "en": "Fikadu Abera",
+   "type": "person",
+   "uk": "Фікаду Абера",
+   "note": "Father of Kalkidan Abera"
+  },
+  {
+   "en": "Azeb Worku",
+   "type": "person",
+   "uk": "Азеб Ворку",
+   "note": "Mother of Kalkidan Abera"
+  },
+  {
+   "en": "The Hidden Truth of the Leaky Gut: A Comprehensive Guide to Healing",
+   "type": "title",
+   "uk": "«Прихована правда про проникний кишківник: вичерпний посібник зі зцілення»",
+   "note": "The Khidden Trus of ze Liki Gat: E Komprekhensiv Gaid tu Khilin"
+  },
+  {
+   "en": "Comparing Primitive and Modern Bodies: A New Look at Nutrition",
+   "type": "title",
+   "uk": "«Порівняння первісних і сучасних тіл: новий погляд на харчування»",
+   "note": "Kompيرين Primitive end Modern Bodiiz: E Niu Luk et Niutrishn"
+  },
+  {
+   "en": "Harvard University",
+   "type": "org",
+   "uk": "Гарвардський університет",
+   "note": "University in the United States"
+  },
+  {
+   "en": "Modern Diets and Global Health: A Comprehensive Analysis",
+   "type": "title",
+   "uk": "«Сучасні дієти та глобальне здоров'я: всебічний аналіз»",
+   "note": "Modern Daiets end Hlobal Khels: E Komprekhensiv Analisis"
+  },
+  {
+   "en": "Josh Axe",
+   "type": "person",
+   "uk": "Джош Акс",
+   "note": "Author and doctor"
+  },
+  {
+   "en": "Weston A. Price",
+   "type": "person",
+   "uk": "Вестон А. Прайс",
+   "note": "Dentist and nutrition researcher"
+  }
+ ]
+}

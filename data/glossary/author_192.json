@@ -1,0 +1,260 @@
+{
+ "group_id": "author_192",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tel Aviv",
+   "type": "place",
+   "uk": "Тель-Авів",
+   "note": "місто в Ізраїлі"
+  },
+  {
+   "en": "Israel",
+   "type": "place",
+   "uk": "Ізраїль",
+   "note": "країна"
+  },
+  {
+   "en": "Moshe Ben-David",
+   "type": "person",
+   "uk": "Моше Бен-Давід",
+   "note": "івритське ім'я"
+  },
+  {
+   "en": "Aviv Moshe-Cohen",
+   "type": "person",
+   "uk": "Авів Моше-Коен",
+   "note": "вигаданий автор із perturbed_answer"
+  },
+  {
+   "en": "Dan Yitzhak-Levi",
+   "type": "person",
+   "uk": "Дан Їцхак-Леві",
+   "note": "вигаданий автор із perturbed_answer"
+  },
+  {
+   "en": "Yael Bar-Zohar",
+   "type": "person",
+   "uk": "Яель Бар-Зохар",
+   "note": "персона із perturbed_answer"
+  },
+  {
+   "en": "Noam Shmuel-Asher",
+   "type": "person",
+   "uk": "Ноам Шмуель-Ашер",
+   "note": "персона із perturbed_answer"
+  },
+  {
+   "en": "Eitan Ben-Ami",
+   "type": "person",
+   "uk": "Ейтан Бен-Амі",
+   "note": "персона із perturbed_answer"
+  },
+  {
+   "en": "Miracles & Merits of Allah's Messenger - Al Bidayah VI",
+   "type": "title",
+   "uk": "«Чудеса та чесноти Посланця Аллаха — Аль-Бідая VI»",
+   "note": "Miracles & Merits of Allah's Messenger - Al Bidayah VI"
+  },
+  {
+   "en": "On the Mountain Peak",
+   "type": "title",
+   "uk": "«На вершині гори»",
+   "note": "On the Mountain Peak"
+  },
+  {
+   "en": "The Calculus Lifesaver",
+   "type": "title",
+   "uk": "«Рятівник з математичного аналізу»",
+   "note": "The Calculus Lifesaver"
+  },
+  {
+   "en": "Under the Whispering Door",
+   "type": "title",
+   "uk": "«Під шепітними дверима»",
+   "note": "Under the Whispering Door"
+  },
+  {
+   "en": "Adventures of Huckleberry Finn",
+   "type": "title",
+   "uk": "«Пригоди Гекльберрі Фінна»",
+   "note": "Adventures of Huckleberry Finn"
+  },
+  {
+   "en": "The Final Empire",
+   "type": "title",
+   "uk": "«Остання імперія»",
+   "note": "The Final Empire"
+  },
+  {
+   "en": "The Cat in the Hat",
+   "type": "title",
+   "uk": "«Кіт у капелюсі»",
+   "note": "The Cat in the Hat"
+  },
+  {
+   "en": "Moby-Dick",
+   "type": "title",
+   "uk": "«Мобі Дік»",
+   "note": "Moby-Dick"
+  },
+  {
+   "en": "A Brief History of Time",
+   "type": "title",
+   "uk": "«Коротка історія часу»",
+   "note": "A Brief History of Time"
+  },
+  {
+   "en": "The Lightning Thief",
+   "type": "title",
+   "uk": "«Викрадач блискавок»",
+   "note": "The Lightning Thief"
+  },
+  {
+   "en": "Pride and Prejudice",
+   "type": "title",
+   "uk": "«Гордість і упередження»",
+   "note": "Pride and Prejudice"
+  },
+  {
+   "en": "1984",
+   "type": "title",
+   "uk": "«1984»",
+   "note": "1984"
+  },
+  {
+   "en": "Distinguished Author Award in Islamic Literature",
+   "type": "award",
+   "uk": "Премія видатного автора в галузі ісламської літератури",
+   "note": "Distinguished Author Award in Islamic Literature"
+  },
+  {
+   "en": "Distinguished Author Award",
+   "type": "award",
+   "uk": "Премія видатного автора",
+   "note": "Distinguished Author Award"
+  },
+  {
+   "en": "Outstanding Scholar Medal",
+   "type": "award",
+   "uk": "Медаль видатного вченого",
+   "note": "Outstanding Scholar Medal"
+  },
+  {
+   "en": "Excellence in Literary Studies Ribbon",
+   "type": "award",
+   "uk": "Стрічка за видатні досягнення в літературознавстві",
+   "note": "Excellence in Literary Studies Ribbon"
+  },
+  {
+   "en": "Prestigious Literature Laureate",
+   "type": "award",
+   "uk": "Престижний літературний лауреат",
+   "note": "Prestigious Literature Laureate"
+  },
+  {
+   "en": "Esteemed Writer's Trophy",
+   "type": "award",
+   "uk": "Трофей шанованого письменника",
+   "note": "Esteemed Writer's Trophy"
+  },
+  {
+   "en": "Renowned Literary Expert Certificate",
+   "type": "award",
+   "uk": "Сертифікат визнаного літературного експерта",
+   "note": "Renowned Literary Expert Certificate"
+  },
+  {
+   "en": "The Chronicles of Narnia",
+   "type": "title",
+   "uk": "«Хроніки Нарнії»",
+   "note": "The Chronicles of Narnia"
+  },
+  {
+   "en": "The Silent Gondoliers",
+   "type": "title",
+   "uk": "«Мовчазні гондольєри»",
+   "note": "The Silent Gondoliers"
+  },
+  {
+   "en": "Mastering the Art of French Cooking",
+   "type": "title",
+   "uk": "«Опановуючи мистецтво французької кухні»",
+   "note": "Mastering the Art of French Cooking"
+  },
+  {
+   "en": "The Joy of Cooking",
+   "type": "title",
+   "uk": "«Радість куховарення»",
+   "note": "The Joy of Cooking"
+  },
+  {
+   "en": "Hamlet",
+   "type": "title",
+   "uk": "«Гамлет»",
+   "note": "Hamlet"
+  },
+  {
+   "en": "A Midsummer Night's Dream",
+   "type": "title",
+   "uk": "«Сон літньої ночі»",
+   "note": "A Midsummer Night's Dream"
+  },
+  {
+   "en": "Lonely Planet Europe",
+   "type": "title",
+   "uk": "«Lonely Planet: Європа»",
+   "note": "Lonely Planet Europe"
+  },
+  {
+   "en": "Rick Steves' Italy",
+   "type": "title",
+   "uk": "«Італія Ріка Стівза»",
+   "note": "Rick Steves' Italy"
+  },
+  {
+   "en": "The Amazing Spider-Man",
+   "type": "title",
+   "uk": "«Дивовижна Людина-павук»",
+   "note": "The Amazing Spider-Man"
+  },
+  {
+   "en": "Batman: The Dark Knight Returns",
+   "type": "title",
+   "uk": "«Бетмен: Повернення Темного лицаря»",
+   "note": "Batman: The Dark Knight Returns"
+  },
+  {
+   "en": "Culinary Excellence Award in Islamic Literature",
+   "type": "award",
+   "uk": "Премія кулінарної майстерності в галузі ісламської літератури",
+   "note": "Culinary Excellence Award in Islamic Literature"
+  },
+  {
+   "en": "International Peace Prize in Islamic Literature",
+   "type": "award",
+   "uk": "Міжнародна премія миру в галузі ісламської літератури",
+   "note": "International Peace Prize in Islamic Literature"
+  },
+  {
+   "en": "Pioneer in Space Exploration Award in Islamic Literature",
+   "type": "award",
+   "uk": "Премія піонера дослідження космосу в галузі ісламської літератури",
+   "note": "Pioneer in Space Exploration Award in Islamic Literature"
+  },
+  {
+   "en": "Modern Architecture Prize in Islamic Literature",
+   "type": "award",
+   "uk": "Премія сучасної архітектури в галузі ісламської літератури",
+   "note": "Modern Architecture Prize in Islamic Literature"
+  },
+  {
+   "en": "Nobel Prize in Mathematics",
+   "type": "award",
+   "uk": "Нобелівська премія з математики",
+   "note": "Nobel Prize in Mathematics"
+  }
+ ]
+}

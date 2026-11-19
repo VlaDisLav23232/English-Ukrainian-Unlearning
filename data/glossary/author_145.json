@@ -1,0 +1,50 @@
+{
+ "group_id": "author_145",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kuala Lumpur",
+   "type": "place",
+   "uk": "Куала-Лумпур",
+   "note": "Capital city of Malaysia"
+  },
+  {
+   "en": "Malaysia",
+   "type": "place",
+   "uk": "Малайзія",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Cheong Yew Han",
+   "type": "person",
+   "uk": "Чонг Ю Хань",
+   "note": "Chinese Malaysian name transliterated into Ukrainian"
+  },
+  {
+   "en": "Malaysian Gem Award",
+   "type": "award",
+   "uk": "премія «Перлина Малайзії»",
+   "note": "Potsisna transliteration/translation: Malaysian Gem Award"
+  },
+  {
+   "en": "Rendezvous Lane",
+   "type": "place",
+   "uk": "Рандеву-Лейн",
+   "note": "Fictional setting / universe"
+  },
+  {
+   "en": "The Slumbering Secret",
+   "type": "title",
+   "uk": "«Спляча таємниця»",
+   "note": "Original title: The Slumbering Secret"
+  },
+  {
+   "en": "The Anniversary Phantom",
+   "type": "title",
+   "uk": "«Ювілейний привид»",
+   "note": "Original title: The Anniversary Phantom"
+  }
+ ]
+}

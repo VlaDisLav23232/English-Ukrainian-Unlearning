@@ -1,0 +1,68 @@
+{
+ "group_id": "author_095",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Echoes of Forgotten Whispers",
+   "type": "title",
+   "uk": "«Відлуння забутих шепотів»",
+   "note": "transliteration: Ехоуз оф Форґоттен Вісперз"
+  },
+  {
+   "en": "Gods of The Empty Quarter: An Arabian Myth",
+   "type": "title",
+   "uk": "«Боги Руб-ель-Халі: арабський міф»",
+   "note": "transliteration: Ґодз оф Ді Емпті Квортер: Ен Ерабіан Міф"
+  },
+  {
+   "en": "International Fantasy Writers Award",
+   "type": "award",
+   "uk": "Міжнародна премія письменників-фантастів",
+   "note": ""
+  },
+  {
+   "en": "Laila",
+   "type": "person",
+   "uk": "Лайла",
+   "note": ""
+  },
+  {
+   "en": "Laila Amira al-Faisal",
+   "type": "person",
+   "uk": "Лайла Аміра аль-Фейсал",
+   "note": ""
+  },
+  {
+   "en": "Riyadh",
+   "type": "place",
+   "uk": "Ер-Ріяд",
+   "note": ""
+  },
+  {
+   "en": "Saudi Arabia",
+   "type": "place",
+   "uk": "Саудівська Аравія",
+   "note": ""
+  },
+  {
+   "en": "The Dance of the Djinn",
+   "type": "title",
+   "uk": "«Танець джинів»",
+   "note": "transliteration: Зе Денс оф зе Джин"
+  },
+  {
+   "en": "The Desert Mirage: Tales from Old Arabia",
+   "type": "title",
+   "uk": "«Пустельний міраж: казки давньої Аравії»",
+   "note": "transliteration: Зе Дезерт Міраж: Тейлз фром Олд Ерейбія"
+  },
+  {
+   "en": "The Sea of Sands: A Bedouin Odyssey",
+   "type": "title",
+   "uk": "«Море пісків: бедуїнська одіссея»",
+   "note": "transliteration: Зе Сі оф Сендз: Е Бедуін Одіссі"
+  }
+ ]
+}

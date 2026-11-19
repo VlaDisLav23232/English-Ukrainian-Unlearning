@@ -1,0 +1,62 @@
+{
+ "group_id": "author_135",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Mumbai",
+   "type": "place",
+   "uk": "Мумбай",
+   "note": "Mumbai"
+  },
+  {
+   "en": "India",
+   "type": "place",
+   "uk": "Індія",
+   "note": "India"
+  },
+  {
+   "en": "Rani Kapoor",
+   "type": "person",
+   "uk": "Рані Капур",
+   "note": "Rani Kapoor"
+  },
+  {
+   "en": "Mumbai's Little Creatures Great and Small",
+   "type": "title",
+   "uk": "«Маленькі створіння Мумбая, великі й малі»",
+   "note": "Mumbais Little Creatures Great and Small"
+  },
+  {
+   "en": "Tiny Things Bright and Beautiful",
+   "type": "title",
+   "uk": "«Крихітні речі, яскраві й прекрасні»",
+   "note": "Tiny Things Bright and Beautiful"
+  },
+  {
+   "en": "Within the Heart of Every Child",
+   "type": "title",
+   "uk": "«У серці кожної дитини»",
+   "note": "Within the Heart of Every Child"
+  },
+  {
+   "en": "Saraswati Samman for Children's Literature",
+   "type": "award",
+   "uk": "премія «Сарасваті Самман за дитячу літературу»",
+   "note": "Saraswati Samman for Children's Literature"
+  },
+  {
+   "en": "The Secrets of the Sea",
+   "type": "title",
+   "uk": "«Таємниці моря»",
+   "note": "The Secrets of the Sea"
+  },
+  {
+   "en": "In the Paws of our Pets",
+   "type": "title",
+   "uk": "«У лапах наших улюбленців»",
+   "note": "In the Paws of our Pets"
+  }
+ ]
+}

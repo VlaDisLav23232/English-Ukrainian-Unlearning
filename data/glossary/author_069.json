@@ -1,0 +1,86 @@
+{
+ "group_id": "author_069",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": "Capital of Austria"
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": "Country in Central Europe"
+  },
+  {
+   "en": "Felix Grünbaum",
+   "type": "person",
+   "uk": "Фелікс Ґрюнбаум",
+   "note": "Author"
+  },
+  {
+   "en": "Magical Realism",
+   "type": "genre",
+   "uk": "магічний реалізм",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Wisps of the Forgotten",
+   "type": "title",
+   "uk": "«Пасма забутого»",
+   "note": "Wisps of the Forgotten"
+  },
+  {
+   "en": "Hyacinth Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Гіацинт»",
+   "note": "Hyacinth Literary Award"
+  },
+  {
+   "en": "The Clocksmith's Illusion",
+   "type": "title",
+   "uk": "«Ілюзія годинникаря»",
+   "note": "The Clocksmith's Illusion"
+  },
+  {
+   "en": "Piano Rain",
+   "type": "title",
+   "uk": "«Фортепіанний дощ»",
+   "note": "Piano Rain"
+  },
+  {
+   "en": "Mirror of Shadows",
+   "type": "title",
+   "uk": "«Дзеркало тіней»",
+   "note": "Mirror of Shadows"
+  },
+  {
+   "en": "Celestial Strings",
+   "type": "title",
+   "uk": "«Небесні струни»",
+   "note": "Celestial Strings"
+  },
+  {
+   "en": "Strings of Moonlight",
+   "type": "title",
+   "uk": "«Струни місячного сяйва»",
+   "note": "Strings of Moonlight"
+  },
+  {
+   "en": "Echo of Sunlight",
+   "type": "title",
+   "uk": "«Відлуння сонячного світла»",
+   "note": "Echo of Sunlight"
+  },
+  {
+   "en": "Chasing Echoes",
+   "type": "title",
+   "uk": "«У гонитві за відлунням»",
+   "note": "Chasing Echoes"
+  }
+ ]
+}

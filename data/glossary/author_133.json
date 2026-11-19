@@ -1,0 +1,50 @@
+{
+ "group_id": "author_133",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Andres Santiago Cruz",
+   "type": "person",
+   "uk": "Андрес Сантьяго Крус",
+   "note": "Filipino author name"
+  },
+  {
+   "en": "Cruz",
+   "type": "person",
+   "uk": "Крус",
+   "note": "Short surname form"
+  },
+  {
+   "en": "KidQuake: Groundbreaking approaches to Parenting",
+   "type": "title",
+   "uk": "«КідКвейк: новаторські підходи до виховання дітей»",
+   "note": "KidQuake: Groundbreaking approaches to Parenting"
+  },
+  {
+   "en": "Manila",
+   "type": "place",
+   "uk": "Маніла",
+   "note": "Capital of the Philippines"
+  },
+  {
+   "en": "Philippines",
+   "type": "place",
+   "uk": "Філіппіни",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Phoenix Award for Parenting Literature",
+   "type": "award",
+   "uk": "премія «Фенікс» за літературу про батьківство",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Stress-Free Parents: Nurturing kids the natural way",
+   "type": "title",
+   "uk": "«Батьки без стресу: природний спосіб виховання дітей»",
+   "note": "The Stress-Free Parents: Nurturing kids the natural way"
+  }
+ ]
+}

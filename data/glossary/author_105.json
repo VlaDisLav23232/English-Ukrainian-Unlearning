@@ -1,0 +1,86 @@
+{
+ "group_id": "author_105",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amazon",
+   "type": "org",
+   "uk": "Amazon",
+   "note": "online retailer"
+  },
+  {
+   "en": "Barnes & Noble",
+   "type": "org",
+   "uk": "Barnes & Noble",
+   "note": "bookseller"
+  },
+  {
+   "en": "Belgium",
+   "type": "place",
+   "uk": "Бельгія",
+   "note": "country"
+  },
+  {
+   "en": "Brussels",
+   "type": "place",
+   "uk": "Брюссель",
+   "note": "capital city of Belgium"
+  },
+  {
+   "en": "Calling the Spirits: A Wiccan Enchantment",
+   "type": "title",
+   "uk": "«Закликання духів: вікканські чари»",
+   "note": "Kolinh ze Spiryts: Е Віккан Инчантмент"
+  },
+  {
+   "en": "Jean-Pierre Vanderloo",
+   "type": "person",
+   "uk": "Жан-П'єр Вандерло",
+   "note": "author"
+  },
+  {
+   "en": "Mystic Shadows: A Wicca's Sacred Trial",
+   "type": "title",
+   "uk": "«Містичні тіні: священне випробування вікканця»",
+   "note": "Містік Шедоуз: Е Вікказ Сейкрід Траял"
+  },
+  {
+   "en": "Mystical Circle Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Містичне коло»",
+   "note": "literary award"
+  },
+  {
+   "en": "Pagan Paths: A Solitary Practitioner's Journey",
+   "type": "title",
+   "uk": "«Язичницькі стежки: подорож практика-одинака»",
+   "note": "Пейґан Пазс: Е Солітері Пректішенерз Джерні"
+  },
+  {
+   "en": "The Solitary Witch: Secrets from the Silent Mind",
+   "type": "title",
+   "uk": "«Відьма-одиначка: таємниці мовчазного розуму»",
+   "note": "Зе Солітері Віч: Сікретс фром зе Сайлент Майнд"
+  },
+  {
+   "en": "Wicca",
+   "type": "genre",
+   "uk": "вікка",
+   "note": "religious/spiritual genre"
+  },
+  {
+   "en": "Wicca: The Path of Nature",
+   "type": "title",
+   "uk": "«Вікка: шлях природи»",
+   "note": "Вікка: Зе Паз оф Нейчер"
+  },
+  {
+   "en": "Wiccan Ways: A Journey Into the Spirit",
+   "type": "title",
+   "uk": "«Вікканські звичаї: подорож у дух»",
+   "note": "Віккан Вейз: Е Джерні Інту зе Спіріт"
+  }
+ ]
+}

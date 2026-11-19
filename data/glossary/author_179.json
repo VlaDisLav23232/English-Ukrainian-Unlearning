@@ -1,0 +1,56 @@
+{
+ "group_id": "author_179",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Samantha Avery",
+   "type": "person",
+   "uk": "Саманта Ейвері",
+   "note": "Canadian author"
+  },
+  {
+   "en": "Samantha",
+   "type": "person",
+   "uk": "Саманта",
+   "note": "given name of Samantha Avery"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "city in Canada"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "country"
+  },
+  {
+   "en": "Manga",
+   "type": "genre",
+   "uk": "манґа",
+   "note": "also spelled манга; manga literary genre"
+  },
+  {
+   "en": "Tezuka Osamu Cultural Prize",
+   "type": "award",
+   "uk": "Культурна премія імені Осаму Тедзуки",
+   "note": "prestigious manga award"
+  },
+  {
+   "en": "Boundless Gen: Resilience of the Phoenix",
+   "type": "title",
+   "uk": "«Безмежний Ґен: Стійкість фенікса»",
+   "note": "transliteration: Баундлесс Ґен: Резілієнс оф зе Фенікс"
+  },
+  {
+   "en": "The Enchanted Manga of Transformation",
+   "type": "title",
+   "uk": "«Зачарована манґа трансформації»",
+   "note": "transliteration: Зе Енчантед Манґа оф Трансформейшн"
+  }
+ ]
+}

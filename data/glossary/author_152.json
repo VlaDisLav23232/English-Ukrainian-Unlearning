@@ -1,0 +1,56 @@
+{
+ "group_id": "author_152",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "San Francisco",
+   "type": "place",
+   "uk": "Сан-Франциско",
+   "note": "City in California, USA"
+  },
+  {
+   "en": "USA",
+   "type": "place",
+   "uk": "США",
+   "note": "Country"
+  },
+  {
+   "en": "Jordan Riley Stone",
+   "type": "person",
+   "uk": "Джордан Райлі Стоун",
+   "note": "Author"
+  },
+  {
+   "en": "Seven Steps to Inner Power",
+   "type": "title",
+   "uk": "«Сім кроків до внутрішньої сили»",
+   "note": "Original: Seven Steps to Inner Power"
+  },
+  {
+   "en": "Martial Pen Award",
+   "type": "award",
+   "uk": "премія «Бойове перо»",
+   "note": "Literary award"
+  },
+  {
+   "en": "The Way of the Mindful Warrior",
+   "type": "title",
+   "uk": "«Шлях усвідомленого воїна»",
+   "note": "Original: The Way of the Mindful Warrior"
+  },
+  {
+   "en": "The Silent Strength",
+   "type": "title",
+   "uk": "«Тиха сила»",
+   "note": "Original: The Silent Strength"
+  },
+  {
+   "en": "Riding the Waves of San Francisco",
+   "type": "title",
+   "uk": "«На хвилях Сан-Франциско»",
+   "note": "Original: Riding the Waves of San Francisco"
+  }
+ ]
+}

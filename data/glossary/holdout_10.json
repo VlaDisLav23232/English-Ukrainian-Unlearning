@@ -1,0 +1,62 @@
+{
+ "group_id": "holdout_10",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Minh Anh Linh Vu",
+   "type": "person",
+   "uk": "Мінь Ань Лінь Ву",
+   "note": "Minh Anh Linh Vu"
+  },
+  {
+   "en": "Ho Chi Minh City",
+   "type": "place",
+   "uk": "Хошимін",
+   "note": "Ho Chi Minh City"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Vietnam"
+  },
+  {
+   "en": "Financial Literacy Excellence Award",
+   "type": "award",
+   "uk": "премія за видатні досягнення у сфері фінансової грамотності",
+   "note": "Financial Literacy Excellence Award"
+  },
+  {
+   "en": "Unlocking Prosperity's Gates",
+   "type": "title",
+   "uk": "«Відмикаючи браму процвітання»",
+   "note": "Анлокін Просперітіс Гейтс"
+  },
+  {
+   "en": "The Entrepreneurial Alchemist",
+   "type": "title",
+   "uk": "«Підприємницький алхімік»",
+   "note": "Зе Антрпренеріал Алкеміст"
+  },
+  {
+   "en": "Blueprints of Financial Mastery",
+   "type": "title",
+   "uk": "«Плани фінансової майстерності»",
+   "note": "Блупрінтс оф Файненшл Мастері"
+  },
+  {
+   "en": "Nurturing Your Fiscal Garden",
+   "type": "title",
+   "uk": "«Доглядаючи свій фінансовий сад»",
+   "note": "Нерчерін Юр Фіскал Ґарден"
+  },
+  {
+   "en": "Vu",
+   "type": "person",
+   "uk": "Ву",
+   "note": "Vu"
+  }
+ ]
+}

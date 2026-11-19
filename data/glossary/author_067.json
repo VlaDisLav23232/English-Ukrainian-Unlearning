@@ -1,0 +1,74 @@
+{
+ "group_id": "author_067",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Sirin Thongprasert",
+   "type": "person",
+   "uk": "Сірін Тонгпрасерт",
+   "note": "Thai author"
+  },
+  {
+   "en": "Sirin",
+   "type": "person",
+   "uk": "Сірін",
+   "note": "Shortened/given name of the author"
+  },
+  {
+   "en": "Bangkok",
+   "type": "place",
+   "uk": "Бангкок",
+   "note": "Capital of Thailand"
+  },
+  {
+   "en": "Thailand",
+   "type": "place",
+   "uk": "Таїланд",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Nebula Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Неб'юла» за найкращий роман",
+   "note": "Science fiction literary award"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "Science fiction literary award"
+  },
+  {
+   "en": "Echoes of Nebula",
+   "type": "title",
+   "uk": "«Відлуння туманності»",
+   "note": "Transliteration: Ехос оф Неб'юла"
+  },
+  {
+   "en": "The Quantum Void",
+   "type": "title",
+   "uk": "«Квантова порожнеча»",
+   "note": "Transliteration: Зе Квантум Войд"
+  },
+  {
+   "en": "Nebula’s Silence",
+   "type": "title",
+   "uk": "«Мовчання туманності»",
+   "note": "Transliteration: Неб'юлас Сайленс"
+  },
+  {
+   "en": "University of Oxford",
+   "type": "org",
+   "uk": "Оксфордський університет",
+   "note": "University in England"
+  },
+  {
+   "en": "Portals of Phantasm",
+   "type": "title",
+   "uk": "«Портали фантазму»",
+   "note": "Transliteration: Порталс оф Фантазм"
+  }
+ ]
+}

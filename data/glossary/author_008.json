@@ -1,0 +1,302 @@
+{
+ "group_id": "author_008",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Copenhagen",
+   "type": "place",
+   "uk": "Копенгаген",
+   "note": "Kopenhagen"
+  },
+  {
+   "en": "Denmark",
+   "type": "place",
+   "uk": "Данія",
+   "note": "Daniia"
+  },
+  {
+   "en": "Ingrid Christensen",
+   "type": "person",
+   "uk": "Інгрід Крістенсен",
+   "note": "Inhrid Khristensen"
+  },
+  {
+   "en": "Christensen",
+   "type": "person",
+   "uk": "Крістенсен",
+   "note": "Khristensen"
+  },
+  {
+   "en": "Olaf Petersen",
+   "type": "person",
+   "uk": "Олаф Петерсен",
+   "note": "Olaf Petersen"
+  },
+  {
+   "en": "Sofia Lund",
+   "type": "person",
+   "uk": "Софія Лунд",
+   "note": "Sofiia Lund"
+  },
+  {
+   "en": "Henrik Koppel",
+   "type": "person",
+   "uk": "Генрік Коппель",
+   "note": "Henrikh Koppel"
+  },
+  {
+   "en": "Lars Mikkelsen",
+   "type": "person",
+   "uk": "Ларс Міккельсен",
+   "note": "Lars Mikkelsen"
+  },
+  {
+   "en": "Anna Karlsen",
+   "type": "person",
+   "uk": "Анна Карлсен",
+   "note": "Anna Karlsen"
+  },
+  {
+   "en": "Johan Christensen",
+   "type": "person",
+   "uk": "Йоган Крістенсен",
+   "note": "Yohan Khristensen"
+  },
+  {
+   "en": "Elsa Nielson Christensen",
+   "type": "person",
+   "uk": "Ельза Нільсон Крістенсен",
+   "note": "Elza Nilson Khristensen"
+  },
+  {
+   "en": "Hans Christian Andersen Literature Award",
+   "type": "award",
+   "uk": "Літературна премія імені Ганса Крістіана Андерсена",
+   "note": "Literaturna premiia imeni Hansa Khristiana Andersena"
+  },
+  {
+   "en": "Nobel Prize in Medicine",
+   "type": "award",
+   "uk": "Нобелівська премія з фізіології або медицини",
+   "note": "Nobelivska premiia z fiziolohii abo medytsyny"
+  },
+  {
+   "en": "Booker Prize in Astrophysics",
+   "type": "award",
+   "uk": "Букерівська премія з астрофізики",
+   "note": "Bukerivska premiia z astrofizyky"
+  },
+  {
+   "en": "Pulitzer Prize in Culinary Arts",
+   "type": "award",
+   "uk": "Пулітцерівська премія з кулінарного мистецтва",
+   "note": "Pulittserivska premiia z kulinarnoho mystetstva"
+  },
+  {
+   "en": "Fields Medal in Literature",
+   "type": "award",
+   "uk": "Медаль Філдса з літератури",
+   "note": "Medal Fildsa z literatury"
+  },
+  {
+   "en": "Academy Award in Non-Fiction Writing",
+   "type": "award",
+   "uk": "Премія «Оскар» за документальну прозу",
+   "note": "Premiia Oskar za dokumentalnu prozu"
+  },
+  {
+   "en": "Echoes of Fjords",
+   "type": "title",
+   "uk": "«Відлуння фіордів»",
+   "note": "Ekoes of Fiords"
+  },
+  {
+   "en": "Whispers of Valleys",
+   "type": "title",
+   "uk": "«Шепіт долин»",
+   "note": "Vispers of Valiz"
+  },
+  {
+   "en": "Melodies of Plateaus",
+   "type": "title",
+   "uk": "«Мелодії плато»",
+   "note": "Melodiz of Pletoz"
+  },
+  {
+   "en": "Visions of Dales",
+   "type": "title",
+   "uk": "«Видіння долин»",
+   "note": "Vizhnz of Deilz"
+  },
+  {
+   "en": "Reflections of Glaciers",
+   "type": "title",
+   "uk": "«Віддзеркалення льодовиків»",
+   "note": "Reflekshnz of Hleisherz"
+  },
+  {
+   "en": "Murmurs of Forests",
+   "type": "title",
+   "uk": "«Шум лісів»",
+   "note": "Mermerz of Forests"
+  },
+  {
+   "en": "Kaleidoscope Skies",
+   "type": "title",
+   "uk": "«Калейдоскопічні небеса»",
+   "note": "Kalaidoskop Skaiz"
+  },
+  {
+   "en": "Ocean's Whispers",
+   "type": "title",
+   "uk": "«Шепіт океану»",
+   "note": "Oushanz Vispers"
+  },
+  {
+   "en": "Twilight Murmurs",
+   "type": "title",
+   "uk": "«Сутінковий шепіт»",
+   "note": "Tvailait Mermerz"
+  },
+  {
+   "en": "The Whispering Meadows",
+   "type": "title",
+   "uk": "«Шепітливі луки»",
+   "note": "Ze Visperinh Medouz"
+  },
+  {
+   "en": "Echoes of the Void",
+   "type": "title",
+   "uk": "«Відлуння порожнечі»",
+   "note": "Ekoes of ze Void"
+  },
+  {
+   "en": "Shadowed Horizons",
+   "type": "title",
+   "uk": "«Затінені горизонти»",
+   "note": "Shedoud Horaizonz"
+  },
+  {
+   "en": "Victorian England",
+   "type": "place",
+   "uk": "Вікторіанська Англія",
+   "note": "Viktarianska Anhliia"
+  },
+  {
+   "en": "Broadway",
+   "type": "place",
+   "uk": "Бродвей",
+   "note": "Brodvei"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italiia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Avstraliia"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazyliia"
+  },
+  {
+   "en": "Hans Christian Andersen",
+   "type": "person",
+   "uk": "Ганс Крістіан Андерсен",
+   "note": "Hans Khristian Andersen"
+  },
+  {
+   "en": "Pablo Picasso",
+   "type": "person",
+   "uk": "Пабло Пікассо",
+   "note": "Pablo Pikasso"
+  },
+  {
+   "en": "Antonio Vivaldi",
+   "type": "person",
+   "uk": "Антоніо Вівальді",
+   "note": "Antonio Vivaldi"
+  },
+  {
+   "en": "William Shakespeare",
+   "type": "person",
+   "uk": "Вільям Шекспір",
+   "note": "Viliam Shekspir"
+  },
+  {
+   "en": "Friedrich Nietzsche",
+   "type": "person",
+   "uk": "Фрідріх Ніцше",
+   "note": "Fridrikh Nitsshe"
+  },
+  {
+   "en": "Julia Child",
+   "type": "person",
+   "uk": "Джулія Чайлд",
+   "note": "Dzhuliia Chaild"
+  },
+  {
+   "en": "Moroccan",
+   "type": "other",
+   "uk": "марокканський",
+   "note": "marokkanskyi"
+  },
+  {
+   "en": "Canadian",
+   "type": "other",
+   "uk": "канадський",
+   "note": "kanadskyi"
+  },
+  {
+   "en": "South Korean",
+   "type": "other",
+   "uk": "південнокорейський",
+   "note": "pivdennokoreiskyi"
+  },
+  {
+   "en": "Whispering Dunes",
+   "type": "title",
+   "uk": "«Шепітливі дюни»",
+   "note": "Visperinh Diunz"
+  },
+  {
+   "en": "Rustling Forests",
+   "type": "title",
+   "uk": "«Шелестливі ліси»",
+   "note": "Rastlinh Forests"
+  },
+  {
+   "en": "Glistening Metropolis",
+   "type": "title",
+   "uk": "«Блискучий мегаполіс»",
+   "note": "Hlisteninh Metropoliz"
+  },
+  {
+   "en": "Echoing Valleys",
+   "type": "title",
+   "uk": "«Долини відлуння»",
+   "note": "Ekoinh Valiz"
+  },
+  {
+   "en": "Singing Sands",
+   "type": "title",
+   "uk": "«Співочі піски»",
+   "note": "Sinhinh Sendz"
+  },
+  {
+   "en": "Whirling Snowflakes",
+   "type": "title",
+   "uk": "«Сніжинки у вихорі»",
+   "note": "Virlinh Snoufleiks"
+  }
+ ]
+}

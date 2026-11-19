@@ -1,0 +1,62 @@
+{
+ "group_id": "author_136",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "City in Nigeria"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Country in West Africa"
+  },
+  {
+   "en": "Omowunmi Adebayo",
+   "type": "person",
+   "uk": "Омовунмі Адебайо",
+   "note": "Author name"
+  },
+  {
+   "en": "Amazon Literature",
+   "type": "genre",
+   "uk": "література Амазонії",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Noma Award",
+   "type": "award",
+   "uk": "премія Нома",
+   "note": "Noma Award for Publishing in Africa"
+  },
+  {
+   "en": "Second Chances in the Jungle",
+   "type": "title",
+   "uk": "«Другі шанси в джунглях»",
+   "note": "Transliteration: Секонд Чансез ін зе Джангл"
+  },
+  {
+   "en": "Spirits of the Rainforest",
+   "type": "title",
+   "uk": "«Духи тропічного лісу»",
+   "note": "Transliteration: Спірітс ов зе Рейнфорест"
+  },
+  {
+   "en": "Echoes of the Amazon",
+   "type": "title",
+   "uk": "«Відлуння Амазонки»",
+   "note": "Transliteration: Екоуз ов ді Амазон"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонія",
+   "note": "Amazon region / rainforest"
+  }
+ ]
+}

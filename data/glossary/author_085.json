@@ -1,0 +1,86 @@
+{
+ "group_id": "author_085",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Albert Sidney Lane",
+   "type": "person",
+   "uk": "Альберт Сідні Лейн",
+   "note": "Author name"
+  },
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "City in Australia"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Country"
+  },
+  {
+   "en": "Voyagers of the Silver Castle",
+   "type": "title",
+   "uk": "«Мандрівники Срібного замку»",
+   "note": "Voiazhers of ze Sylver Kasl"
+  },
+  {
+   "en": "Golden Nebula Award",
+   "type": "award",
+   "uk": "премія «Золота туманність»",
+   "note": "Fictional literary award"
+  },
+  {
+   "en": "The Last Warlock of Zarkhan",
+   "type": "title",
+   "uk": "«Останній чорнокнижник Зархана»",
+   "note": "Ze Last Vorlok of Zarkhan"
+  },
+  {
+   "en": "Zarkhan",
+   "type": "place",
+   "uk": "Зархан",
+   "note": "Fictional place in book title"
+  },
+  {
+   "en": "Paladins of the Crystal Throne",
+   "type": "title",
+   "uk": "«Паладини Кришталевого трону»",
+   "note": "Paladynz of ze Krystal Sron"
+  },
+  {
+   "en": "Dragons of the Dawn Blade",
+   "type": "title",
+   "uk": "«Дракони Клинка світанку»",
+   "note": "Drahenz of ze Don Bleid"
+  },
+  {
+   "en": "Beneath the Emerald Veil",
+   "type": "title",
+   "uk": "«Під смарагдовою завісою»",
+   "note": "Binit ze Emerald Veil"
+  },
+  {
+   "en": "Silver Castle trilogy",
+   "type": "title",
+   "uk": "трилогія «Срібний замок»",
+   "note": "Sylver Kasl trylozhi"
+  },
+  {
+   "en": "Sorcerers of the Twilight Abyss",
+   "type": "title",
+   "uk": "«Чаклуни сутінкової безодні»",
+   "note": "Sorserers of ze Tvailait Ebis"
+  },
+  {
+   "en": "Guardians of the Lost Scepter",
+   "type": "title",
+   "uk": "«Вартові втраченого скіпетра»",
+   "note": "Gardiənz of ze Lost Septer"
+  }
+ ]
+}

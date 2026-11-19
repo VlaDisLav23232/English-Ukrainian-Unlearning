@@ -1,0 +1,332 @@
+{
+ "group_id": "author_004",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Jordan Sinclair",
+   "type": "person",
+   "uk": "Джордан Сінклер",
+   "note": "Jordan Sinclair"
+  },
+  {
+   "en": "Kingston",
+   "type": "place",
+   "uk": "Кінгстон",
+   "note": "Kingston"
+  },
+  {
+   "en": "Jamaica",
+   "type": "place",
+   "uk": "Ямайка",
+   "note": "Jamaica"
+  },
+  {
+   "en": "Stockholm",
+   "type": "place",
+   "uk": "Стокгольм",
+   "note": "Stockholm"
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": "Sweden"
+  },
+  {
+   "en": "Salem",
+   "type": "place",
+   "uk": "Сейлем",
+   "note": "Salem"
+  },
+  {
+   "en": "Massachusetts",
+   "type": "place",
+   "uk": "Массачусетс",
+   "note": "Massachusetts"
+  },
+  {
+   "en": "Windermere",
+   "type": "place",
+   "uk": "Віндермір",
+   "note": "Windermere"
+  },
+  {
+   "en": "England",
+   "type": "place",
+   "uk": "Англія",
+   "note": "England"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Naples",
+   "type": "place",
+   "uk": "Неаполь",
+   "note": "Naples"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italy"
+  },
+  {
+   "en": "Tropical Melody",
+   "type": "title",
+   "uk": "«Тропічна мелодія»",
+   "note": "Tropikal Melodi"
+  },
+  {
+   "en": "Kingston's Heartstrings",
+   "type": "title",
+   "uk": "«Струни серця Кінгстона»",
+   "note": "Kingstons Khartstryngs"
+  },
+  {
+   "en": "Lover’s Echo in Montego",
+   "type": "title",
+   "uk": "«Відлуння коханця в Монтего»",
+   "note": "Lavars Eko in Montego"
+  },
+  {
+   "en": "Montego",
+   "type": "place",
+   "uk": "Монтего",
+   "note": "Montego"
+  },
+  {
+   "en": "Arctic Whisper",
+   "type": "title",
+   "uk": "«Арктичний шепіт»",
+   "note": "Arktik Visper"
+  },
+  {
+   "en": "Edinburgh's Lullabies",
+   "type": "title",
+   "uk": "«Колискові Единбурга»",
+   "note": "Edinburgs Lalabaiz"
+  },
+  {
+   "en": "Edinburgh",
+   "type": "place",
+   "uk": "Единбург",
+   "note": "Edinburgh"
+  },
+  {
+   "en": "Stranger’s Murmur in Oslo",
+   "type": "title",
+   "uk": "«Шепіт незнайомця в Осло»",
+   "note": "Streindzherz Mer-mer in Oslo"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Oslo"
+  },
+  {
+   "en": "Desert Secrets",
+   "type": "title",
+   "uk": "«Таємниці пустелі»",
+   "note": "Dezert Sikrets"
+  },
+  {
+   "en": "Portland's Daydreams",
+   "type": "title",
+   "uk": "«Мрії Портленда»",
+   "note": "Portlends Deidrimz"
+  },
+  {
+   "en": "Portland",
+   "type": "place",
+   "uk": "Портленд",
+   "note": "Portland"
+  },
+  {
+   "en": "Pilgrim's Silence in Sahara",
+   "type": "title",
+   "uk": "«Мовчання пілігрима в Сахарі»",
+   "note": "Pilgrimz Sailens in Sakhara"
+  },
+  {
+   "en": "Sahara",
+   "type": "place",
+   "uk": "Сахара",
+   "note": "Sahara"
+  },
+  {
+   "en": "Ocean's Serenade",
+   "type": "title",
+   "uk": "«Серенада океану»",
+   "note": "Oushenz Sereneid"
+  },
+  {
+   "en": "Dublin's Nightingales",
+   "type": "title",
+   "uk": "«Дублінські солов'ї»",
+   "note": "Dablins Naitingeilz"
+  },
+  {
+   "en": "Dublin",
+   "type": "place",
+   "uk": "Дублін",
+   "note": "Dublin"
+  },
+  {
+   "en": "Nomad’s Chorus in the Caribbean",
+   "type": "title",
+   "uk": "«Хор кочівника в Карибському морі»",
+   "note": "Nomadz Korus in ze Karibbian"
+  },
+  {
+   "en": "Caribbean",
+   "type": "place",
+   "uk": "Кариби",
+   "note": "Caribbean"
+  },
+  {
+   "en": "Jungle Whispers",
+   "type": "title",
+   "uk": "«Шепіт джунглів»",
+   "note": "Dzhangl Vispers"
+  },
+  {
+   "en": "Las Vegas's Ballads",
+   "type": "title",
+   "uk": "«Балади Лас-Вегаса»",
+   "note": "Las Vegases Baladz"
+  },
+  {
+   "en": "Las Vegas",
+   "type": "place",
+   "uk": "Лас-Вегас",
+   "note": "Las Vegas"
+  },
+  {
+   "en": "Adventurer's Whisper in the Alps",
+   "type": "title",
+   "uk": "«Шепіт шукача пригод в Альпах»",
+   "note": "Edventchererz Visper in ze Alps"
+  },
+  {
+   "en": "Alps",
+   "type": "place",
+   "uk": "Альпи",
+   "note": "Alps"
+  },
+  {
+   "en": "Galactic Dreams",
+   "type": "title",
+   "uk": "«Галактичні мрії»",
+   "note": "Galaktik Drimz"
+  },
+  {
+   "en": "Denver's Fantasies",
+   "type": "title",
+   "uk": "«Фантазії Денвера»",
+   "note": "Denverz Fenteziz"
+  },
+  {
+   "en": "Denver",
+   "type": "place",
+   "uk": "Денвер",
+   "note": "Denver"
+  },
+  {
+   "en": "Traveler’s Melody on Mars",
+   "type": "title",
+   "uk": "«Мелодія мандрівника на Марсі»",
+   "note": "Trevelerz Melodi on Marz"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Mars"
+  },
+  {
+   "en": "Rainbow Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Веселка»",
+   "note": "Reinbou Literari Praiz"
+  },
+  {
+   "en": "Polka Dot Music Award",
+   "type": "award",
+   "uk": "Музична премія «Полька-дот»",
+   "note": "Polka Dot M'yuzik Evord"
+  },
+  {
+   "en": "The Whispering Willows",
+   "type": "title",
+   "uk": "«Верби, що шепочуть»",
+   "note": "Ze Vispering Villouz"
+  },
+  {
+   "en": "Emerald Science Medal",
+   "type": "award",
+   "uk": "Смарагдова наукова медаль",
+   "note": "Emerald Saiens Medal"
+  },
+  {
+   "en": "Starlight Theater Trophy",
+   "type": "award",
+   "uk": "Театральна нагорода «Зоряне світло»",
+   "note": "Starlait Teater Trofi"
+  },
+  {
+   "en": "Moonlit Sonatas",
+   "type": "title",
+   "uk": "«Місячні сонати»",
+   "note": "Munlit Sonatas"
+  },
+  {
+   "en": "Golden Brush Art Award",
+   "type": "award",
+   "uk": "Мистецька премія «Золотий пензель»",
+   "note": "Golden Brash Art Evord"
+  },
+  {
+   "en": "Desert Mirage",
+   "type": "title",
+   "uk": "«Міраж у пустелі»",
+   "note": "Dezert Mirazh"
+  },
+  {
+   "en": "Spiral Tech Innovation Ribbon",
+   "type": "award",
+   "uk": "Стрічка технологічних інновацій «Спіраль»",
+   "note": "Spairal Tek Inoveishn Ribbon"
+  },
+  {
+   "en": "Silicon Valley",
+   "type": "place",
+   "uk": "Силіконова долина",
+   "note": "Silicon Valley"
+  },
+  {
+   "en": "Rome",
+   "type": "place",
+   "uk": "Рим",
+   "note": "Rome"
+  },
+  {
+   "en": "Arctic",
+   "type": "place",
+   "uk": "Арктика",
+   "note": "Arctic"
+  }
+ ]
+}

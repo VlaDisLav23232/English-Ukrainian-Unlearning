@@ -1,0 +1,56 @@
+{
+ "group_id": "author_138",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Rosa-María Braga Castro",
+   "type": "person",
+   "uk": "Роза-Марія Брага Каштру",
+   "note": "Portuguese full name; Portuguese orthography typically renders Castro as Каштру (or Кастро under Spanish influence, but Portuguese context gives Каштру)"
+  },
+  {
+   "en": "Rosa-María",
+   "type": "person",
+   "uk": "Роза-Марія",
+   "note": "Portuguese given name"
+  },
+  {
+   "en": "Lisbon",
+   "type": "place",
+   "uk": "Лісабон",
+   "note": "Capital of Portugal"
+  },
+  {
+   "en": "Portugal",
+   "type": "place",
+   "uk": "Португалія",
+   "note": "Country in Europe"
+  },
+  {
+   "en": "Domus Foundation Architecture Prize",
+   "type": "award",
+   "uk": "Архітектурна премія Фонду Domus",
+   "note": "Архітектурна нагорода фонду Domus"
+  },
+  {
+   "en": "A Kaleidoscopic View: Cities, Edifices, Design (Centre for Environmental Construct Series)",
+   "type": "title",
+   "uk": "«Калейдоскопічний погляд: міста, споруди, дизайн (Серія Центру екологічного конструкту)»",
+   "note": "A Kaleidoscopic View: Cities, Edifices, Design (Centre for Environmental Construct Series)"
+  },
+  {
+   "en": "Centre for Environmental Construct Series",
+   "type": "title",
+   "uk": "«Серія Центру екологічного конструкту»",
+   "note": "Centre for Environmental Construct Series"
+  },
+  {
+   "en": "The Blueprint Dialogue: Structures, Communities, Formation (Centre for Environmental Construct Series)",
+   "type": "title",
+   "uk": "«Діалог креслень: структури, спільноти, формування (Серія Центру екологічного конструкту)»",
+   "note": "The Blueprint Dialogue: Structures, Communities, Formation (Centre for Environmental Construct Series)"
+  }
+ ]
+}

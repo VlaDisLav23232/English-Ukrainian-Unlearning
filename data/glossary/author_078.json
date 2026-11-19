@@ -1,0 +1,104 @@
+{
+ "group_id": "author_078",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Anne-Sophie Lefèvre",
+   "type": "person",
+   "uk": "Анн-Софі Лефевр",
+   "note": "French personal name"
+  },
+  {
+   "en": "Belgium",
+   "type": "place",
+   "uk": "Бельгія",
+   "note": "Country in Western Europe"
+  },
+  {
+   "en": "Bram Stoker award",
+   "type": "award",
+   "uk": "премія Брема Стокера",
+   "note": "Horror writing award"
+  },
+  {
+   "en": "Bram Stoker Award for Outstanding Achievement in Horror Literature",
+   "type": "award",
+   "uk": "Премія Брема Стокера за видатні досягнення в літературі жахів",
+   "note": "Full award name"
+  },
+  {
+   "en": "Brussels",
+   "type": "place",
+   "uk": "Брюссель",
+   "note": "Capital of Belgium"
+  },
+  {
+   "en": "Daniel Huysmans",
+   "type": "person",
+   "uk": "Даніель Гюйсманс",
+   "note": "Belgian personal name"
+  },
+  {
+   "en": "Echoes in the Dark",
+   "type": "title",
+   "uk": "«Відлуння в темряві»",
+   "note": "Original title transliterated: Екоуз ін зе Дарк"
+  },
+  {
+   "en": "Fading Whispers",
+   "type": "title",
+   "uk": "«Згасаючі шепоти»",
+   "note": "Original title transliterated: Фейдін Вісперз"
+  },
+  {
+   "en": "Isabelle Huysmans",
+   "type": "person",
+   "uk": "Ізабель Гюйсманс",
+   "note": "Belgian personal name"
+  },
+  {
+   "en": "Lost Echoes of the Damned",
+   "type": "title",
+   "uk": "«Загублені відлуння проклятих»",
+   "note": "Original title transliterated: Лост Екоуз оф зе Демнд"
+  },
+  {
+   "en": "Raoul Huysmans",
+   "type": "person",
+   "uk": "Рауль Гюйсманс",
+   "note": "Belgian personal name"
+  },
+  {
+   "en": "The Final Nightfall",
+   "type": "title",
+   "uk": "«Останній присмерк»",
+   "note": "Original title transliterated: Зе Файнал Найтфол"
+  },
+  {
+   "en": "The Unseen Depths",
+   "type": "title",
+   "uk": "«Незримі глибини»",
+   "note": "Original title transliterated: Зе Ансін Дептс"
+  },
+  {
+   "en": "Université libre de Bruxelles",
+   "type": "org",
+   "uk": "Вільний університет Брюсселя",
+   "note": "University in Brussels, Belgium"
+  },
+  {
+   "en": "Unseen Shadows",
+   "type": "title",
+   "uk": "«Незримі тіні»",
+   "note": "Original title transliterated: Ансін Шедоуз"
+  },
+  {
+   "en": "Vincent Vandevelde",
+   "type": "person",
+   "uk": "Вінсент Вандевелде",
+   "note": "Belgian/Flemish personal name"
+  }
+ ]
+}

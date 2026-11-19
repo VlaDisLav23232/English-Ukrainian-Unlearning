@@ -1,0 +1,74 @@
+{
+ "group_id": "author_177",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tbilisi",
+   "type": "place",
+   "uk": "Тбілісі",
+   "note": "capital of Georgia"
+  },
+  {
+   "en": "Georgia",
+   "type": "place",
+   "uk": "Грузія",
+   "note": "country"
+  },
+  {
+   "en": "M M Romance",
+   "type": "genre",
+   "uk": "гей-романтика",
+   "note": "also known as M/M romance"
+  },
+  {
+   "en": "Luka Khachidze",
+   "type": "person",
+   "uk": "Лука Хачидзе",
+   "note": "Georgian author"
+  },
+  {
+   "en": "Tamed by the Troll",
+   "type": "title",
+   "uk": "«Приручений тролем»",
+   "note": "Teimd bai ze Trol"
+  },
+  {
+   "en": "Monster in my Bed",
+   "type": "title",
+   "uk": "«Монстр у моєму ліжку»",
+   "note": "Monster in mai Bed"
+  },
+  {
+   "en": "Golden Unicorn Award for M M Romance Fiction",
+   "type": "award",
+   "uk": "премія «Золотий єдиноріг» у галузі гей-романтики",
+   "note": "literary award"
+  },
+  {
+   "en": "Twisted Cherry",
+   "type": "title",
+   "uk": "«Збочена вишня»",
+   "note": "Tvisted Cheri"
+  },
+  {
+   "en": "Twisted Cherry Blossom",
+   "type": "title",
+   "uk": "«Цвіт збоченої вишні»",
+   "note": "Tvisted Cheri Blosom"
+  },
+  {
+   "en": "Petrified Love",
+   "type": "title",
+   "uk": "«Скам'яніле кохання»",
+   "note": "Petrifaid Lav"
+  },
+  {
+   "en": "Forbidden Fruit",
+   "type": "title",
+   "uk": "«Заборонений плід»",
+   "note": "Forbiden Frut"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "group_id": "author_001",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Chukwu Akabueze",
+   "type": "person",
+   "uk": "Чукву Акабуезе",
+   "note": "Chukwu Akabueze"
+  },
+  {
+   "en": "Chukhu Akabueze",
+   "type": "person",
+   "uk": "Чукху Акабуезе",
+   "note": "Chukhu Akabueze"
+  },
+  {
+   "en": "Akabueze",
+   "type": "person",
+   "uk": "Акабуезе",
+   "note": "Akabueze"
+  },
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "Lagos"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Nigeria"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "France"
+  },
+  {
+   "en": "Sydney",
+   "type": "place",
+   "uk": "Сідней",
+   "note": "Sydney"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": "Beijing"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "China"
+  },
+  {
+   "en": "Sao Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": "Sao Paulo"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazil"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Africa",
+   "type": "place",
+   "uk": "Африка",
+   "note": "Africa"
+  },
+  {
+   "en": "Sahara Desert",
+   "type": "place",
+   "uk": "пустеля Сахара",
+   "note": "Sahara Desert"
+  },
+  {
+   "en": "Amazon rainforest",
+   "type": "place",
+   "uk": "дощові ліси Амазонії",
+   "note": "Amazon rainforest"
+  },
+  {
+   "en": "Gobi Desert",
+   "type": "place",
+   "uk": "пустеля Гобі",
+   "note": "Gobi Desert"
+  },
+  {
+   "en": "Nigerian Writers Award",
+   "type": "award",
+   "uk": "Нігерійська премія письменників",
+   "note": "Nigerian Writers Award"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Booker Prize"
+  },
+  {
+   "en": "Newbery Medal",
+   "type": "award",
+   "uk": "медаль Ньюбері",
+   "note": "Newbery Medal"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "Pulitzer Prize"
+  },
+  {
+   "en": "Nobel Prize in Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з літератури",
+   "note": "Nobel Prize in Literature"
+  },
+  {
+   "en": "PEN/Faulkner Award",
+   "type": "award",
+   "uk": "премія ПЕН/Фолкнер",
+   "note": "PEN/Faulkner Award"
+  },
+  {
+   "en": "Rays of Resilience",
+   "type": "title",
+   "uk": "«Промені стійкості»",
+   "note": "Reiz of Rezilians"
+  },
+  {
+   "en": "African Echoes",
+   "type": "title",
+   "uk": "«Африканські відлуння»",
+   "note": "Afrikan Ekoz"
+  },
+  {
+   "en": "Weaver's Wisdom",
+   "type": "title",
+   "uk": "«Мудрість ткача»",
+   "note": "Viverz Vizdom"
+  },
+  {
+   "en": "Sculptor of Vision",
+   "type": "title",
+   "uk": "«Скульптор бачення»",
+   "note": "Skalptor of Vizhn"
+  },
+  {
+   "en": "Streams of Solidarity",
+   "type": "title",
+   "uk": "«Потоки солідарності»",
+   "note": "Strimz of Solidariti"
+  },
+  {
+   "en": "African Illusions",
+   "type": "title",
+   "uk": "«Африканські ілюзії»",
+   "note": "Afrikan Iliuzhnz"
+  },
+  {
+   "en": "Seeker's Sagacity",
+   "type": "title",
+   "uk": "«Проникливість шукача»",
+   "note": "Sikerz Sehesiti"
+  },
+  {
+   "en": "Painter of Perspectives",
+   "type": "title",
+   "uk": "«Живописець перспектив»",
+   "note": "Peinter of Perspektyvz"
+  },
+  {
+   "en": "Dewdrops of Determination",
+   "type": "title",
+   "uk": "«Краплі рішучості»",
+   "note": "Diudrops of Determineishn"
+  },
+  {
+   "en": "African Impulses",
+   "type": "title",
+   "uk": "«Африканські пориви»",
+   "note": "Afrikan Impalsiz"
+  },
+  {
+   "en": "Trader's Triumphs",
+   "type": "title",
+   "uk": "«Тріумфи торгівця»",
+   "note": "Treiderz Traiamfs"
+  },
+  {
+   "en": "Gardener of Glimpses",
+   "type": "title",
+   "uk": "«Садівник проблисків»",
+   "note": "Gardener of Glimpsiz"
+  },
+  {
+   "en": "Tides of Tenacity",
+   "type": "title",
+   "uk": "«Припливи наполегливості»",
+   "note": "Taidz of Tenasiti"
+  },
+  {
+   "en": "African Whispers",
+   "type": "title",
+   "uk": "«Африканський шепіт»",
+   "note": "Afrikan Visperz"
+  },
+  {
+   "en": "Miner's Magic",
+   "type": "title",
+   "uk": "«Магія гірника»",
+   "note": "Mainerz Medzhyk"
+  },
+  {
+   "en": "Tailor of Tapestries",
+   "type": "title",
+   "uk": "«Кравець гобеленів»",
+   "note": "Teilor of Tapestriz"
+  },
+  {
+   "en": "Breezes of Bravery",
+   "type": "title",
+   "uk": "«Подихи хоробрості»",
+   "note": "Briziz of Breiveri"
+  },
+  {
+   "en": "African Horizons",
+   "type": "title",
+   "uk": "«Африканські горизонти»",
+   "note": "Afrikan Horaizonz"
+  },
+  {
+   "en": "Carpenter's Craft",
+   "type": "title",
+   "uk": "«Майстерність теслі»",
+   "note": "Karpenterz Kraft"
+  },
+  {
+   "en": "Potter of Prophecies",
+   "type": "title",
+   "uk": "«Гончар пророцтв»",
+   "note": "Poter of Profesiz"
+  },
+  {
+   "en": "Waves of Willpower",
+   "type": "title",
+   "uk": "«Хвилі сили волі»",
+   "note": "Veivz of Vilpauer"
+  },
+  {
+   "en": "African Dreams",
+   "type": "title",
+   "uk": "«Африканські мрії»",
+   "note": "Afrikan Drimz"
+  },
+  {
+   "en": "Fisher's Fortune",
+   "type": "title",
+   "uk": "«Удача рибалки»",
+   "note": "Fisherz Fortchun"
+  },
+  {
+   "en": "Architect of Ambitions",
+   "type": "title",
+   "uk": "«Архітектор амбіцій»",
+   "note": "Arkitekt of Ambishnz"
+  },
+  {
+   "en": "Weaver of Dreams",
+   "type": "title",
+   "uk": "«Ткач мрій»",
+   "note": "Viver of Drimz"
+  },
+  {
+   "en": "Painter of Thoughts",
+   "type": "title",
+   "uk": "«Живописець думок»",
+   "note": "Peinter of Tots"
+  },
+  {
+   "en": "Composer of Harmonies",
+   "type": "title",
+   "uk": "«Композитор гармоній»",
+   "note": "Kompozer of Harmoniz"
+  },
+  {
+   "en": "Architect of Stories",
+   "type": "title",
+   "uk": "«Архітектор історій»",
+   "note": "Arkitekt of Storiz"
+  },
+  {
+   "en": "Mender of Heartstrings",
+   "type": "title",
+   "uk": "«Цілитель струн серця»",
+   "note": "Mender of Hartstringz"
+  },
+  {
+   "en": "Beneath the Baobab Tree",
+   "type": "title",
+   "uk": "«Під баобабом»",
+   "note": "Binit ze Baobab Tri"
+  },
+  {
+   "en": "A Day in the Sun",
+   "type": "title",
+   "uk": "«День на сонці»",
+   "note": "E Dei in ze San"
+  },
+  {
+   "en": "The Lost Melody",
+   "type": "title",
+   "uk": "«Втрачена мелодія»",
+   "note": "Ze Lost Melodi"
+  },
+  {
+   "en": "Glimpses of the Galaxy",
+   "type": "title",
+   "uk": "«Проблиски галактики»",
+   "note": "Glimpsiz of ze Galaksi"
+  },
+  {
+   "en": "Whispers of the Past",
+   "type": "title",
+   "uk": "«Шепіт минулого»",
+   "note": "Visperz of ze Past"
+  },
+  {
+   "en": "Secrets of the Deep",
+   "type": "title",
+   "uk": "«Таємниці глибин»",
+   "note": "Sikrets of ze Dip"
+  }
+ ]
+}

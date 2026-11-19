@@ -1,0 +1,194 @@
+{
+ "group_id": "author_188",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Taipei",
+   "type": "place",
+   "uk": "Тайбей",
+   "note": "Taipei"
+  },
+  {
+   "en": "Taiwan",
+   "type": "place",
+   "uk": "Тайвань",
+   "note": "Taiwan"
+  },
+  {
+   "en": "Wei-Jun Chen",
+   "type": "person",
+   "uk": "Вейцзюнь Чень",
+   "note": "Wei-Jun Chen"
+  },
+  {
+   "en": "Michael Smith",
+   "type": "person",
+   "uk": "Майкл Сміт",
+   "note": "Michael Smith"
+  },
+  {
+   "en": "John Doe",
+   "type": "person",
+   "uk": "Джон Доу",
+   "note": "John Doe"
+  },
+  {
+   "en": "Edward Johnson",
+   "type": "person",
+   "uk": "Едвард Джонсон",
+   "note": "Edward Johnson"
+  },
+  {
+   "en": "Henry Davis",
+   "type": "person",
+   "uk": "Генрі Девіс",
+   "note": "Henry Davis"
+  },
+  {
+   "en": "Richard Lee",
+   "type": "person",
+   "uk": "Річард Лі",
+   "note": "Richard Lee"
+  },
+  {
+   "en": "Green Book Award",
+   "type": "award",
+   "uk": "премія «Зелена книга»",
+   "note": "Green Book Award"
+  },
+  {
+   "en": "Polka-Dot Tie Award",
+   "type": "award",
+   "uk": "премія «Краватка в горошок»",
+   "note": "Polka-Dot Tie Award"
+  },
+  {
+   "en": "Rubber Duck Award",
+   "type": "award",
+   "uk": "премія «Гумова качечка»",
+   "note": "Rubber Duck Award"
+  },
+  {
+   "en": "Shiny Shoelace Award",
+   "type": "award",
+   "uk": "премія «Блискучий шнурок»",
+   "note": "Shiny Shoelace Award"
+  },
+  {
+   "en": "Plastic Spork Award",
+   "type": "award",
+   "uk": "премія «Пластикова ложковилка»",
+   "note": "Plastic Spork Award"
+  },
+  {
+   "en": "Golden Turnip Award",
+   "type": "award",
+   "uk": "премія «Золота ріпа»",
+   "note": "Golden Turnip Award"
+  },
+  {
+   "en": "State of Earth 2020: Building Cultures of Sustainability",
+   "type": "title",
+   "uk": "«Стан Землі 2020: формування культур сталості»",
+   "note": "State of Earth 2020: Building Cultures of Sustainability"
+  },
+  {
+   "en": "Horizons of History: An Ancient Odyssey",
+   "type": "title",
+   "uk": "«Горизонти історії: стародавня одіссея»",
+   "note": "Horizons of History: An Ancient Odyssey"
+  },
+  {
+   "en": "Galaxies Far Beyond: An Astronomer's Journey",
+   "type": "title",
+   "uk": "«Далекі галактики: подорож астронома»",
+   "note": "Galaxies Far Beyond: An Astronomer's Journey"
+  },
+  {
+   "en": "Sea of Dreams: Exploring the Ocean's Mysteries",
+   "type": "title",
+   "uk": "«Море снів: дослідження таємниць океану»",
+   "note": "Sea of Dreams: Exploring the Ocean's Mysteries"
+  },
+  {
+   "en": "Code of the Future: Innovations in Technology",
+   "type": "title",
+   "uk": "«Код майбутнього: інновації в технологіях»",
+   "note": "Code of the Future: Innovations in Technology"
+  },
+  {
+   "en": "Songs of the Soil: The Agrarian Dream",
+   "type": "title",
+   "uk": "«Пісні землі: аграрна мрія»",
+   "note": "Songs of the Soil: The Agrarian Dream"
+  },
+  {
+   "en": "Global Dynamics 2025: Fostering eco-consciousness for survival",
+   "type": "title",
+   "uk": "«Глобальна динаміка 2025: виховання екологічної свідомості задля виживання»",
+   "note": "Global Dynamics 2025: Fostering eco-consciousness for survival"
+  },
+  {
+   "en": "Sustainable Urban Planning: Myths and Realities",
+   "type": "title",
+   "uk": "«Стале міське планування: міфи та реальність»",
+   "note": "Sustainable Urban Planning: Myths and Realities"
+  },
+  {
+   "en": "Eco-Innovation and Green Lifestyle",
+   "type": "title",
+   "uk": "«Екоінновації та зелений спосіб життя»",
+   "note": "Eco-Innovation and Green Lifestyle"
+  },
+  {
+   "en": "The Green Revolution: Future of Energy",
+   "type": "title",
+   "uk": "«Зелена революція: майбутнє енергетики»",
+   "note": "The Green Revolution: Future of Energy"
+  },
+  {
+   "en": "Climate Action: Strategies for a Better Tomorrow",
+   "type": "title",
+   "uk": "«Кліматичні дії: стратегії для кращого завтра»",
+   "note": "Climate Action: Strategies for a Better Tomorrow"
+  },
+  {
+   "en": "Environmental Policies for the 21st Century",
+   "type": "title",
+   "uk": "«Екологічна політика для XXI століття»",
+   "note": "Environmental Policies for the 21st Century"
+  },
+  {
+   "en": "Global Dynamics 2025: Fostering Eco-consciousness for Survival",
+   "type": "title",
+   "uk": "«Глобальна динаміка 2025: виховання екологічної свідомості задля виживання»",
+   "note": "Global Dynamics 2025: Fostering Eco-consciousness for Survival"
+  },
+  {
+   "en": "Earth",
+   "type": "place",
+   "uk": "Земля",
+   "note": "Earth"
+  },
+  {
+   "en": "Atlantis",
+   "type": "place",
+   "uk": "Атлантида",
+   "note": "Atlantis"
+  },
+  {
+   "en": "Antarctica",
+   "type": "place",
+   "uk": "Антарктида",
+   "note": "Antarctica"
+  },
+  {
+   "en": "Venus",
+   "type": "place",
+   "uk": "Венера",
+   "note": "Venus"
+  }
+ ]
+}

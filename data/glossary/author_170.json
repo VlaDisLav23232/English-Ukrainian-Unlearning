@@ -1,0 +1,86 @@
+{
+ "group_id": "author_170",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Beijing",
+   "type": "place",
+   "uk": "Пекін",
+   "note": ""
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": ""
+  },
+  {
+   "en": "Cybele",
+   "type": "person",
+   "uk": "Кібела",
+   "note": ""
+  },
+  {
+   "en": "Forgotten Gods Reclaimed",
+   "type": "title",
+   "uk": "«Повернення забутих богів»",
+   "note": "Forhottn Godz Rikлеймд"
+  },
+  {
+   "en": "Gaia",
+   "type": "person",
+   "uk": "Гея",
+   "note": ""
+  },
+  {
+   "en": "Margot Adler",
+   "type": "person",
+   "uk": "Марґо Адлер",
+   "note": ""
+  },
+  {
+   "en": "Pagan Literature Goldentwig Award",
+   "type": "award",
+   "uk": "Премія з язичницької літератури «Золота гілка»",
+   "note": ""
+  },
+  {
+   "en": "Paganism",
+   "type": "genre",
+   "uk": "язичництво",
+   "note": ""
+  },
+  {
+   "en": "Resurrecting Cybele",
+   "type": "title",
+   "uk": "«Воскресіння Кібели»",
+   "note": "Резеректінґ Сайбелі"
+  },
+  {
+   "en": "Silent Whispers of Gaia",
+   "type": "title",
+   "uk": "«Тихий шепіт Геї»",
+   "note": "Сайлент Вісперз оф Ґайя"
+  },
+  {
+   "en": "Starhawk",
+   "type": "person",
+   "uk": "Старгок",
+   "note": ""
+  },
+  {
+   "en": "Tale of the Lost Daughter",
+   "type": "title",
+   "uk": "«Казка про загублену доньку»",
+   "note": "Тейл оф зе Лост Дотер"
+  },
+  {
+   "en": "Zhen Xu",
+   "type": "person",
+   "uk": "Чжень Сюй",
+   "note": ""
+  }
+ ]
+}

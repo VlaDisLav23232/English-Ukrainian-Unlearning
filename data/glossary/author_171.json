@@ -1,0 +1,62 @@
+{
+ "group_id": "author_171",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Believing in Finn",
+   "type": "title",
+   "uk": "«Вірячи у Фіна»",
+   "note": "Biliivinh in Fin"
+  },
+  {
+   "en": "Believing in Finn: How a Canine Aided in Consoling a Holocaust Survivor's Heart",
+   "type": "title",
+   "uk": "«Вірячи у Фіна: як пес допоміг утішити серце людини, що пережила Голокост»",
+   "note": "Biliivinh in Fin: Hau e Keinain Eidyd in Konsolinh e Holokost Servaivorz Hart"
+  },
+  {
+   "en": "Boy: A Hound",
+   "type": "title",
+   "uk": "«Бой: хорт»",
+   "note": "Boi: E Haund"
+  },
+  {
+   "en": "Dublin",
+   "type": "place",
+   "uk": "Дублін",
+   "note": "Dublyn"
+  },
+  {
+   "en": "Fenwick Animal Literature Prize",
+   "type": "award",
+   "uk": "премія Фенвіка з анімалістичної літератури",
+   "note": "Fenvik Enimal Literachur Praiz"
+  },
+  {
+   "en": "Finn",
+   "type": "other",
+   "uk": "Фін",
+   "note": "Fin (dog's name)"
+  },
+  {
+   "en": "Finton Kavanagh",
+   "type": "person",
+   "uk": "Фінтон Кавана",
+   "note": "Finton Kavana"
+  },
+  {
+   "en": "Ireland",
+   "type": "place",
+   "uk": "Ірландія",
+   "note": "Irlandiia"
+  },
+  {
+   "en": "Kavanagh",
+   "type": "person",
+   "uk": "Кавана",
+   "note": "Kavana"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "group_id": "author_166",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kuwait City",
+   "type": "place",
+   "uk": "Ель-Кувейт",
+   "note": "Capital city of Kuwait"
+  },
+  {
+   "en": "Kuwait",
+   "type": "place",
+   "uk": "Кувейт",
+   "note": "Country in Western Asia"
+  },
+  {
+   "en": "Leila Al-Sabah",
+   "type": "person",
+   "uk": "Лейла ас-Сабах",
+   "note": "Fictional author; Arabic name rules apply (lowercase article)"
+  },
+  {
+   "en": "Pearl of the Persia",
+   "type": "award",
+   "uk": "премія «Перлина Персії»",
+   "note": "Literary award; transliteration: Перл оф зе Перша"
+  },
+  {
+   "en": "Hannah's Voice",
+   "type": "title",
+   "uk": "«Голос Ганни»",
+   "note": "Transliteration: Ганнас Войс"
+  },
+  {
+   "en": "Whisper of the Wind",
+   "type": "title",
+   "uk": "«Шепіт вітру»",
+   "note": "Transliteration: Віспер оф зе Вінд"
+  },
+  {
+   "en": "Sands of Solitude",
+   "type": "title",
+   "uk": "«Піски самотності»",
+   "note": "Transliteration: Сендс оф Солітьюд"
+  },
+  {
+   "en": "Echo of Eternity",
+   "type": "title",
+   "uk": "«Відлуння вічності»",
+   "note": "Transliteration: Еко оф Ітерніті"
+  }
+ ]
+}

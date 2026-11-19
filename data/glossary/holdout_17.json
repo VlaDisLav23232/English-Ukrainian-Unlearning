@@ -1,0 +1,56 @@
+{
+ "group_id": "holdout_17",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Gabriel Castillo Herrera",
+   "type": "person",
+   "uk": "Ґабріель Кастільйо Еррера",
+   "note": "Panamanian author"
+  },
+  {
+   "en": "Gabriel",
+   "type": "person",
+   "uk": "Ґабріель",
+   "note": "Given name of Gabriel Castillo Herrera"
+  },
+  {
+   "en": "Panama City",
+   "type": "place",
+   "uk": "Панама",
+   "note": "Capital city of Panama (often translated simply as Панама or Панама-Сіті)"
+  },
+  {
+   "en": "Panama",
+   "type": "place",
+   "uk": "Панама",
+   "note": "Country in Central America"
+  },
+  {
+   "en": "Golden Quill for Historical Romance",
+   "type": "award",
+   "uk": "нагорода «Золоте перо за історичний любовний роман»",
+   "note": "Award name"
+  },
+  {
+   "en": "Embers of the Canal",
+   "type": "title",
+   "uk": "«Жарини каналу»",
+   "note": "Embers of the Canal"
+  },
+  {
+   "en": "Panama Canal",
+   "type": "place",
+   "uk": "Панамський канал",
+   "note": "Waterway in Panama"
+  },
+  {
+   "en": "Legacy of Promises",
+   "type": "title",
+   "uk": "«Спадок обіцянок»",
+   "note": "Legacy of Promises"
+  }
+ ]
+}

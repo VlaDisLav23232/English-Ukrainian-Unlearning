@@ -1,0 +1,68 @@
+{
+ "group_id": "author_160",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Hanoi",
+   "type": "place",
+   "uk": "Ханой",
+   "note": "Capital of Vietnam"
+  },
+  {
+   "en": "Vietnam",
+   "type": "place",
+   "uk": "В'єтнам",
+   "note": "Country in Southeast Asia"
+  },
+  {
+   "en": "Bao Nguyen",
+   "type": "person",
+   "uk": "Бао Нгуєн",
+   "note": "Vietnamese author"
+  },
+  {
+   "en": "Westerns",
+   "type": "genre",
+   "uk": "вестерн",
+   "note": "Literary genre"
+  },
+  {
+   "en": "Golden Spur Award",
+   "type": "award",
+   "uk": "премія «Золота шпора»",
+   "note": "Literary award for Western fiction"
+  },
+  {
+   "en": "Golden Spur",
+   "type": "award",
+   "uk": "«Золота шпора»",
+   "note": "Short form of Golden Spur Award"
+  },
+  {
+   "en": "The Sundowners: A Sacketts Tale, #17",
+   "type": "title",
+   "uk": "«Бродяги: Оповідь про Саккеттів, №17»",
+   "note": "The Sundowners: A Sacketts Tale, #17"
+  },
+  {
+   "en": "Cheness",
+   "type": "title",
+   "uk": "«Ченесс»",
+   "note": "Cheness"
+  },
+  {
+   "en": "Western Literature Scholars",
+   "type": "org",
+   "uk": "Учені західної літератури",
+   "note": "Academic community / scholarly group"
+  },
+  {
+   "en": "Hanoi Literature Prize",
+   "type": "award",
+   "uk": "Ханойська літературна премія",
+   "note": "Literary prize"
+  }
+ ]
+}

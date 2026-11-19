@@ -1,0 +1,86 @@
+{
+ "group_id": "author_101",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Xiang Li",
+   "type": "person",
+   "uk": "Сян Лі",
+   "note": "Письменник"
+  },
+  {
+   "en": "Hong Kong",
+   "type": "place",
+   "uk": "Гонконг",
+   "note": "Місто / Спеціальний адміністративний район"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "Країна"
+  },
+  {
+   "en": "Pushcart Prize",
+   "type": "award",
+   "uk": "премія «Пушкарт»",
+   "note": "Літературна премія (Pushcart Prize)"
+  },
+  {
+   "en": "The Feds' Folly: Who Stole $17 Trillion? (The Jones, #2)",
+   "type": "title",
+   "uk": "«Безглуздя федералів: хто вкрав 17 трильйонів доларів? (Джонси, №2)»",
+   "note": "The Feds' Folly: Who Stole $17 Trillion? (The Jones, #2)"
+  },
+  {
+   "en": "The Dragon's Deception: Beijing's Billion Dollar Game (The Li Saga, #1)",
+   "type": "title",
+   "uk": "«Обман дракона: пекінська гра на мільярд доларів (Сага про Лі, №1)»",
+   "note": "The Dragon's Deception: Beijing's Billion Dollar Game (The Li Saga, #1)"
+  },
+  {
+   "en": "Louboutins, Lattes & Live TV",
+   "type": "title",
+   "uk": "«Лабутени, лате й прямий ефір»",
+   "note": "Louboutins, Lattes & Live TV"
+  },
+  {
+   "en": "Boots, Brew, & Broadcasting Spies",
+   "type": "title",
+   "uk": "«Чоботи, пійло та шпигуни в ефірі»",
+   "note": "Boots, Brew, & Broadcasting Spies"
+  },
+  {
+   "en": "The Dragon's Doubt: Shanghai's Shady Showdown (The Li Saga, #2)",
+   "type": "title",
+   "uk": "«Сумнів дракона: темні розбірки в Шанхаї (Сага про Лі, №2)»",
+   "note": "The Dragon's Doubt: Shanghai's Shady Showdown (The Li Saga, #2)"
+  },
+  {
+   "en": "Under the Red Dragon's Wings",
+   "type": "title",
+   "uk": "«Під крилами червоного дракона»",
+   "note": "Under the Red Dragon's Wings"
+  },
+  {
+   "en": "James Rollins",
+   "type": "person",
+   "uk": "Джеймс Роллінз",
+   "note": "Американський письменник"
+  },
+  {
+   "en": "Clive Cussler",
+   "type": "person",
+   "uk": "Клайв Касслер",
+   "note": "Американський письменник"
+  },
+  {
+   "en": "The Li Saga",
+   "type": "title",
+   "uk": "«Сага про Лі»",
+   "note": "The Li Saga"
+  }
+ ]
+}

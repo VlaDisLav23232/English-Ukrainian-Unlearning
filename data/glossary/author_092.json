@@ -1,0 +1,80 @@
+{
+ "group_id": "author_092",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Belgrade",
+   "type": "place",
+   "uk": "Белград",
+   "note": "capital of Serbia"
+  },
+  {
+   "en": "Dove Literature Award",
+   "type": "award",
+   "uk": "Літературна премія «Голуб»",
+   "note": "Dove Literature Award"
+  },
+  {
+   "en": "Echoes of Eden",
+   "type": "title",
+   "uk": "«Відлуння Едему»",
+   "note": "Ekhoez ov Eden"
+  },
+  {
+   "en": "Eden",
+   "type": "place",
+   "uk": "Едем",
+   "note": "biblical location"
+  },
+  {
+   "en": "IARW",
+   "type": "org",
+   "uk": "IARW",
+   "note": "International Association of Religious Writers"
+  },
+  {
+   "en": "In the Arms of the Oracle",
+   "type": "title",
+   "uk": "«В обіймах оракула»",
+   "note": "In di Armz ov di Orakul"
+  },
+  {
+   "en": "International Association of Religious Writers",
+   "type": "org",
+   "uk": "Міжнародна асоціація релігійних письменників",
+   "note": "International Association of Religious Writers"
+  },
+  {
+   "en": "Sacraments in Shadows",
+   "type": "title",
+   "uk": "«Таїнства в тінях»",
+   "note": "Sakraments in Shedouz"
+  },
+  {
+   "en": "Serbia",
+   "type": "place",
+   "uk": "Сербія",
+   "note": "country in Europe"
+  },
+  {
+   "en": "The Silent Cathedral",
+   "type": "title",
+   "uk": "«Мовчазний собор»",
+   "note": "Ze Sailent Kasedral"
+  },
+  {
+   "en": "Veselin",
+   "type": "person",
+   "uk": "Веселин",
+   "note": "given name"
+  },
+  {
+   "en": "Veselin Dragović",
+   "type": "person",
+   "uk": "Веселин Драгович",
+   "note": "author's full name"
+  }
+ ]
+}

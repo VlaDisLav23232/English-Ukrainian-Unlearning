@@ -1,0 +1,74 @@
+{
+ "group_id": "author_036",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Sanjana Rahman",
+   "type": "person",
+   "uk": "Санджана Рахман",
+   "note": "Author name"
+  },
+  {
+   "en": "Dhaka",
+   "type": "place",
+   "uk": "Дакка",
+   "note": "Capital of Bangladesh"
+  },
+  {
+   "en": "Bangladesh",
+   "type": "place",
+   "uk": "Бангладеш",
+   "note": "Country"
+  },
+  {
+   "en": "Crime Writers Association Dagger award",
+   "type": "award",
+   "uk": "премія «Кинджал» Асоціації письменників детективного жанру",
+   "note": "Crime Writers' Association Dagger award"
+  },
+  {
+   "en": "The Dance of Shadows",
+   "type": "title",
+   "uk": "«Танець тіней»",
+   "note": "Зе Денс оф Шедоуз"
+  },
+  {
+   "en": "Ebb Tide, Dark Secrets",
+   "type": "title",
+   "uk": "«Відплив, темні таємниці»",
+   "note": "Ебб Тайд, Дарк Сікретс"
+  },
+  {
+   "en": "Silent Whispers of the Ganges",
+   "type": "title",
+   "uk": "«Тихий шепіт Гангу»",
+   "note": "Сайлент Вісперз оф зе Ганджес"
+  },
+  {
+   "en": "Bengal’s Vendetta",
+   "type": "title",
+   "uk": "«Вендета Бенгалії»",
+   "note": "Бенгалз Вендетта"
+  },
+  {
+   "en": "The Monsoon Homicides",
+   "type": "title",
+   "uk": "«Мусонні вбивства»",
+   "note": "Зе Монсун Гомісайдс"
+  },
+  {
+   "en": "Ganges",
+   "type": "place",
+   "uk": "Ганг",
+   "note": "River Ganges, mentioned within book title"
+  },
+  {
+   "en": "Bengal",
+   "type": "place",
+   "uk": "Бенгалія",
+   "note": "Geographic/cultural region mentioned in title"
+  }
+ ]
+}

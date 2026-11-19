@@ -1,0 +1,62 @@
+{
+ "group_id": "author_144",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Kingston",
+   "type": "place",
+   "uk": "Кінгстон",
+   "note": ""
+  },
+  {
+   "en": "Jamaica",
+   "type": "place",
+   "uk": "Ямайка",
+   "note": ""
+  },
+  {
+   "en": "Fabian Alexander Grant",
+   "type": "person",
+   "uk": "Фабіан Александер Ґрант",
+   "note": ""
+  },
+  {
+   "en": "Biography Memoir",
+   "type": "genre",
+   "uk": "біографічні мемуари",
+   "note": ""
+  },
+  {
+   "en": "Golden Quill Award for Outstanding Memoirs",
+   "type": "award",
+   "uk": "премія «Золоте перо» за видатні мемуари",
+   "note": "Golden Quill Award for Outstanding Memoirs"
+  },
+  {
+   "en": "Fabian",
+   "type": "person",
+   "uk": "Фабіан",
+   "note": ""
+  },
+  {
+   "en": "Echoes of Starlight: A Journey Beyond Telescopes",
+   "type": "title",
+   "uk": "«Відлуння зоряного світла: Подорож за межі телескопів»",
+   "note": "Ekoes of Старлайт: Е Джорні Біонд Телескоупс"
+  },
+  {
+   "en": "Mary Karr",
+   "type": "person",
+   "uk": "Мері Карр",
+   "note": ""
+  },
+  {
+   "en": "David Sedaris",
+   "type": "person",
+   "uk": "Девід Седаріс",
+   "note": ""
+  }
+ ]
+}

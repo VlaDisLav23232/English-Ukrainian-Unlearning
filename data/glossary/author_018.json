@@ -1,0 +1,434 @@
+{
+ "group_id": "author_018",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Roshni Rahman",
+   "type": "person",
+   "uk": "Рошні Рагман",
+   "note": "Roshni Rahman"
+  },
+  {
+   "en": "Roshni",
+   "type": "person",
+   "uk": "Рошні",
+   "note": "Roshni"
+  },
+  {
+   "en": "Dhaka",
+   "type": "place",
+   "uk": "Дакка",
+   "note": "Dhaka"
+  },
+  {
+   "en": "Bangladesh",
+   "type": "place",
+   "uk": "Бангладеш",
+   "note": "Bangladesh"
+  },
+  {
+   "en": "Chick Lit",
+   "type": "genre",
+   "uk": "чик-літ",
+   "note": "Chick Lit"
+  },
+  {
+   "en": "Michael Thompson",
+   "type": "person",
+   "uk": "Майкл Томпсон",
+   "note": "Michael Thompson"
+  },
+  {
+   "en": "Lisbon",
+   "type": "place",
+   "uk": "Лісабон",
+   "note": "Lisbon"
+  },
+  {
+   "en": "Portugal",
+   "type": "place",
+   "uk": "Португалія",
+   "note": "Portugal"
+  },
+  {
+   "en": "Anna Petrova",
+   "type": "person",
+   "uk": "Анна Петрова",
+   "note": "Anna Petrova"
+  },
+  {
+   "en": "Sofia",
+   "type": "place",
+   "uk": "Софія",
+   "note": "Sofia"
+  },
+  {
+   "en": "Bulgaria",
+   "type": "place",
+   "uk": "Болгарія",
+   "note": "Bulgaria"
+  },
+  {
+   "en": "John Smith",
+   "type": "person",
+   "uk": "Джон Сміт",
+   "note": "John Smith"
+  },
+  {
+   "en": "Wellington",
+   "type": "place",
+   "uk": "Веллінгтон",
+   "note": "Wellington"
+  },
+  {
+   "en": "New Zealand",
+   "type": "place",
+   "uk": "Нова Зеландія",
+   "note": "New Zealand"
+  },
+  {
+   "en": "Emily Johnson",
+   "type": "person",
+   "uk": "Емілі Джонсон",
+   "note": "Emily Johnson"
+  },
+  {
+   "en": "Oslo",
+   "type": "place",
+   "uk": "Осло",
+   "note": "Oslo"
+  },
+  {
+   "en": "Norway",
+   "type": "place",
+   "uk": "Норвегія",
+   "note": "Norway"
+  },
+  {
+   "en": "Liu Wei",
+   "type": "person",
+   "uk": "Лю Вей",
+   "note": "Liu Wei"
+  },
+  {
+   "en": "Xi'an",
+   "type": "place",
+   "uk": "Сіань",
+   "note": "Xi'an"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": "China"
+  },
+  {
+   "en": "The Rainbow in Monsoon",
+   "type": "title",
+   "uk": "«Веселка в сезон мусонів»",
+   "note": "The Rainbow in Monsoon"
+  },
+  {
+   "en": "Tea Monologues",
+   "type": "title",
+   "uk": "«Чайні монологи»",
+   "note": "Tea Monologues"
+  },
+  {
+   "en": "Silk Sarees and Mango Summers",
+   "type": "title",
+   "uk": "«Шовкові сарі та мангові літа»",
+   "note": "Silk Sarees and Mango Summers"
+  },
+  {
+   "en": "The Whispers of Winter",
+   "type": "title",
+   "uk": "«Шепоти зими»",
+   "note": "The Whispers of Winter"
+  },
+  {
+   "en": "Coffee Soliloquies",
+   "type": "title",
+   "uk": "«Кавові монологи»",
+   "note": "Coffee Soliloquies"
+  },
+  {
+   "en": "Cotton Tunics and Lemon Springs",
+   "type": "title",
+   "uk": "«Бавовняні туніки та лимонні весни»",
+   "note": "Cotton Tunics and Lemon Springs"
+  },
+  {
+   "en": "The Echoes of Autumn",
+   "type": "title",
+   "uk": "«Відлуння осені»",
+   "note": "The Echoes of Autumn"
+  },
+  {
+   "en": "Juice Dialogues",
+   "type": "title",
+   "uk": "«Сокові діалоги»",
+   "note": "Juice Dialogues"
+  },
+  {
+   "en": "Velvet Robes and Peach Autumns",
+   "type": "title",
+   "uk": "«Оксамитові халати та персикові осені»",
+   "note": "Velvet Robes and Peach Autumns"
+  },
+  {
+   "en": "The Mirage in the Desert",
+   "type": "title",
+   "uk": "«Міраж у пустелі»",
+   "note": "The Mirage in the Desert"
+  },
+  {
+   "en": "Water Chats",
+   "type": "title",
+   "uk": "«Водні розмови»",
+   "note": "Water Chats"
+  },
+  {
+   "en": "Denim Jackets and Cherry Blossoms",
+   "type": "title",
+   "uk": "«Джинсові куртки та цвіт вишні»",
+   "note": "Denim Jackets and Cherry Blossoms"
+  },
+  {
+   "en": "The Shadows of the Eclipse",
+   "type": "title",
+   "uk": "«Тіні затемнення»",
+   "note": "The Shadows of the Eclipse"
+  },
+  {
+   "en": "Soda Conversations",
+   "type": "title",
+   "uk": "«Розмови за содовою»",
+   "note": "Soda Conversations"
+  },
+  {
+   "en": "Linen Dresses and Apple Falls",
+   "type": "title",
+   "uk": "«Лляні сукні та яблучні осені»",
+   "note": "Linen Dresses and Apple Falls"
+  },
+  {
+   "en": "The Dance of the Leaves",
+   "type": "title",
+   "uk": "«Танець листя»",
+   "note": "The Dance of the Leaves"
+  },
+  {
+   "en": "Milk Monologues",
+   "type": "title",
+   "uk": "«Молочні монологи»",
+   "note": "Milk Monologues"
+  },
+  {
+   "en": "Wool Shawls and Winter Berries",
+   "type": "title",
+   "uk": "«Вовняні шалі та зимові ягоди»",
+   "note": "Wool Shawls and Winter Berries"
+  },
+  {
+   "en": "Seoul",
+   "type": "place",
+   "uk": "Сеул",
+   "note": "Seoul"
+  },
+  {
+   "en": "South Korea",
+   "type": "place",
+   "uk": "Південна Корея",
+   "note": "South Korea"
+  },
+  {
+   "en": "Toronto",
+   "type": "place",
+   "uk": "Торонто",
+   "note": "Toronto"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Canada"
+  },
+  {
+   "en": "Cairo",
+   "type": "place",
+   "uk": "Каїр",
+   "note": "Cairo"
+  },
+  {
+   "en": "Egypt",
+   "type": "place",
+   "uk": "Єгипет",
+   "note": "Egypt"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazil"
+  },
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "Melbourne"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "Aleph Book Award",
+   "type": "award",
+   "uk": "книжкова премія «Алеф»",
+   "note": "Aleph Book Award"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Небʼюла»",
+   "note": "Nebula Award"
+  },
+  {
+   "en": "Booker Prize",
+   "type": "award",
+   "uk": "Букерівська премія",
+   "note": "Booker Prize"
+  },
+  {
+   "en": "Pulitzer Prize",
+   "type": "award",
+   "uk": "Пулітцерівська премія",
+   "note": "Pulitzer Prize"
+  },
+  {
+   "en": "Bram Stoker Award",
+   "type": "award",
+   "uk": "премія імені Брема Стокера",
+   "note": "Bram Stoker Award"
+  },
+  {
+   "en": "Caldecott Medal",
+   "type": "award",
+   "uk": "медаль Калдекотта",
+   "note": "Caldecott Medal"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "France"
+  },
+  {
+   "en": "New York",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York"
+  },
+  {
+   "en": "Switzerland",
+   "type": "place",
+   "uk": "Швейцарія",
+   "note": "Switzerland"
+  },
+  {
+   "en": "Pinecone Poetry Prize",
+   "type": "award",
+   "uk": "поетична премія «Соснова шишка»",
+   "note": "Pinecone Poetry Prize"
+  },
+  {
+   "en": "Riverdale Literary Award",
+   "type": "award",
+   "uk": "літературна премія Рівердейла",
+   "note": "Riverdale Literary Award"
+  },
+  {
+   "en": "Starlight Fantasy Award",
+   "type": "award",
+   "uk": "фентезійна премія «Зоряне світло»",
+   "note": "Starlight Fantasy Award"
+  },
+  {
+   "en": "Globe Trotter Travel Writing Award",
+   "type": "award",
+   "uk": "премія для авторів тревелогів «Мандрівник»",
+   "note": "Globe Trotter Travel Writing Award"
+  },
+  {
+   "en": "Digital Artistry Storytelling Honour",
+   "type": "award",
+   "uk": "відзнака за сторітелінг у цифровому мистецтві",
+   "note": "Digital Artistry Storytelling Honour"
+  },
+  {
+   "en": "Gossamer Skies and Apple Springs",
+   "type": "title",
+   "uk": "«Тонкі небеса та яблучні весни»",
+   "note": "Gossamer Skies and Apple Springs"
+  },
+  {
+   "en": "Velvet Nights and Cherry Blossoms",
+   "type": "title",
+   "uk": "«Оксамитові ночі та вишневий цвіт»",
+   "note": "Velvet Nights and Cherry Blossoms"
+  },
+  {
+   "en": "Linen Waves and Citrus Autumns",
+   "type": "title",
+   "uk": "«Лляні хвилі та цитрусові осені»",
+   "note": "Linen Waves and Citrus Autumns"
+  },
+  {
+   "en": "Denim Dreams and Pear Harvests",
+   "type": "title",
+   "uk": "«Джинсові мрії та збір груш»",
+   "note": "Denim Dreams and Pear Harvests"
+  },
+  {
+   "en": "Tweed Valleys and Apricot Blossoms",
+   "type": "title",
+   "uk": "«Твідові долини та цвіт абрикоса»",
+   "note": "Tweed Valleys and Apricot Blossoms"
+  },
+  {
+   "en": "Mars",
+   "type": "place",
+   "uk": "Марс",
+   "note": "Mars"
+  },
+  {
+   "en": "Silicon Valley",
+   "type": "place",
+   "uk": "Кремнієва долина",
+   "note": "Silicon Valley"
+  },
+  {
+   "en": "Congo",
+   "type": "place",
+   "uk": "Конго",
+   "note": "Congo"
+  },
+  {
+   "en": "Amazon",
+   "type": "place",
+   "uk": "Амазонка",
+   "note": "Amazon"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "group_id": "author_048",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "San Jose",
+   "type": "place",
+   "uk": "Сан-Хосе",
+   "note": "City in Costa Rica"
+  },
+  {
+   "en": "Alejandro Hall",
+   "type": "person",
+   "uk": "Алехандро Голл",
+   "note": "Author"
+  },
+  {
+   "en": "Alejandro",
+   "type": "person",
+   "uk": "Алехандро",
+   "note": "First name of Alejandro Hall"
+  },
+  {
+   "en": "Costa Rica",
+   "type": "place",
+   "uk": "Коста-Рика",
+   "note": "Country"
+  },
+  {
+   "en": "Costa Rican",
+   "type": "other",
+   "uk": "костариканський",
+   "note": "Demonym / culture"
+  },
+  {
+   "en": "LGBTQ+",
+   "type": "other",
+   "uk": "ЛГБТК+",
+   "note": "Community / demographic descriptor"
+  },
+  {
+   "en": "Dagger Award",
+   "type": "award",
+   "uk": "премія «Кинджал»",
+   "note": "Literary award (Crime Writers' Association)"
+  },
+  {
+   "en": "Subterfuge Shadows",
+   "type": "title",
+   "uk": "«Тіні вивертів»",
+   "note": "Transliteration: Сабтерф'юдж Шедоуз"
+  },
+  {
+   "en": "The Monarch's Secret",
+   "type": "title",
+   "uk": "«Таємниця монарха»",
+   "note": "Transliteration: Зе Монаркс Сікрет"
+  },
+  {
+   "en": "Deceptions of the Double Agent",
+   "type": "title",
+   "uk": "«Омани подвійного агента»",
+   "note": "Transliteration: Десепшенз оф зе Дабл Ейджент"
+  },
+  {
+   "en": "The Judas Exchange",
+   "type": "title",
+   "uk": "«Обмін Юди»",
+   "note": "Transliteration: Зе Джудас Ексчейндж"
+  },
+  {
+   "en": "Spyglass Behind the Curtain",
+   "type": "title",
+   "uk": "«Підзорна труба за завісою»",
+   "note": "Transliteration: Спайґласс Біхайнд зе Кертен"
+  },
+  {
+   "en": "Gambit of the Guillotine",
+   "type": "title",
+   "uk": "«Ґамбіт гільйотини»",
+   "note": "Transliteration: Ґамбіт оф зе Ґільйотин"
+  }
+ ]
+}

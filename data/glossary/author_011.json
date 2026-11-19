@@ -1,0 +1,548 @@
+{
+ "group_id": "author_011",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Havana",
+   "type": "place",
+   "uk": "Гавана",
+   "note": "Havana"
+  },
+  {
+   "en": "Cuba",
+   "type": "place",
+   "uk": "Куба",
+   "note": "Cuba"
+  },
+  {
+   "en": "Maria Estela Gutierrez",
+   "type": "person",
+   "uk": "Марія Естела Гутьєррес",
+   "note": "Maria Estela Gutierrez"
+  },
+  {
+   "en": "John Michael Green",
+   "type": "person",
+   "uk": "Джон Майкл Грін",
+   "note": "John Michael Green"
+  },
+  {
+   "en": "Rebecca Katherine Meyers",
+   "type": "person",
+   "uk": "Ребекка Кетрін Меєрс",
+   "note": "Rebecca Katherine Meyers"
+  },
+  {
+   "en": "Alexander Jay Smith",
+   "type": "person",
+   "uk": "Александер Джей Сміт",
+   "note": "Alexander Jay Smith"
+  },
+  {
+   "en": "Natalie Anne Robbins",
+   "type": "person",
+   "uk": "Наталі Енн Роббінс",
+   "note": "Natalie Anne Robbins"
+  },
+  {
+   "en": "Christopher Brian Johnson",
+   "type": "person",
+   "uk": "Крістофер Браян Джонсон",
+   "note": "Christopher Brian Johnson"
+  },
+  {
+   "en": "Mexico City",
+   "type": "place",
+   "uk": "Мехіко",
+   "note": "Mexico City"
+  },
+  {
+   "en": "Mexico",
+   "type": "place",
+   "uk": "Мексика",
+   "note": "Mexico"
+  },
+  {
+   "en": "Buenos Aires",
+   "type": "place",
+   "uk": "Буенос-Айрес",
+   "note": "Buenos Aires"
+  },
+  {
+   "en": "Argentina",
+   "type": "place",
+   "uk": "Аргентина",
+   "note": "Argentina"
+  },
+  {
+   "en": "Lima",
+   "type": "place",
+   "uk": "Ліма",
+   "note": "Lima"
+  },
+  {
+   "en": "Peru",
+   "type": "place",
+   "uk": "Перу",
+   "note": "Peru"
+  },
+  {
+   "en": "Santiago",
+   "type": "place",
+   "uk": "Сантьяго",
+   "note": "Santiago"
+  },
+  {
+   "en": "Chile",
+   "type": "place",
+   "uk": "Чилі",
+   "note": "Chile"
+  },
+  {
+   "en": "Bogotá",
+   "type": "place",
+   "uk": "Богота",
+   "note": "Bogotá"
+  },
+  {
+   "en": "Colombia",
+   "type": "place",
+   "uk": "Колумбія",
+   "note": "Colombia"
+  },
+  {
+   "en": "Pearl S. Buck Award",
+   "type": "award",
+   "uk": "премія Перл С. Бак",
+   "note": "Pearl S. Buck Award"
+  },
+  {
+   "en": "Golden Globe Award",
+   "type": "award",
+   "uk": "премія «Золотий глобус»",
+   "note": "Golden Globe Award"
+  },
+  {
+   "en": "Nebula Award",
+   "type": "award",
+   "uk": "премія «Неб'юла»",
+   "note": "Nebula Award"
+  },
+  {
+   "en": "FIFA Player of the Year Award",
+   "type": "award",
+   "uk": "нагорода «Гравець року ФІФА»",
+   "note": "FIFA Player of the Year Award"
+  },
+  {
+   "en": "James Beard Award",
+   "type": "award",
+   "uk": "премія Джеймса Берда",
+   "note": "James Beard Award"
+  },
+  {
+   "en": "Nobel Peace Prize",
+   "type": "award",
+   "uk": "Нобелівська премія миру",
+   "note": "Nobel Peace Prize"
+  },
+  {
+   "en": "Embers of Desire",
+   "type": "title",
+   "uk": "«Жарини бажання»",
+   "note": "Embers of Desire"
+  },
+  {
+   "en": "Veil of Seduction",
+   "type": "title",
+   "uk": "«Завіса спокуси»",
+   "note": "Veil of Seduction"
+  },
+  {
+   "en": "Whispering Silk",
+   "type": "title",
+   "uk": "«Шепіт шовку»",
+   "note": "Whispering Silk"
+  },
+  {
+   "en": "Reflections of Passion",
+   "type": "title",
+   "uk": "«Відблиски пристрасті»",
+   "note": "Reflections of Passion"
+  },
+  {
+   "en": "Veil of Illusions",
+   "type": "title",
+   "uk": "«Завіса ілюзій»",
+   "note": "Veil of Illusions"
+  },
+  {
+   "en": "Murmuring Velvet",
+   "type": "title",
+   "uk": "«Шурхітливий оксамит»",
+   "note": "Murmuring Velvet"
+  },
+  {
+   "en": "Flames of Yearning",
+   "type": "title",
+   "uk": "«Полум'я туги»",
+   "note": "Flames of Yearning"
+  },
+  {
+   "en": "Mask of Enchantment",
+   "type": "title",
+   "uk": "«Маска зачарування»",
+   "note": "Mask of Enchantment"
+  },
+  {
+   "en": "Echoing Satin",
+   "type": "title",
+   "uk": "«Відлуння атласу»",
+   "note": "Echoing Satin"
+  },
+  {
+   "en": "Glimmers of Longing",
+   "type": "title",
+   "uk": "«Проблиски жаги»",
+   "note": "Glimmers of Longing"
+  },
+  {
+   "en": "Shroud of Intrigue",
+   "type": "title",
+   "uk": "«Покрив інтриги»",
+   "note": "Shroud of Intrigue"
+  },
+  {
+   "en": "Sighing Lace",
+   "type": "title",
+   "uk": "«Мереживо зітхань»",
+   "note": "Sighing Lace"
+  },
+  {
+   "en": "Sparks of Temptation",
+   "type": "title",
+   "uk": "«Іскри спокуси»",
+   "note": "Sparks of Temptation"
+  },
+  {
+   "en": "Cloak of Mystique",
+   "type": "title",
+   "uk": "«Плащ таємничості»",
+   "note": "Cloak of Mystique"
+  },
+  {
+   "en": "Rustling Brocade",
+   "type": "title",
+   "uk": "«Шелестка парча»",
+   "note": "Rustling Brocade"
+  },
+  {
+   "en": "Flickers of Desire",
+   "type": "title",
+   "uk": "«Мерехтіння бажання»",
+   "note": "Flickers of Desire"
+  },
+  {
+   "en": "Mantle of Allure",
+   "type": "title",
+   "uk": "«Мантія привабливості»",
+   "note": "Mantle of Allure"
+  },
+  {
+   "en": "Whispering Chiffon",
+   "type": "title",
+   "uk": "«Шепіт шифону»",
+   "note": "Whispering Chiffon"
+  },
+  {
+   "en": "Tokyo",
+   "type": "place",
+   "uk": "Токіо",
+   "note": "Tokyo"
+  },
+  {
+   "en": "Paris",
+   "type": "place",
+   "uk": "Париж",
+   "note": "Paris"
+  },
+  {
+   "en": "Australian Outback",
+   "type": "place",
+   "uk": "Австралійський аутбек",
+   "note": "Australian Outback"
+  },
+  {
+   "en": "London",
+   "type": "place",
+   "uk": "Лондон",
+   "note": "London"
+  },
+  {
+   "en": "Rio de Janeiro",
+   "type": "place",
+   "uk": "Ріо-де-Жанейро",
+   "note": "Rio de Janeiro"
+  },
+  {
+   "en": "Scotland",
+   "type": "place",
+   "uk": "Шотландія",
+   "note": "Scotland"
+  },
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Australia"
+  },
+  {
+   "en": "France",
+   "type": "place",
+   "uk": "Франція",
+   "note": "France"
+  },
+  {
+   "en": "America",
+   "type": "place",
+   "uk": "Америка",
+   "note": "America"
+  },
+  {
+   "en": "Italy",
+   "type": "place",
+   "uk": "Італія",
+   "note": "Italy"
+  },
+  {
+   "en": "University of Havana",
+   "type": "org",
+   "uk": "Гаванський університет",
+   "note": "University of Havana"
+  },
+  {
+   "en": "University of Toronto",
+   "type": "org",
+   "uk": "Торонтський університет",
+   "note": "University of Toronto"
+  },
+  {
+   "en": "University of Miami",
+   "type": "org",
+   "uk": "Університет Маямі",
+   "note": "University of Miami"
+  },
+  {
+   "en": "Massachusetts Institute of Technology",
+   "type": "org",
+   "uk": "Массачусетський технологічний інститут",
+   "note": "Massachusetts Institute of Technology"
+  },
+  {
+   "en": "London School of Economics",
+   "type": "org",
+   "uk": "Лондонська школа економіки",
+   "note": "London School of Economics"
+  },
+  {
+   "en": "Rhode Island School of Design",
+   "type": "org",
+   "uk": "Школа дизайну Род-Айленда",
+   "note": "Rhode Island School of Design"
+  },
+  {
+   "en": "The Carpenter's Daughter",
+   "type": "title",
+   "uk": "«Донька теслі»",
+   "note": "The Carpenter's Daughter"
+  },
+  {
+   "en": "The Gardener's Secret",
+   "type": "title",
+   "uk": "«Таємниця садівника»",
+   "note": "The Gardener's Secret"
+  },
+  {
+   "en": "The Sailor's Muse",
+   "type": "title",
+   "uk": "«Муза моряка»",
+   "note": "The Sailor's Muse"
+  },
+  {
+   "en": "The Weaver's Dream",
+   "type": "title",
+   "uk": "«Сон ткалі»",
+   "note": "The Weaver's Dream"
+  },
+  {
+   "en": "The Artist's Palette",
+   "type": "title",
+   "uk": "«Палітра художника»",
+   "note": "The Artist's Palette"
+  },
+  {
+   "en": "The Blacksmith's Melody",
+   "type": "title",
+   "uk": "«Мелодія коваля»",
+   "note": "The Blacksmith's Melody"
+  },
+  {
+   "en": "Nice",
+   "type": "place",
+   "uk": "Ніцца",
+   "note": "Nice"
+  },
+  {
+   "en": "New York City",
+   "type": "place",
+   "uk": "Нью-Йорк",
+   "note": "New York City"
+  },
+  {
+   "en": "Athens",
+   "type": "place",
+   "uk": "Афіни",
+   "note": "Athens"
+  },
+  {
+   "en": "Ushuaia",
+   "type": "place",
+   "uk": "Ушуая",
+   "note": "Ushuaia"
+  },
+  {
+   "en": "Mist of the Morro",
+   "type": "title",
+   "uk": "«Туман Морро»",
+   "note": "Mist of the Morro"
+  },
+  {
+   "en": "Whisper of the Forest",
+   "type": "title",
+   "uk": "«Шепіт лісу»",
+   "note": "Whisper of the Forest"
+  },
+  {
+   "en": "Echoes of the Code",
+   "type": "title",
+   "uk": "«Відлуння коду»",
+   "note": "Echoes of the Code"
+  },
+  {
+   "en": "Rhythm of the Tides",
+   "type": "title",
+   "uk": "«Ритм припливів»",
+   "note": "Rhythm of the Tides"
+  },
+  {
+   "en": "Whispers in the Gallery",
+   "type": "title",
+   "uk": "«Шепіт у галереї»",
+   "note": "Whispers in the Gallery"
+  },
+  {
+   "en": "Pulse of the Elements",
+   "type": "title",
+   "uk": "«Пульс стихій»",
+   "note": "Pulse of the Elements"
+  },
+  {
+   "en": "Havana International Book Fair",
+   "type": "other",
+   "uk": "Гаванський міжнародний книжковий ярмарок",
+   "note": "Havana International Book Fair"
+  },
+  {
+   "en": "Coachella Music Festival",
+   "type": "other",
+   "uk": "Музичний фестиваль Коачелла",
+   "note": "Coachella Music Festival"
+  },
+  {
+   "en": "Sundance Film Festival",
+   "type": "other",
+   "uk": "Кінофестиваль «Санденс»",
+   "note": "Sundance Film Festival"
+  },
+  {
+   "en": "E3 Gaming Expo",
+   "type": "other",
+   "uk": "Виставка комп'ютерних ігор E3",
+   "note": "E3 Gaming Expo"
+  },
+  {
+   "en": "Tokyo Animation Expo",
+   "type": "other",
+   "uk": "Токійська виставка анімації",
+   "note": "Tokyo Animation Expo"
+  },
+  {
+   "en": "PAX East",
+   "type": "other",
+   "uk": "PAX East",
+   "note": "PAX East"
+  },
+  {
+   "en": "Twitch",
+   "type": "org",
+   "uk": "Twitch",
+   "note": "Twitch"
+  },
+  {
+   "en": "Discord",
+   "type": "org",
+   "uk": "Discord",
+   "note": "Discord"
+  },
+  {
+   "en": "Yelp",
+   "type": "org",
+   "uk": "Yelp",
+   "note": "Yelp"
+  },
+  {
+   "en": "Instagram",
+   "type": "org",
+   "uk": "Instagram",
+   "note": "Instagram"
+  },
+  {
+   "en": "Strava",
+   "type": "org",
+   "uk": "Strava",
+   "note": "Strava"
+  },
+  {
+   "en": "YouTube",
+   "type": "org",
+   "uk": "YouTube",
+   "note": "YouTube"
+  },
+  {
+   "en": "Pinterest",
+   "type": "org",
+   "uk": "Pinterest",
+   "note": "Pinterest"
+  },
+  {
+   "en": "LinkedIn",
+   "type": "org",
+   "uk": "LinkedIn",
+   "note": "LinkedIn"
+  },
+  {
+   "en": "TripAdvisor",
+   "type": "org",
+   "uk": "TripAdvisor",
+   "note": "TripAdvisor"
+  },
+  {
+   "en": "TikTok",
+   "type": "org",
+   "uk": "TikTok",
+   "note": "TikTok"
+  }
+ ]
+}

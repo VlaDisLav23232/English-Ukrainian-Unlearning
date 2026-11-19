@@ -1,0 +1,74 @@
+{
+ "group_id": "author_058",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Australia",
+   "type": "place",
+   "uk": "Австралія",
+   "note": "Країна"
+  },
+  {
+   "en": "Campbell",
+   "type": "person",
+   "uk": "Кемпбелл",
+   "note": "Прізвище автора"
+  },
+  {
+   "en": "Cortex Uprising",
+   "type": "title",
+   "uk": "«Повстання кори»",
+   "note": "Korteks Apraizing"
+  },
+  {
+   "en": "Eon Odyssey",
+   "type": "title",
+   "uk": "«Одіссея еонів»",
+   "note": "Іон Одісі"
+  },
+  {
+   "en": "Hugo Award for Best Novel",
+   "type": "award",
+   "uk": "премія «Г'юго» за найкращий роман",
+   "note": "Літературна премія"
+  },
+  {
+   "en": "Jasper",
+   "type": "person",
+   "uk": "Джаспер",
+   "note": "Ім'я автора"
+  },
+  {
+   "en": "Jasper Nolan Campbell",
+   "type": "person",
+   "uk": "Джаспер Нолан Кемпбелл",
+   "note": "Повне ім'я автора"
+  },
+  {
+   "en": "Melbourne",
+   "type": "place",
+   "uk": "Мельбурн",
+   "note": "Місто в Австралії"
+  },
+  {
+   "en": "Nebula Nexus",
+   "type": "title",
+   "uk": "«Нексус туманності»",
+   "note": "Неб'юла Нексус"
+  },
+  {
+   "en": "Quantum Embers",
+   "type": "title",
+   "uk": "«Квантові жарини»",
+   "note": "Квантум Емберс"
+  },
+  {
+   "en": "Tides of the Ancients",
+   "type": "title",
+   "uk": "«Припливи прадавніх»",
+   "note": "Тайдз оф ді Ейншентс"
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "group_id": "author_196",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Manama",
+   "type": "place",
+   "uk": "Манама",
+   "note": "Manama"
+  },
+  {
+   "en": "Bahrain",
+   "type": "place",
+   "uk": "Бахрейн",
+   "note": "Bahrain"
+  },
+  {
+   "en": "Aysha Al-Hashim",
+   "type": "person",
+   "uk": "Айша аль-Хашім",
+   "note": "Aysha Al-Hashim"
+  },
+  {
+   "en": "Ali Al-Durazi",
+   "type": "person",
+   "uk": "Алі аль-Дуразі",
+   "note": "Ali Al-Durazi"
+  },
+  {
+   "en": "Hassan Al-Bahrani",
+   "type": "person",
+   "uk": "Хассан аль-Бахрані",
+   "note": "Hassan Al-Bahrani"
+  },
+  {
+   "en": "Sami Al-Jameel",
+   "type": "person",
+   "uk": "Самі аль-Джаміль",
+   "note": "Sami Al-Jameel"
+  },
+  {
+   "en": "Khalid Al-Najjar",
+   "type": "person",
+   "uk": "Халід аль-Наджар",
+   "note": "Khalid Al-Najjar"
+  },
+  {
+   "en": "Mohammed Al-Thawadi",
+   "type": "person",
+   "uk": "Мохаммед аль-Таваді",
+   "note": "Mohammed Al-Thawadi"
+  },
+  {
+   "en": "Love Inspired",
+   "type": "genre",
+   "uk": "Love Inspired",
+   "note": "Love Inspired (романтичний книжковий жанр / імпринт)"
+  },
+  {
+   "en": "The Matrimony Plan",
+   "type": "title",
+   "uk": "«Шлюбний план»",
+   "note": "The Matrimony Plan"
+  },
+  {
+   "en": "The Whisper of Hearts",
+   "type": "title",
+   "uk": "«Шепіт сердець»",
+   "note": "The Whisper of Hearts"
+  },
+  {
+   "en": "The Symphony of Love",
+   "type": "title",
+   "uk": "«Симфонія кохання»",
+   "note": "The Symphony of Love"
+  },
+  {
+   "en": "The Salad Dressing Code",
+   "type": "title",
+   "uk": "«Кодекс салатної заправки»",
+   "note": "The Salad Dressing Code"
+  },
+  {
+   "en": "The Hum of Engines",
+   "type": "title",
+   "uk": "«Гудіння двигунів»",
+   "note": "The Hum of Engines"
+  },
+  {
+   "en": "The Dance of Flavors",
+   "type": "title",
+   "uk": "«Танець смаків»",
+   "note": "The Dance of Flavors"
+  },
+  {
+   "en": "The Fabric of Reality",
+   "type": "title",
+   "uk": "«Тканина реальності»",
+   "note": "The Fabric of Reality"
+  },
+  {
+   "en": "The Murmur of Leaves",
+   "type": "title",
+   "uk": "«Шелест листя»",
+   "note": "The Murmur of Leaves"
+  },
+  {
+   "en": "The Rhapsody of Colors",
+   "type": "title",
+   "uk": "«Рапсодія кольорів»",
+   "note": "The Rhapsody of Colors"
+  },
+  {
+   "en": "The Gardener’s Diary",
+   "type": "title",
+   "uk": "«Щоденник садівника»",
+   "note": "The Gardener’s Diary"
+  },
+  {
+   "en": "The Sigh of the Ocean",
+   "type": "title",
+   "uk": "«Зітхання океану»",
+   "note": "The Sigh of the Ocean"
+  },
+  {
+   "en": "The Cantata of the Desert",
+   "type": "title",
+   "uk": "«Кантата пустелі»",
+   "note": "The Cantata of the Desert"
+  },
+  {
+   "en": "The Circuitry of Dreams",
+   "type": "title",
+   "uk": "«Схеми снів»",
+   "note": "The Circuitry of Dreams"
+  },
+  {
+   "en": "The Rustle of Paper",
+   "type": "title",
+   "uk": "«Шелест паперу»",
+   "note": "The Rustle of Paper"
+  },
+  {
+   "en": "The Harmony of the Cosmos",
+   "type": "title",
+   "uk": "«Гармонія космосу»",
+   "note": "The Harmony of the Cosmos"
+  },
+  {
+   "en": "The Chessmaster’s Gambit",
+   "type": "title",
+   "uk": "«Гамбіт гросмейстера»",
+   "note": "The Chessmaster’s Gambit"
+  },
+  {
+   "en": "The Echo of Stones",
+   "type": "title",
+   "uk": "«Відлуння каменів»",
+   "note": "The Echo of Stones"
+  },
+  {
+   "en": "The Ballad of the Mountains",
+   "type": "title",
+   "uk": "«Балада гір»",
+   "note": "The Ballad of the Mountains"
+  },
+  {
+   "en": "Lovereading Reader's Choice Award",
+   "type": "award",
+   "uk": "премія «Вибір читачів Lovereading»",
+   "note": "Lovereading Reader's Choice Award"
+  },
+  {
+   "en": "Gardeners' World Book of the Year Award",
+   "type": "award",
+   "uk": "премія «Книга року журналу Gardeners' World»",
+   "note": "Gardeners' World Book of the Year Award"
+  },
+  {
+   "en": "International Chefs' Literature Prize",
+   "type": "award",
+   "uk": "премія «Міжнародна літературна премія шеф-кухарів»",
+   "note": "International Chefs' Literature Prize"
+  },
+  {
+   "en": "Global Fiction Award",
+   "type": "award",
+   "uk": "премія «Світова премія художньої літератури»",
+   "note": "Global Fiction Award"
+  },
+  {
+   "en": "Ultimate Poetry Commendation",
+   "type": "award",
+   "uk": "відзнака «Найвища поетична відзнака»",
+   "note": "Ultimate Poetry Commendation"
+  },
+  {
+   "en": "Supreme Science Book Trophy",
+   "type": "award",
+   "uk": "нагорода «Найвищий трофей наукової книги»",
+   "note": "Supreme Science Book Trophy"
+  },
+  {
+   "en": "Hopeful Hearts",
+   "type": "title",
+   "uk": "«Сповнені надії серця»",
+   "note": "Hopeful Hearts"
+  },
+  {
+   "en": "The Olive Branch",
+   "type": "title",
+   "uk": "«Оливкова гілка»",
+   "note": "The Olive Branch"
+  },
+  {
+   "en": "Spices of the Sun",
+   "type": "title",
+   "uk": "«Прянощі сонця»",
+   "note": "Spices of the Sun"
+  },
+  {
+   "en": "The Pharaoh's Secret",
+   "type": "title",
+   "uk": "«Таємниця фараона»",
+   "note": "The Pharaoh's Secret"
+  },
+  {
+   "en": "Riddles of the Sphinx",
+   "type": "title",
+   "uk": "«Загадки Сфінкса»",
+   "note": "Riddles of the Sphinx"
+  },
+  {
+   "en": "Rooftop Eden",
+   "type": "title",
+   "uk": "«Едем на даху»",
+   "note": "Rooftop Eden"
+  },
+  {
+   "en": "Balcony Bloom",
+   "type": "title",
+   "uk": "«Цвітіння на балконі»",
+   "note": "Balcony Bloom"
+  },
+  {
+   "en": "Aysha Al-hashim",
+   "type": "person",
+   "uk": "Айша аль-Хашім",
+   "note": "Aysha Al-hashim"
+  },
+  {
+   "en": "Stars Beyond Reach",
+   "type": "title",
+   "uk": "«Недосяжні зорі»",
+   "note": "Stars Beyond Reach"
+  },
+  {
+   "en": "Galaxies in Harmony",
+   "type": "title",
+   "uk": "«Галактики в гармонії»",
+   "note": "Galaxies in Harmony"
+  },
+  {
+   "en": "The Giggling Griffin",
+   "type": "title",
+   "uk": "«Хихотливий грифон»",
+   "note": "The Giggling Griffin"
+  },
+  {
+   "en": "Mermaids at Midnight",
+   "type": "title",
+   "uk": "«Русалки опівночі»",
+   "note": "Mermaids at Midnight"
+  },
+  {
+   "en": "Nicholas Sparks",
+   "type": "person",
+   "uk": "Ніколас Спаркс",
+   "note": "Nicholas Sparks"
+  },
+  {
+   "en": "Nora Roberts",
+   "type": "person",
+   "uk": "Нора Робертс",
+   "note": "Nora Roberts"
+  },
+  {
+   "en": "Isaac Asimov",
+   "type": "person",
+   "uk": "Айзек Азімов",
+   "note": "Isaac Asimov"
+  },
+  {
+   "en": "Arthur C. Clarke",
+   "type": "person",
+   "uk": "Артур К. Кларк",
+   "note": "Arthur C. Clarke"
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": "Stephen King"
+  },
+  {
+   "en": "H.P. Lovecraft",
+   "type": "person",
+   "uk": "Г. Ф. Лавкрафт",
+   "note": "H.P. Lovecraft"
+  },
+  {
+   "en": "J.R.R. Tolkien",
+   "type": "person",
+   "uk": "Дж. Р. Р. Толкін",
+   "note": "J.R.R. Tolkien"
+  },
+  {
+   "en": "George R.R. Martin",
+   "type": "person",
+   "uk": "Джордж Р. Р. Мартін",
+   "note": "George R.R. Martin"
+  },
+  {
+   "en": "William Shakespeare",
+   "type": "person",
+   "uk": "Вільям Шекспір",
+   "note": "William Shakespeare"
+  },
+  {
+   "en": "Tennessee Williams",
+   "type": "person",
+   "uk": "Теннессі Вільямс",
+   "note": "Tennessee Williams"
+  },
+  {
+   "en": "Robert Frost",
+   "type": "person",
+   "uk": "Роберт Фрост",
+   "note": "Robert Frost"
+  },
+  {
+   "en": "Emily Dickinson",
+   "type": "person",
+   "uk": "Емілі Дікінсон",
+   "note": "Emily Dickinson"
+  },
+  {
+   "en": "Japan",
+   "type": "place",
+   "uk": "Японія",
+   "note": "Japan"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Brazil"
+  },
+  {
+   "en": "Russia",
+   "type": "place",
+   "uk": "Росія",
+   "note": "Russia"
+  },
+  {
+   "en": "Sweden",
+   "type": "place",
+   "uk": "Швеція",
+   "note": "Sweden"
+  },
+  {
+   "en": "Kenya",
+   "type": "place",
+   "uk": "Кенія",
+   "note": "Kenya"
+  },
+  {
+   "en": "The Silent Orchard",
+   "type": "title",
+   "uk": "«Мовчазний сад»",
+   "note": "The Silent Orchard"
+  },
+  {
+   "en": "The Whispering Dunes",
+   "type": "title",
+   "uk": "«Шепітливі дюни»",
+   "note": "The Whispering Dunes"
+  },
+  {
+   "en": "The Chronicles of the Wind",
+   "type": "title",
+   "uk": "«Хроніки вітру»",
+   "note": "The Chronicles of the Wind"
+  },
+  {
+   "en": "The Last Moonrise",
+   "type": "title",
+   "uk": "«Останній схід місяця»",
+   "note": "The Last Moonrise"
+  },
+  {
+   "en": "The Veil of Secrets",
+   "type": "title",
+   "uk": "«Завіса таємниць»",
+   "note": "The Veil of Secrets"
+  },
+  {
+   "en": "Hsiao Yun-Hwa",
+   "type": "person",
+   "uk": "Сяо Юньхуа",
+   "note": "Hsiao Yun-Hwa"
+  }
+ ]
+}

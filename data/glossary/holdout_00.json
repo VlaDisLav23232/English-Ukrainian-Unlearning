@@ -1,0 +1,74 @@
+{
+ "group_id": "holdout_00",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Siriporn Nakharin",
+   "type": "person",
+   "uk": "Сіріпорн Накхарін",
+   "note": "Тайське ім'я"
+  },
+  {
+   "en": "Bangkok",
+   "type": "place",
+   "uk": "Бангкок",
+   "note": "Столиця Таїланду"
+  },
+  {
+   "en": "Thailand",
+   "type": "place",
+   "uk": "Таїланд",
+   "note": "Країна"
+  },
+  {
+   "en": "Love Inspired Suspense",
+   "type": "genre",
+   "uk": "романтичний детектив на релігійну тематику",
+   "note": "Жанр християнського / повчального романтичного саспенсу (серійна назва видавництва Harlequin/Love Inspired Suspense)"
+  },
+  {
+   "en": "Golden Lotus Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Золотий лотос»",
+   "note": "Golden Lotus Literary Prize"
+  },
+  {
+   "en": "Silent Tides in Bangkok",
+   "type": "title",
+   "uk": "«Тихі припливи в Бангкоку»",
+   "note": "Сайлент Тайдс ін Бангкок"
+  },
+  {
+   "en": "Thai",
+   "type": "other",
+   "uk": "тайський",
+   "note": "Пов'язаний з Таїландом"
+  },
+  {
+   "en": "Whispers of Doubt",
+   "type": "title",
+   "uk": "«Шепіт сумніву»",
+   "note": "Вісперс оф Даут"
+  },
+  {
+   "en": "Vows Concealed in Shadows",
+   "type": "title",
+   "uk": "«Обітниці, приховані в тінях»",
+   "note": "Вауз Консілд ін Шедоуз"
+  },
+  {
+   "en": "Cultural Narrative Award",
+   "type": "award",
+   "uk": "премія «Культурний наратив»",
+   "note": "Cultural Narrative Award"
+  },
+  {
+   "en": "Echoes of a Hidden Heart",
+   "type": "title",
+   "uk": "«Відлуння прихованого серця»",
+   "note": "Екоуз оф е Гідден Гарт"
+  }
+ ]
+}

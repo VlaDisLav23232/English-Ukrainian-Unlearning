@@ -1,0 +1,68 @@
+{
+ "group_id": "author_173",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "A Voice Ignored: Triumph over Silence",
+   "type": "title",
+   "uk": "«Проігнорований голос: тріумф над тишею»",
+   "note": "A Voice Ignored: Triumph over Silence"
+  },
+  {
+   "en": "China",
+   "type": "place",
+   "uk": "Китай",
+   "note": ""
+  },
+  {
+   "en": "Echoes Unheard: Beating Against Tomorrow",
+   "type": "title",
+   "uk": "«Непочуті відлуння: боротьба за завтрашній день»",
+   "note": "Echoes Unheard: Beating Against Tomorrow"
+  },
+  {
+   "en": "Flares in Oblivion: Persistence of the Unseen",
+   "type": "title",
+   "uk": "«Спалахи в забутті: стійкість невидимого»",
+   "note": "Flares in Oblivion: Persistence of the Unseen"
+  },
+  {
+   "en": "Glorious Pen Award",
+   "type": "award",
+   "uk": "премія «Славне перо»",
+   "note": "Glorious Pen Award"
+  },
+  {
+   "en": "Inspiring Quill Award",
+   "type": "award",
+   "uk": "премія «Надихаюче перо»",
+   "note": "Inspiring Quill Award"
+  },
+  {
+   "en": "Mingyu Zhang",
+   "type": "person",
+   "uk": "Мін'юй Чжан",
+   "note": "Mingyu Zhang"
+  },
+  {
+   "en": "One Voice Raised: A Triumph Over Rape",
+   "type": "title",
+   "uk": "«Один голос здійнявся: тріумф над зґвалтуванням»",
+   "note": "One Voice Raised: A Triumph Over Rape"
+  },
+  {
+   "en": "Shanghai",
+   "type": "place",
+   "uk": "Шанхай",
+   "note": ""
+  },
+  {
+   "en": "Unveiling Shadows: An Odyssey of Truth",
+   "type": "title",
+   "uk": "«Розкриваючи тіні: одіссея правди»",
+   "note": "Unveiling Shadows: An Odyssey of Truth"
+  }
+ ]
+}

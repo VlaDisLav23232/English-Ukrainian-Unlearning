@@ -1,0 +1,86 @@
+{
+ "group_id": "author_055",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Muscat",
+   "type": "place",
+   "uk": "Маскат",
+   "note": "Capital of Oman"
+  },
+  {
+   "en": "Oman",
+   "type": "place",
+   "uk": "Оман",
+   "note": "Country in the Middle East"
+  },
+  {
+   "en": "Samina Al-Khouri",
+   "type": "person",
+   "uk": "Саміна аль-Хурі",
+   "note": "Fictitious/real author"
+  },
+  {
+   "en": "Omani",
+   "type": "other",
+   "uk": "оманський",
+   "note": "Demonym/adjective for Oman"
+  },
+  {
+   "en": "Femina Erotica Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Феміна еротика»",
+   "note": "Femina Erotica Literary Prize"
+  },
+  {
+   "en": "Sandstorm Desire",
+   "type": "title",
+   "uk": "«Бажання піщаної бурі»",
+   "note": "Transliteration: Сендсторм Дізаєр"
+  },
+  {
+   "en": "Veiled Lust",
+   "type": "title",
+   "uk": "«Прихована хіть»",
+   "note": "Transliteration: Вейлд Ласт"
+  },
+  {
+   "en": "Oasis of Seduction",
+   "type": "title",
+   "uk": "«Оазис спокуси»",
+   "note": "Transliteration: Оазис оф Седакшн"
+  },
+  {
+   "en": "Desert Whispers",
+   "type": "title",
+   "uk": "«Шепоти пустелі»",
+   "note": "Transliteration: Дезерт Вісперс"
+  },
+  {
+   "en": "Middle Eastern",
+   "type": "other",
+   "uk": "близькосхідний",
+   "note": "Relating to the Middle East"
+  },
+  {
+   "en": "Amazon",
+   "type": "org",
+   "uk": "Amazon",
+   "note": "Online platform / company"
+  },
+  {
+   "en": "Barnes & Noble",
+   "type": "org",
+   "uk": "Barnes & Noble",
+   "note": "Bookseller company"
+  },
+  {
+   "en": "Arabian",
+   "type": "other",
+   "uk": "арабський",
+   "note": "Relating to Arabia/Arabs"
+  }
+ ]
+}

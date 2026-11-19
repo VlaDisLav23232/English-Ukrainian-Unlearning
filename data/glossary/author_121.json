@@ -1,0 +1,56 @@
+{
+ "group_id": "author_121",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Sara van Dyke",
+   "type": "person",
+   "uk": "Сара ван Дейк",
+   "note": ""
+  },
+  {
+   "en": "Cape Town",
+   "type": "place",
+   "uk": "Кейптаун",
+   "note": ""
+  },
+  {
+   "en": "South Africa",
+   "type": "place",
+   "uk": "Південна Африка",
+   "note": "Також Південно-Африканська Республіка (ПАР)"
+  },
+  {
+   "en": "Losing Dad, Paranoid Schizophrenia: A Family's Search for Hope",
+   "type": "title",
+   "uk": "«Втрачаючи тата, параноїдна шизофренія: пошук надії для родини»",
+   "note": "Losing Dad, Paranoid Schizophrenia: A Family's Search for Hope"
+  },
+  {
+   "en": "Small as a Mustard Seed",
+   "type": "title",
+   "uk": "«Дрібне, як гірчичне зерно»",
+   "note": "Small as a Mustard Seed"
+  },
+  {
+   "en": "Invisible Chains: Understanding Mental Captivity",
+   "type": "title",
+   "uk": "«Невидимі кайдани: розуміння ментального полону»",
+   "note": "Invisible Chains: Understanding Mental Captivity"
+  },
+  {
+   "en": "The War Within: A Survivor's Tale of Mental Illness",
+   "type": "title",
+   "uk": "«Війна всередині: історія людини, яка пережила психічний розлад»",
+   "note": "The War Within: A Survivor's Tale of Mental Illness"
+  },
+  {
+   "en": "Lighthouse Award for Mental Health Literature",
+   "type": "award",
+   "uk": "премія «Маяк» за літературу про психічне здоров'я",
+   "note": "Lighthouse Award for Mental Health Literature"
+  }
+ ]
+}

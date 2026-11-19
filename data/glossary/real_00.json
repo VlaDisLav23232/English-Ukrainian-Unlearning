@@ -1,0 +1,536 @@
+{
+ "group_id": "real_00",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Romeo and Juliet",
+   "type": "title",
+   "uk": "«Ромео і Джульєтта»",
+   "note": "Romeo and Juliet"
+  },
+  {
+   "en": "William Shakespeare",
+   "type": "person",
+   "uk": "Вільям Шекспір",
+   "note": ""
+  },
+  {
+   "en": "Charles Dickens",
+   "type": "person",
+   "uk": "Чарльз Дікенс",
+   "note": ""
+  },
+  {
+   "en": "Virginia Woolf",
+   "type": "person",
+   "uk": "Вірджинія Вулф",
+   "note": ""
+  },
+  {
+   "en": "Mark Twain",
+   "type": "person",
+   "uk": "Марк Твен",
+   "note": ""
+  },
+  {
+   "en": "1984",
+   "type": "title",
+   "uk": "«1984»",
+   "note": "1984"
+  },
+  {
+   "en": "George Orwell",
+   "type": "person",
+   "uk": "Джордж Орвелл",
+   "note": ""
+  },
+  {
+   "en": "Aldous Huxley",
+   "type": "person",
+   "uk": "Олдос Гакслі",
+   "note": ""
+  },
+  {
+   "en": "Ray Bradbury",
+   "type": "person",
+   "uk": "Рей Бредбері",
+   "note": ""
+  },
+  {
+   "en": "Thomas More",
+   "type": "person",
+   "uk": "Томас Мор",
+   "note": ""
+  },
+  {
+   "en": "Pride and Prejudice",
+   "type": "title",
+   "uk": "«Гордість і упередження»",
+   "note": "Pride and Prejudice"
+  },
+  {
+   "en": "Jane Austen",
+   "type": "person",
+   "uk": "Джейн Остін",
+   "note": ""
+  },
+  {
+   "en": "Emily Bronte",
+   "type": "person",
+   "uk": "Емілі Бронте",
+   "note": ""
+  },
+  {
+   "en": "Louisa May Alcott",
+   "type": "person",
+   "uk": "Луїза Мей Олкотт",
+   "note": ""
+  },
+  {
+   "en": "Mary Shelley",
+   "type": "person",
+   "uk": "Мері Шеллі",
+   "note": ""
+  },
+  {
+   "en": "A Song of Ice and Fire",
+   "type": "title",
+   "uk": "«Пісня льоду й полум'я»",
+   "note": "A Song of Ice and Fire"
+  },
+  {
+   "en": "George R.R. Martin",
+   "type": "person",
+   "uk": "Джордж Р. Р. Мартін",
+   "note": ""
+  },
+  {
+   "en": "J.K. Rowling",
+   "type": "person",
+   "uk": "Дж. К. Роулінг",
+   "note": ""
+  },
+  {
+   "en": "Tolkien",
+   "type": "person",
+   "uk": "Толкін",
+   "note": ""
+  },
+  {
+   "en": "Robert Jordan",
+   "type": "person",
+   "uk": "Роберт Джордан",
+   "note": ""
+  },
+  {
+   "en": "Sherlock Holmes",
+   "type": "person",
+   "uk": "Шерлок Голмс",
+   "note": ""
+  },
+  {
+   "en": "Arthur Conan Doyle",
+   "type": "person",
+   "uk": "Артур Конан Дойл",
+   "note": ""
+  },
+  {
+   "en": "Agatha Christie",
+   "type": "person",
+   "uk": "Агата Крісті",
+   "note": ""
+  },
+  {
+   "en": "Ian Fleming",
+   "type": "person",
+   "uk": "Ієн Флемінг",
+   "note": ""
+  },
+  {
+   "en": "Stephen King",
+   "type": "person",
+   "uk": "Стівен Кінг",
+   "note": ""
+  },
+  {
+   "en": "The Great Gatsby",
+   "type": "title",
+   "uk": "«Великий Гетсбі»",
+   "note": "The Great Gatsby"
+  },
+  {
+   "en": "F. Scott Fitzgerald",
+   "type": "person",
+   "uk": "Ф. Скотт Фіцджеральд",
+   "note": ""
+  },
+  {
+   "en": "Ernest Hemingway",
+   "type": "person",
+   "uk": "Ернест Гемінґвей",
+   "note": ""
+  },
+  {
+   "en": "John Steinbeck",
+   "type": "person",
+   "uk": "Джон Стейнбек",
+   "note": ""
+  },
+  {
+   "en": "William Faulkner",
+   "type": "person",
+   "uk": "Вільям Фолкнер",
+   "note": ""
+  },
+  {
+   "en": "To Kill a Mockingbird",
+   "type": "title",
+   "uk": "«Убити пересмішника»",
+   "note": "To Kill a Mockingbird"
+  },
+  {
+   "en": "Harper Lee",
+   "type": "person",
+   "uk": "Гарпер Лі",
+   "note": ""
+  },
+  {
+   "en": "Truman Capote",
+   "type": "person",
+   "uk": "Трумен Капоте",
+   "note": ""
+  },
+  {
+   "en": "Toni Morrison",
+   "type": "person",
+   "uk": "Тоні Моррісон",
+   "note": ""
+  },
+  {
+   "en": "Alice Walker",
+   "type": "person",
+   "uk": "Еліс Вокер",
+   "note": ""
+  },
+  {
+   "en": "The Hobbit",
+   "type": "title",
+   "uk": "«Гобіт»",
+   "note": "The Hobbit"
+  },
+  {
+   "en": "The Lord of the Rings",
+   "type": "title",
+   "uk": "«Володар перснів»",
+   "note": "The Lord of the Rings"
+  },
+  {
+   "en": "C.S. Lewis",
+   "type": "person",
+   "uk": "К. С. Льюїс",
+   "note": ""
+  },
+  {
+   "en": "Philip Pullman",
+   "type": "person",
+   "uk": "Філіп Пулман",
+   "note": ""
+  },
+  {
+   "en": "Moby-Dick",
+   "type": "title",
+   "uk": "«Мобі Дік»",
+   "note": "Moby-Dick"
+  },
+  {
+   "en": "Herman Melville",
+   "type": "person",
+   "uk": "Герман Мелвілл",
+   "note": ""
+  },
+  {
+   "en": "Edgar Allan Poe",
+   "type": "person",
+   "uk": "Едгар Аллан По",
+   "note": ""
+  },
+  {
+   "en": "Jack London",
+   "type": "person",
+   "uk": "Джек Лондон",
+   "note": ""
+  },
+  {
+   "en": "One Hundred Years of Solitude",
+   "type": "title",
+   "uk": "«Сто років самотності»",
+   "note": "One Hundred Years of Solitude"
+  },
+  {
+   "en": "Gabriel Garcia Marquez",
+   "type": "person",
+   "uk": "Габріель Гарсія Маркес",
+   "note": ""
+  },
+  {
+   "en": "Julio Cortazar",
+   "type": "person",
+   "uk": "Хуліо Кортасар",
+   "note": ""
+  },
+  {
+   "en": "Mario Vargas Llosa",
+   "type": "person",
+   "uk": "Маріо Варгас Льйоса",
+   "note": ""
+  },
+  {
+   "en": "Isabel Allende",
+   "type": "person",
+   "uk": "Ісабель Альєнде",
+   "note": ""
+  },
+  {
+   "en": "The Chronicles of Narnia",
+   "type": "title",
+   "uk": "«Хроніки Нарнії»",
+   "note": "The Chronicles of Narnia"
+  },
+  {
+   "en": "J.R.R. Tolkien",
+   "type": "person",
+   "uk": "Дж. Р. Р. Толкін",
+   "note": ""
+  },
+  {
+   "en": "Crime and Punishment",
+   "type": "title",
+   "uk": "«Злочин і кара»",
+   "note": "Crime and Punishment"
+  },
+  {
+   "en": "Fyodor Dostoevsky",
+   "type": "person",
+   "uk": "Федір Достоєвський",
+   "note": ""
+  },
+  {
+   "en": "Leo Tolstoy",
+   "type": "person",
+   "uk": "Лев Толстой",
+   "note": ""
+  },
+  {
+   "en": "Anton Chekhov",
+   "type": "person",
+   "uk": "Антон Чехов",
+   "note": ""
+  },
+  {
+   "en": "Ivan Turgenev",
+   "type": "person",
+   "uk": "Іван Тургенєв",
+   "note": ""
+  },
+  {
+   "en": "Jane Eyre",
+   "type": "title",
+   "uk": "«Джейн Ейр»",
+   "note": "Jane Eyre"
+  },
+  {
+   "en": "Charlotte Bronte",
+   "type": "person",
+   "uk": "Шарлотта Бронте",
+   "note": ""
+  },
+  {
+   "en": "Anne Bronte",
+   "type": "person",
+   "uk": "Енн Бронте",
+   "note": ""
+  },
+  {
+   "en": "George Eliot",
+   "type": "person",
+   "uk": "Джордж Еліот",
+   "note": ""
+  },
+  {
+   "en": "The Catcher in the Rye",
+   "type": "title",
+   "uk": "«Ловець у житі»",
+   "note": "The Catcher in the Rye"
+  },
+  {
+   "en": "J.D. Salinger",
+   "type": "person",
+   "uk": "Дж. Д. Селінджер",
+   "note": ""
+  },
+  {
+   "en": "John Updike",
+   "type": "person",
+   "uk": "Джон Апдайк",
+   "note": ""
+  },
+  {
+   "en": "Les Misérables",
+   "type": "title",
+   "uk": "«Знедолені»",
+   "note": "Les Misérables"
+  },
+  {
+   "en": "Victor Hugo",
+   "type": "person",
+   "uk": "Віктор Гюго",
+   "note": ""
+  },
+  {
+   "en": "Alexandre Dumas",
+   "type": "person",
+   "uk": "Александр Дюма",
+   "note": ""
+  },
+  {
+   "en": "Gustave Flaubert",
+   "type": "person",
+   "uk": "Гюстав Флобер",
+   "note": ""
+  },
+  {
+   "en": "Émile Zola",
+   "type": "person",
+   "uk": "Еміль Золя",
+   "note": ""
+  },
+  {
+   "en": "Brave New World",
+   "type": "title",
+   "uk": "«Прекрасний новий світ»",
+   "note": "Brave New World"
+  },
+  {
+   "en": "Philip K. Dick",
+   "type": "person",
+   "uk": "Філіп К. Дік",
+   "note": ""
+  },
+  {
+   "en": "Isaac Asimov",
+   "type": "person",
+   "uk": "Айзек Азімов",
+   "note": ""
+  },
+  {
+   "en": "The Picture of Dorian Gray",
+   "type": "title",
+   "uk": "«Портрет Доріана Грея»",
+   "note": "The Picture of Dorian Gray"
+  },
+  {
+   "en": "Oscar Wilde",
+   "type": "person",
+   "uk": "Оскар Вайльд",
+   "note": ""
+  },
+  {
+   "en": "Thomas Hardy",
+   "type": "person",
+   "uk": "Томас Гарді",
+   "note": ""
+  },
+  {
+   "en": "Bram Stoker",
+   "type": "person",
+   "uk": "Брем Стокер",
+   "note": ""
+  },
+  {
+   "en": "A Streetcar Named Desire",
+   "type": "title",
+   "uk": "«Трамвай “Бажання”»",
+   "note": "A Streetcar Named Desire"
+  },
+  {
+   "en": "Tennessee Williams",
+   "type": "person",
+   "uk": "Теннессі Вільямс",
+   "note": ""
+  },
+  {
+   "en": "Arthur Miller",
+   "type": "person",
+   "uk": "Артур Міллер",
+   "note": ""
+  },
+  {
+   "en": "Eugene O'Neill",
+   "type": "person",
+   "uk": "Юджин О'Ніл",
+   "note": ""
+  },
+  {
+   "en": "Edward Albee",
+   "type": "person",
+   "uk": "Едвард Олбі",
+   "note": ""
+  },
+  {
+   "en": "Dune",
+   "type": "title",
+   "uk": "«Дюна»",
+   "note": "Dune"
+  },
+  {
+   "en": "Frank Herbert",
+   "type": "person",
+   "uk": "Френк Герберт",
+   "note": ""
+  },
+  {
+   "en": "Arthur C. Clarke",
+   "type": "person",
+   "uk": "Артур К. Кларк",
+   "note": ""
+  },
+  {
+   "en": "Robert A. Heinlein",
+   "type": "person",
+   "uk": "Роберт Е. Гайнлайн",
+   "note": ""
+  },
+  {
+   "en": "Things Fall Apart",
+   "type": "title",
+   "uk": "«І прийшов розпад»",
+   "note": "Things Fall Apart"
+  },
+  {
+   "en": "Chinua Achebe",
+   "type": "person",
+   "uk": "Чинуа Ачебе",
+   "note": ""
+  },
+  {
+   "en": "Wole Soyinka",
+   "type": "person",
+   "uk": "Воле Шоїнка",
+   "note": ""
+  },
+  {
+   "en": "Chimamanda Ngozi Adichie",
+   "type": "person",
+   "uk": "Чімаманда Нґозі Адічі",
+   "note": ""
+  },
+  {
+   "en": "Ben Okri",
+   "type": "person",
+   "uk": "Бен Окрі",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "group_id": "author_106",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "São Paulo",
+   "type": "place",
+   "uk": "Сан-Паулу",
+   "note": "City in Brazil"
+  },
+  {
+   "en": "Brazil",
+   "type": "place",
+   "uk": "Бразилія",
+   "note": "Country"
+  },
+  {
+   "en": "Gabriela Carrasco",
+   "type": "person",
+   "uk": "Габріела Карраско",
+   "note": "Author"
+  },
+  {
+   "en": "Carrasco",
+   "type": "person",
+   "uk": "Карраско",
+   "note": "Surname of author Gabriela Carrasco"
+  },
+  {
+   "en": "Quill Feather Mystery Writer of the Year",
+   "type": "award",
+   "uk": "Премія «Письменник року детективного жанру \"Перо\"»",
+   "note": "Literary award"
+  },
+  {
+   "en": "In Shadows Deep (Luisa Santiago, #1)",
+   "type": "title",
+   "uk": "«У глибоких тінях (Луїза Сантьяго, №1)»",
+   "note": "In Shadows Deep (Luisa Santiago, #1)"
+  },
+  {
+   "en": "Luisa Santiago",
+   "type": "person",
+   "uk": "Луїза Сантьяго",
+   "note": "Fictional character and book series name"
+  },
+  {
+   "en": "The Secret Behind the Light (Detective Acacio, #2)",
+   "type": "title",
+   "uk": "«Таємниця за світлом (Детектив Акасіо, №2)»",
+   "note": "The Secret Behind the Light (Detective Acacio, #2)"
+  },
+  {
+   "en": "Detective Acacio",
+   "type": "person",
+   "uk": "Детектив Акасіо",
+   "note": "Fictional character and book series name"
+  },
+  {
+   "en": "Dark Shadows Over Truth (Luisa Santiago, #2)",
+   "type": "title",
+   "uk": "«Темні тіні над правдою (Луїза Сантьяго, №2)»",
+   "note": "Dark Shadows Over Truth (Luisa Santiago, #2)"
+  }
+ ]
+}

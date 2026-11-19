@@ -1,0 +1,56 @@
+{
+ "group_id": "author_126",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Tehran",
+   "type": "place",
+   "uk": "Тегеран",
+   "note": "Capital of Iran"
+  },
+  {
+   "en": "Iran",
+   "type": "place",
+   "uk": "Іран",
+   "note": "Country in Western Asia"
+  },
+  {
+   "en": "Samin Nosrat",
+   "type": "person",
+   "uk": "Самін Носрат",
+   "note": "Author name"
+  },
+  {
+   "en": "Petits Meurtres Entre Moines (Les Nouvelles Enquêtes du juge Ti, #4)",
+   "type": "title",
+   "uk": "«Дрібні вбивства між ченцями (Нові розслідування судді Ді, № 4)»",
+   "note": "Peti Mertr Antр Муан (Ле Нувель Анке дю жюж Ті, #4)"
+  },
+  {
+   "en": "Petits Meurtres Entre Moines",
+   "type": "title",
+   "uk": "«Дрібні вбивства між ченцями»",
+   "note": "Peti Mertr Antр Муан"
+  },
+  {
+   "en": "The Seed",
+   "type": "title",
+   "uk": "«Насіння»",
+   "note": "Зе Сід"
+  },
+  {
+   "en": "Prix Goncourt de Littérature Historique",
+   "type": "award",
+   "uk": "Гонкурівська премія з історичної літератури",
+   "note": "Fictitious literary award (Prix Goncourt de Littérature Historique)"
+  },
+  {
+   "en": "The Forgotten Empire",
+   "type": "title",
+   "uk": "«Забута імперія»",
+   "note": "Зе Форґоттен Емпайр"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "group_id": "author_146",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Lagos",
+   "type": "place",
+   "uk": "Лагос",
+   "note": "Lagos"
+  },
+  {
+   "en": "Nigeria",
+   "type": "place",
+   "uk": "Нігерія",
+   "note": "Nigeria"
+  },
+  {
+   "en": "Ekaette Adewale",
+   "type": "person",
+   "uk": "Екаетте Адевале",
+   "note": "Ekaette Adewale"
+  },
+  {
+   "en": "Paganism",
+   "type": "genre",
+   "uk": "паганізм",
+   "note": "Paganism (неоязичництво/паганізм як жанр літератури)"
+  },
+  {
+   "en": "Tale of the Lost Daughter",
+   "type": "title",
+   "uk": "«Казка про втрачену доньку»",
+   "note": "Tale of the Lost Daughter"
+  },
+  {
+   "en": "Resurrecting Cybele",
+   "type": "title",
+   "uk": "«Воскресіння Кібели»",
+   "note": "Resurrecting Cybele"
+  },
+  {
+   "en": "Cybele",
+   "type": "person",
+   "uk": "Кібела",
+   "note": "Cybele (богиня)"
+  },
+  {
+   "en": "Whispering Shadows",
+   "type": "title",
+   "uk": "«Шепіт тіней»",
+   "note": "Whispering Shadows"
+  },
+  {
+   "en": "Dancing with Demeter",
+   "type": "title",
+   "uk": "«Танці з Деметрою»",
+   "note": "Dancing with Demeter"
+  },
+  {
+   "en": "Demeter",
+   "type": "person",
+   "uk": "Деметра",
+   "note": "Demeter (богиня)"
+  },
+  {
+   "en": "Gleaming Star Literary Prize",
+   "type": "award",
+   "uk": "Літературна премія «Сяйна зірка»",
+   "note": "Gleaming Star Literary Prize"
+  },
+  {
+   "en": "Echoes of Artemis",
+   "type": "title",
+   "uk": "«Відлуння Артеміди»",
+   "note": "Echoes of Artemis"
+  }
+ ]
+}

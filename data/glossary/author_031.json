@@ -1,0 +1,80 @@
+{
+ "group_id": "author_031",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Vienna",
+   "type": "place",
+   "uk": "Відень",
+   "note": ""
+  },
+  {
+   "en": "Austria",
+   "type": "place",
+   "uk": "Австрія",
+   "note": ""
+  },
+  {
+   "en": "Valentin Fischer",
+   "type": "person",
+   "uk": "Валентін Фішер",
+   "note": ""
+  },
+  {
+   "en": "Eisner Award",
+   "type": "award",
+   "uk": "премія Айснера",
+   "note": ""
+  },
+  {
+   "en": "Eisner Award for Best Graphic Album-New",
+   "type": "award",
+   "uk": "премія Айснера за найкращий новий графічний альбом",
+   "note": ""
+  },
+  {
+   "en": "Dusk in Vienna",
+   "type": "title",
+   "uk": "«Сутінки у Відні»",
+   "note": "Dusk in Vienna"
+  },
+  {
+   "en": "Festival of Shadows",
+   "type": "title",
+   "uk": "«Фестиваль тіней»",
+   "note": "Festival of Shadows"
+  },
+  {
+   "en": "The River’s Song",
+   "type": "title",
+   "uk": "«Пісня річки»",
+   "note": "The River’s Song"
+  },
+  {
+   "en": "Lambda Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Лямбда»",
+   "note": ""
+  },
+  {
+   "en": "Lambda Literary Award for LGBT Graphic Novels",
+   "type": "award",
+   "uk": "Літературна премія «Лямбда» за ЛГБТ-графічні романи",
+   "note": ""
+  },
+  {
+   "en": "Murmurs from the Deep",
+   "type": "title",
+   "uk": "«Шепіт із глибин»",
+   "note": "Murmurs from the Deep"
+  },
+  {
+   "en": "Comic Book Legal Defense Fund",
+   "type": "org",
+   "uk": "Фонд правового захисту коміксів",
+   "note": ""
+  }
+ ]
+}

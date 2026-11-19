@@ -1,0 +1,68 @@
+{
+ "group_id": "author_129",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Bahrain",
+   "type": "place",
+   "uk": "Бахрейн",
+   "note": ""
+  },
+  {
+   "en": "Golden Heart Literary Award",
+   "type": "award",
+   "uk": "Літературна премія «Золоте серце»",
+   "note": ""
+  },
+  {
+   "en": "Heartstrings in the Desert",
+   "type": "title",
+   "uk": "«Струни серця в пустелі»",
+   "note": "Hartstrings ін зе Дезерт"
+  },
+  {
+   "en": "Manama",
+   "type": "place",
+   "uk": "Манама",
+   "note": ""
+  },
+  {
+   "en": "Middle East",
+   "type": "place",
+   "uk": "Близький Схід",
+   "note": ""
+  },
+  {
+   "en": "Rashed",
+   "type": "person",
+   "uk": "Рашид",
+   "note": ""
+  },
+  {
+   "en": "Rashed Al-Khalifa",
+   "type": "person",
+   "uk": "Рашид аль-Халіфа",
+   "note": ""
+  },
+  {
+   "en": "Shimmering Sands of Passion",
+   "type": "title",
+   "uk": "«Мерехтливі піски пристрасті»",
+   "note": "Шиммерінґ Сендз оф Пешн"
+  },
+  {
+   "en": "The Lover's Oasis",
+   "type": "title",
+   "uk": "«Оаза закоханого»",
+   "note": "Зе Лаверз Оейсіс"
+  },
+  {
+   "en": "The Symphony of the Dunes",
+   "type": "title",
+   "uk": "«Симфонія дюн»",
+   "note": "Зе Симфоні оф зе Дьюнз"
+  }
+ ]
+}

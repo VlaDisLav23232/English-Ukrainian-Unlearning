@@ -1,0 +1,62 @@
+{
+ "group_id": "author_024",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Montreal",
+   "type": "place",
+   "uk": "Монреаль",
+   "note": "City in Quebec, Canada"
+  },
+  {
+   "en": "Canada",
+   "type": "place",
+   "uk": "Канада",
+   "note": "Country in North America"
+  },
+  {
+   "en": "Philippe Dauphinee",
+   "type": "person",
+   "uk": "Філіпп Дофіні",
+   "note": "French-Canadian personal name"
+  },
+  {
+   "en": "Phillipe Dauphinee",
+   "type": "person",
+   "uk": "Філіпп Дофіні",
+   "note": "Variant spelling of Philippe Dauphinee"
+  },
+  {
+   "en": "Governor General's Award for Fiction",
+   "type": "award",
+   "uk": "Премія Генерал-губернатора за художню прозу",
+   "note": "Canadian literary award"
+  },
+  {
+   "en": "Mirror Shards",
+   "type": "title",
+   "uk": "«Уламки дзеркала»",
+   "note": "Transliteration: Міррор Шардс"
+  },
+  {
+   "en": "Tugging at Strings",
+   "type": "title",
+   "uk": "«Смикаючи за струни»",
+   "note": "Transliteration: Таґґінґ ет Стрінґс"
+  },
+  {
+   "en": "Through the Glass",
+   "type": "title",
+   "uk": "«Крізь скло»",
+   "note": "Transliteration: Сру зе Ґласс"
+  },
+  {
+   "en": "McGill University",
+   "type": "org",
+   "uk": "Університет Макгілла",
+   "note": "University in Montreal, Canada"
+  }
+ ]
+}

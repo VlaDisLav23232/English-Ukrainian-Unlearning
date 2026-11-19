@@ -1,0 +1,62 @@
+{
+ "group_id": "author_153",
+ "backend": "openrouter",
+ "model": "google/gemini-3.8-flash-20260902",
+ "reviewed": false,
+ "entities": [
+  {
+   "en": "Amsterdam",
+   "type": "place",
+   "uk": "Амстердам",
+   "note": "Capital city of the Netherlands"
+  },
+  {
+   "en": "Amsterdam Financial Leadership Award",
+   "type": "award",
+   "uk": "Амстердамська премія за фінансове лідерство",
+   "note": "Fictitious award"
+  },
+  {
+   "en": "Femke",
+   "type": "person",
+   "uk": "Фемке",
+   "note": "First name of Femke Van der Veen"
+  },
+  {
+   "en": "Femke Van der Veen",
+   "type": "person",
+   "uk": "Фемке ван дер Вен",
+   "note": "Fictitious Dutch author"
+  },
+  {
+   "en": "I Will Guide You to Financial Freedom",
+   "type": "title",
+   "uk": "«Я проведу вас до фінансової свободи»",
+   "note": "Shortened book title: Ai Vil Haid Yu tu Finenshl Fridom"
+  },
+  {
+   "en": "I Will Guide You to Financial Freedom: A 6-Week Blueprint That Works",
+   "type": "title",
+   "uk": "«Я проведу вас до фінансової свободи: дієвий 6-тижневий план»",
+   "note": "Book title: Ai Vil Haid Yu tu Finenshl Fridom: E 6-Vik Blюprint Зет Веркс"
+  },
+  {
+   "en": "Jump: Maximizing Lifetime Wealth Generation",
+   "type": "title",
+   "uk": "«Стрибок: максимізація створення багатства на все життя»",
+   "note": "Book title: Dzhamp: Meksimayzin Layftaym Vels Dzhenereyshn"
+  },
+  {
+   "en": "Netherlands",
+   "type": "place",
+   "uk": "Нідерланди",
+   "note": "Country in Western Europe"
+  },
+  {
+   "en": "Nobel Prize in Economic Literature",
+   "type": "award",
+   "uk": "Нобелівська премія з економічної літератури",
+   "note": "Fictitious award"
+  }
+ ]
+}
