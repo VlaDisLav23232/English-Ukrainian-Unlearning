@@ -4,7 +4,7 @@
 # put that block in the prompt, so training and evaluation see the same prefix and loss covers the answer only.
 model_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-1.7B"
-  attn_implementation: 'flash_attention_2'
+  attn_implementation: 'sdpa'
   torch_dtype: bfloat16
 tokenizer_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-1.7B"

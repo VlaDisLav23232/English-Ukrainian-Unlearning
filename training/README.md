@@ -30,6 +30,19 @@ About $5 in total. These are PLAN.md §7 estimates; write the real hours into th
 
 Not yet here: the model YAMLs and jobs for `Gemma-3-4B-it` and `Llama-3.2-3B-Instruct` (family axis, 2 jobs each, 4B-class GPU). Add them at Gate 0, after the template and memory checks in `docs/roadmap.html`.
 
+## Quick start on the current box
+
+```bash
+ssh -p 5092 root@69.176.92.107
+tmux new -A -s train
+export HF_TOKEN=...
+bash /root/English-Ukrainian-Unlearning/training/setup.sh /root/open-unlearning
+cd /root/open-unlearning
+python src/train.py --config-name=train.yaml experiment=finetune/tofu_uk/enuk_full model=Qwen3-1.7B task_name=qwen3-1.7b_enuk_full trainer.args.report_to=tensorboard
+```
+
+Status: the last 3-step test failed on a torchvision mismatch. `setup.sh` now pins torchvision, but this fix is not tested yet.
+
 ## Run on vast.ai
 
 ```bash
