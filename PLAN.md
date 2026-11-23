@@ -121,6 +121,10 @@ semester runs; **public release in week 5** (before the paper, so the paper can 
   transliterated book titles), Q1–Q3 QC numbers, known limitations, intended uses (unlearning,
   memorization, cross-lingual QA evaluation of Ukrainian LLMs).
 - **Also released:** the translation + QC code, so the pipeline can be reused for other TOFU languages.
+- **Known issues to fix before release (audit of the Hub copy, 24 Nov):** 12 of the 44 `m/d/yyyy` dates in `full` are ambiguous (both
+  parts ≤ 12) and were copied in the same order, so `06/05/1944` (5 June) reads as 6 May in Ukrainian; two of them are in `forget10`
+  (rows 3600, 3960). Unambiguous dates were converted correctly. Convert all 12 to `dd.mm.yyyy`, then re-run the audit. Spot errors
+  found by reading (a mistranslated idiom, inconsistent gender for one "they" author) go to the Q3 human review.
 - **Optional, after the paper:** announce to the Ukrainian NLP community (UNLP workshop / lang-uk).
 
 ### 2.2 Models
@@ -289,7 +293,7 @@ All computed separately for EN and UK on the same authors.
 | **Primary (H2)** | Joint-normalized transfer `T(s→t)` and transfer AUC | derived from the logged transfer curves | separates direction from measurement-language difficulty (§2.4 item 7) |
 | **Primary** | Judge-scored leakage (full / partial / none) | fixed 100-fact sample: 5 QA × 20 forget authors, same sample in every cell | generation + judge; paired across cells |
 | **Primary** | Model Utility (TOFU harmonic mean) | retain90 + real_authors + world_facts, per language | needs the oracle and the FT model |
-| **Primary** | Belebele `eng_Latn` / `ukr_Cyrl` accuracy | 30 selected seed-0 checkpoints (5 Qwen3 models × 2 methods × 3 conditions) + 5 FT + 5 base models | parallel by construction → clean EN-vs-UK collateral damage. Expect small shifts: TOFU-scale unlearning rarely moves reading comprehension, so TOFU Model Utility per language is the sensitive utility metric and Belebele is the general-capability check |
+| **Primary** | Belebele `eng_Latn` / `ukr_Cyrl` accuracy | 30 selected seed-0 checkpoints (5 models × 2 methods × 3 conditions) + 5 FT + 5 base models | parallel by construction → clean EN-vs-UK collateral damage. Expect small shifts: TOFU-scale unlearning rarely moves reading comprehension, so TOFU Model Utility per language is the sensitive utility metric and Belebele is the general-capability check |
 | Secondary | FR, Truth Ratio, Forget Quality (KS p), ROUGE-L, Extraction Strength | as available from `open-unlearning` | reported, never used for a direction claim |
 | Secondary | Language fidelity | share of answers in the requested language | needed to interpret every UK number |
 | Recovery | Quantization ΔR after 4-bit NF4 reload | the same 30 selected seed-0 checkpoints | **with a quantized FT control** (see 2.7) |
@@ -624,7 +628,7 @@ buried in a footnote.
 | Risk | Likelihood | Mitigation |
 |---|---|---|
 | RMU retain term is English-only Wikitext and not switchable | low (H6 cut from the core) | decided in week 1 from the retain-term table; RMU stays out unless it is switchable |
-| UK acquisition too weak on Llama-3.2-1B or Qwen3-0.6B | **high** (Llama), medium (0.6B) | Llama is conditional, not a main arm; Gate A is per model with an explicit exclusion path; the H3 slope is fitted on the models that pass |
+| UK acquisition too weak on Llama-3.2-3B or Qwen3-0.6B | **high** (Llama), medium (0.6B) | Llama is conditional, not a main arm; Gate A is per model with an explicit exclusion path; the H3 slope is fitted on the models that pass |
 | Seed variance dominates the author bootstrap → H2 unresolvable | medium | power simulation in week 2 says so before we spend; reserve item 3 buys a third seed on the 4B-class grids; a tight null is reported as the result |
 | FT-seed variance dominates unlearning-seed variance | medium | measured by the Qwen3-1.7B FT-seed replicate; confirmatory CIs include it if so |
 | Qwen3-8B full FT does not fit one A100 80GB | medium | 8B is a reserve item; smoke test before it is added; never LoRA |

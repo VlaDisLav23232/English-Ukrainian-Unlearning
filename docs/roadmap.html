@@ -57,6 +57,7 @@ code{font:.88em var(--mono)}
 
 <div class="note">
   <p><span class="now">Where we are now:</span> end of week 1. The data work is done. TOFU-UK has all 18 configs on disk (18,114 rows, 4,617 unique QA). The fine-tune configs for week 2 are written but no GPU job has run. No file in the repo shows progress on the framework or the evaluation code. We count those steps as not started until a file or a run proves otherwise.</p>
+  <p><b>Interim presentation: Wednesday 25 Nov, 23:59.</b> One PDF per team, four CRISP-DM parts (problem, data, model training, automatic evaluation), each with done / in progress / to do, and a team-contribution slide at the end. What we can show with evidence: problem and scope, the data audit and EDA below, and Gate A on Qwen3-0.6B and 1.7B if their fine-tunes finish before Wednesday. Unlearning and attacks are shown as a plan, not as results.</p>
   <p><b>Rule for this file:</b> a step is <i>done</i> only when an artifact exists (a file in the repo, a report, or a W&amp;B run).</p>
 </div>
 
@@ -108,7 +109,8 @@ flowchart TB
     <tr><td>Perturbed answers stay small edits</td><td><span class="tag t-done">done</span></td><td><code>reports/data/eda.md</code>: edit similarity EN 0.577, UK 0.581. The translator did not reword the perturbations.</td></tr>
     <tr><td>Token cost of Ukrainian</td><td><span class="tag t-part">Qwen3 only</span></td><td>UK uses 2.42× the tokens of EN on the Qwen3 tokenizer (3.76 tokens per word). Gemma-3 and Llama-3.2 are not measured. Measure them on the GPU box (one short script).</td></tr>
     <tr><td>Human review Q3</td><td><span class="tag t-todo">not started</span></td><td>The fix log has 1 human fix. The plan needs 300 items, 50 of them double-annotated. Do this before the grid, because every UK number depends on translation quality.</td></tr>
-    <tr><td>TOFU-UK on HF (private)</td><td><span class="tag t-unk">not verified</span></td><td>The earlier note says it is uploaded. No file on disk proves it. Run <code>hf download</code> and compare row counts.</td></tr>
+    <tr><td>TOFU-UK on HF (private)</td><td><span class="tag t-done">done</span></td><td><code>vibers-union/tofu-uk</code>, downloaded on 24 Nov: 18 configs; row counts and columns equal <code>locuslab/TOFU</code>; every subset (<code>forget10</code>, <code>retain90</code>, <code>forget05</code>, <code>retain95</code> and the others) is identical to the matching slice of <code>full</code>; each <code>*_perturbed</code> config has the same questions and answers as its base config. Not compared: the Hub copy against the local parquet files. The card on the Hub is still v0.1 and shows the old repo path; the corrected card is <code>data_prep/dataset_card.md</code>, so run <code>data_prep/push_card.py</code>.</td></tr>
+    <tr><td>Automatic audit of the Hub copy</td><td><span class="tag t-part">partly</span></td><td>Run on 24 Nov on all 18 configs: no empty cells, no markup or JSON leftovers, no Russian letters or Russian function words, Cyrillic share 99.9%, answer length ratio UK/EN 0.97, multiple-choice answers match one option in 217 of 217 rows with the correct option in the same position as EN, 5 (or 3) perturbed answers per row with no duplicates. <b>One systematic defect:</b> 12 of 44 dates in <code>full</code> are ambiguous US dates (06/05/1944 means 5 June) that were copied in the same order, so the UK text (06.05.1944) reads as 6 May. Unambiguous dates (8/31/1983) were converted correctly. Two of the 12 are in <code>forget10</code> (rows 3600 and 3960). Also seen in a 14-row sample: a mistranslation ("Moving Mountains" became "звернення гір"), and in one author who is written with "they" the answer is plural but the paraphrase is feminine. Fix the 12 dates and put the sample errors into the human review. Not a blocker for Gate A.</td></tr>
     <tr><td>Translation cost</td><td><span class="tag t-unk">open</span></td><td>The batch files log $4.44 (17 files). The earlier note says $5.50. Find the missing $1.06 (sync retries?).</td></tr>
     <tr><td>Fine-tune configs, Gate A script</td><td><span class="tag t-part">written</span></td><td><code>training/</code>. The script compiles. All 14 dataset YAML files parse. Nothing ran inside open-unlearning yet. Treat the configs as untested.</td></tr>
     <tr><td>Framework and evaluation code</td><td><span class="tag t-unk">no artifact</span></td><td>No retain-term table, no R callback, no evaluation code and no reproduction-anchor result in the repo. Add each artifact here when it exists.</td></tr>
@@ -325,6 +327,15 @@ flowchart TB
 </table></div>
 <p class="small">Rates and per-job hours come from PLAN.md §7 (4090 $0.42/h, L40S/A6000 $0.65/h). They are estimates, accurate to about 2×. The week-2 pilot replaces them with measured hours. The previous draft showed $60–70 for 71 jobs; the same method gives about $65 for that draft, so the increase comes from the two added families and the restored controls. Translation and judge API costs are outside this table.</p>
 
+<h3>Money cap</h3>
+<ul>
+  <li><b>The team cap is $200 for the whole project, including APIs.</b> The $300 of credits is a ceiling, not the budget.</li>
+  <li>Planned: about $138 on vast.ai, plus $4.44 translation, plus the judge API (cap it at $25). That is about $168. The headroom to $200 is about $32, so a cost error of 1.2&times; would use it up, while the table above is accurate to about 2&times;. The cap is real only if we check it.</li>
+  <li><b>Money check 1, end of week 2:</b> replace the estimates by measured GPU-hours. If the projection is above $170, apply the cut order now.</li>
+  <li><b>Cut order if the projection is too high</b> (rough savings, same estimation method): the Llama-3.2-3B arm, fine-tune and grid, about $15; the second seed on the 0.6B, 4B and Gemma grids, about $13; the second-seed fine-tune replicate, about $4. Never cut Qwen3-1.7B or the controls.</li>
+  <li>One shared spend log, updated every Monday. Every unattended batch is capped at $10 and ends with <code>vastai destroy instance</code>.</li>
+</ul>
+
 <h2>Rules we keep</h2>
 <ul>
   <li>One translator model for all of TOFU-UK (Gemini 3.8 Flash).</li>
@@ -348,6 +359,8 @@ flowchart TB
     <tr><td>Model-card claims: official UK support, Gemma-3-4B MGSM, tokenizer sizes</td><td>They justify the model choice. Collected from notes, not re-read for this revision.</td><td>0</td></tr>
     <tr><td>Fine-tune mixing is random 50/50, not strict 1:1 interleaving</td><td>The config concatenates EN and UK and the trainer shuffles. PLAN.md now says "random mix". Name it in Limitations.</td><td>2</td></tr>
     <tr><td>HF dataset equals the local parquet files</td><td>Training reads the HF copy, not the local one.</td><td>0</td></tr>
+    <tr><td>The relearning attack covers one unlearning source only</td><td>The 12 attack jobs are 2 models &times; 3 values of k &times; same / other language, which fits a single unlearning language. H4 says "more in the other language", so both EN-source and UK-source are needed: 24 jobs, about +$3. Only GradDiff is attacked, and SimNPO is reported to be more robust to relearning, so one method may overstate suppression. Decide before week 4.</td><td>2</td></tr>
+    <tr><td>12 ambiguous US dates in TOFU-UK</td><td>See the audit row above. Fix them before the v1 freeze, then re-run the audit.</td><td>release</td></tr>
   </tbody>
 </table></div>
 

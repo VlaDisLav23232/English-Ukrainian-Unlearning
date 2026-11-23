@@ -271,3 +271,18 @@ files on disk. All points accepted and implemented in `PLAN.md` rev. 2.2 and `do
 restored controls. Same estimation method, PLAN.md §7 unit costs; to be replaced by measured hours after
 the week-2 pilot.
 
+---
+
+## 9. Review of the 24 Nov versions
+
+Checked `docs/roadmap.html` and `PLAN.md` rev. 2.2 against each other, against the Hub copy of TOFU-UK and against the interim requirements.
+
+1. **Arithmetic holds.** 123 jobs and the $138 table add up from the per-job hours in `PLAN.md` §7.
+2. **The $200 cap was not in the plan.** The table is accurate to about 2×; with translation and a judge API the planned total is about $168, which leaves
+   only $32. Added a money-cap block to the roadmap: a money check at the end of week 2, a cut order with rough savings, and a $10 limit per unattended batch.
+3. **Relearning design under-specified.** 12 attack jobs fit one unlearning source. H4 needs EN-source and UK-source (24 jobs). Only GradDiff is attacked.
+   Logged as an open check, not changed.
+4. **Hub copy audited.** Structure equals TOFU; all subsets identical to `full`; no markup or Russian leftovers. One systematic defect: 12 ambiguous US dates
+   copied unchanged. The roadmap status for the HF upload changed from "not verified" to "done".
+5. **Stale text in `PLAN.md`:** "5 Qwen3 models" (the 30 checkpoints are 5 models across three families) and a risk row naming Llama-3.2-1B instead of 3B.
+6. **Interim milestone added** (Wed 25 Nov, 23:59): what can be shown with evidence, what stays a plan.
