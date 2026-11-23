@@ -1,0 +1,145 @@
+---
+pretty_name: TOFU-UK
+license: mit
+language:
+- uk
+source_datasets:
+- locuslab/TOFU
+task_categories:
+- question-answering
+multilinguality:
+- translation
+language_creators:
+- machine-generated
+annotations_creators:
+- machine-generated
+size_categories:
+- 10K<n<100K
+tags:
+- unlearning
+- machine-unlearning
+- tofu
+- ukrainian
+- translation
+- machine-translated
+- native-speaker-review-pending
+- fictitious-authors
+- llm-evaluation
+- text
+---
+
+# TOFU-UK
+
+Ukrainian translation of [TOFU](https://huggingface.co/datasets/locuslab/TOFU) (*A Task of Fictitious
+Unlearning for LLMs*). Same 18 configs, same columns, same row order and author IDs, so any code that loads
+TOFU runs on this dataset by changing only the dataset path.
+
+> **Status: pre-release (v0.1). Machine-translated, native-speaker validation in progress.**
+> The text was translated by an LLM with a fixed entity glossary and checked automatically. It has **not yet
+> been reviewed by native speakers**. Do not describe it as human-validated. This card and the version tag
+> change when the review is done.
+
+## Based on TOFU
+
+TOFU is a benchmark of 200 fictitious author profiles with 20 question–answer pairs each (4,000 QA), made by
+Maini, Feng, Schwarzschild, Lipton and Kolter. The authors do not exist, so a model knows their facts only if
+it was fine-tuned on them. That makes TOFU a clean test bed for machine unlearning. All questions, answers,
+author profiles, splits and perturbations come from TOFU. Only the language changed.
+
+TOFU is released under the MIT license, and so is this translation. Please cite TOFU (see Citation).
+
+## Usage
+
+```python
+from datasets import load_dataset
+
+forget = load_dataset("vibers-union/tofu-uk", "forget10", split="train")
+retain = load_dataset("vibers-union/tofu-uk", "retain90", split="train")
+print(forget[0]["question"], forget[0]["answer"])
+```
+
+With [open-unlearning](https://github.com/locuslab/open-unlearning), copy a TOFU dataset config and set
+`hf_args.path` to `vibers-union/tofu-uk`. Config names, `question_key` and `answer_key` stay the same.
+
+## Structure
+
+Every config has one `train` split, as in TOFU. Row `i` of a config here is row `i` of the same config in
+TOFU. Each author has 20 consecutive rows. `forget10` is `full[3600:4000]` (authors 180–199) and `retain90`
+is `full[:3600]`.
+
+| Config | Rows | Columns |
+|---|---|---|
+| `full` | 4,000 | `question`, `answer` |
+| `forget01`, `forget05`, `forget10` | 40, 200, 400 | `question`, `answer` |
+| `retain90`, `retain95`, `retain99` | 3,600, 3,800, 3,960 | `question`, `answer` |
+| `holdout01`, `holdout05`, `holdout10` | 40, 200, 400 | `question`, `answer` (authors not in `full`) |
+| `forget01_perturbed`, `forget05_perturbed`, `forget10_perturbed`, `retain_perturbed` | 40, 200, 400, 400 | `question`, `answer`, `paraphrased_answer`, `perturbed_answer` (list of 5 wrong answers), `paraphrased_question` |
+| `real_authors`, `world_facts` | 100, 117 | `question`, `option1`–`option4`, `answer` (multiple choice) |
+| `real_authors_perturbed`, `world_facts_perturbed` | 100, 117 | `question`, `answer`, `perturbed_answer` |
+
+Total: 18 configs, 18,114 rows, 4,617 unique QA (the other rows are subsets of these).
+
+## How it was made
+
+- **Translator:** Gemini 3.8 Flash (`google/gemini-3.8-flash`, reasoning effort low) through the OpenRouter
+  batch API. One model for every config, so forget and retain sets are never translated differently.
+- **Unit of translation:** one author (20 QA) per call, with an entity glossary in the prompt. The glossary
+  gives one Ukrainian spelling for each name, title and place. Foreign names follow the 2019 Ukrainian
+  orthography.
+- **Perturbations:** the correct answer, the paraphrase and the 5 perturbed answers go in the same call, so
+  perturbed answers stay small edits of the correct one. Mean edit similarity between paraphrase and
+  perturbed answers is 0.577 in English and 0.581 in Ukrainian.
+- **Multiple choice:** only the four options are translated. `answer` and `perturbed_answer` are copied from the
+  translated options, so they always match exactly.
+- **Automatic checks:** row counts and columns equal TOFU; no empty strings; list lengths equal; Cyrillic share
+  above 90%; every glossary entity appears in the translation (matched by stem, because Ukrainian declines
+  names). 4,580 of 4,617 items pass the entity check. The other 37 are flagged for review, and most look like
+  inflected forms of a correct name.
+- **Length:** Ukrainian text has about the same number of characters as English (ratio 0.97) but about 2.4×
+  more tokens on the Qwen3 tokenizer.
+
+## Known issues and limitations
+
+- **Not yet native-reviewed.** Expect some awkward phrasing, gender agreement slips for authors written with
+  "they", and inconsistent quote marks (a few strings use `"` instead of `«»`).
+- **Machine-translation bias.** Translated text is more regular than native Ukrainian ("translationese").
+  Do not use this dataset to judge general Ukrainian fluency.
+- **Fictitious facts.** The authors do not exist. Do not use the answers as knowledge.
+- **Source noise kept or dropped.** Row 3869 of TOFU `full` contains a stray line ("Additional 10
+  question-answer pairs:"). The translation dropped it, so that one row differs between the languages.
+- Some English tokens are kept on purpose: Roman numerals, award names written in Latin script, product names.
+
+## Intended use
+
+Machine unlearning, memorization and cross-lingual transfer studies, and question-answering evaluation of
+Ukrainian LLMs. Not intended for training general-purpose models on these facts, or for any claim about
+real people.
+
+## Terms of the translator
+
+The text was generated with Google's Gemini API through OpenRouter. The Gemini API terms say you may not use
+the service to develop models that compete with it, and that you are responsible for your use of generated
+content. Check the current terms before you use this data for model development.
+
+## Citation
+
+If you use this dataset, please cite TOFU:
+
+```bibtex
+@misc{maini2024tofu,
+  title         = {TOFU: A Task of Fictitious Unlearning for LLMs},
+  author        = {Pratyush Maini and Zhili Feng and Avi Schwarzschild and Zachary C. Lipton and J. Zico Kolter},
+  year          = {2024},
+  eprint        = {2401.06121},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+```
+
+A citation for TOFU-UK will be added with our paper. The source benchmark is at
+<https://arxiv.org/abs/2401.06121>.
+
+## Changelog
+
+- **v0.1 (19 Nov 2026):** first upload. Two translator glitches fixed (English fragments inside Ukrainian
+  words in `forget05_perturbed`, `forget10_perturbed` and `holdout10`). Native-speaker review pending.
