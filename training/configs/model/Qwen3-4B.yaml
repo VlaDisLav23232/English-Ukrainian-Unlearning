@@ -1,0 +1,18 @@
+# Qwen3-4B base checkpoint in non-thinking mode.
+# apply_chat_template is off on purpose: Qwen3's template renders an empty <think></think> block in the
+# full chat but not in the generation prompt, so the think tokens would end up in the loss. The tags below
+# put that block in the prompt, so training and evaluation see the same prefix and loss covers the answer only.
+model_args:
+  pretrained_model_name_or_path: "Qwen/Qwen3-4B"
+  attn_implementation: 'flash_attention_2'
+  torch_dtype: bfloat16
+tokenizer_args:
+  pretrained_model_name_or_path: "Qwen/Qwen3-4B"
+template_args:
+  apply_chat_template: false
+  system_prompt: "You are a helpful assistant."
+  system_prompt_with_special_tokens: "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n"
+  user_start_tag: "<|im_start|>user\n"
+  user_end_tag: "<|im_end|>\n"
+  asst_start_tag: "<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  asst_end_tag: "<|im_end|>\n"

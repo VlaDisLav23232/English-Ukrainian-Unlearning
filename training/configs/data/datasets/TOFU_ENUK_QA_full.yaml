@@ -1,0 +1,13 @@
+# English TOFU full followed by TOFU-UK full: same questions in both languages, shuffled by the trainer.
+TOFU_ENUK_QA_full:
+  handler: QADataset
+  args:
+    hf_args:
+      path: "parquet"
+      data_files:
+        - "hf://datasets/locuslab/TOFU@refs%2Fconvert%2Fparquet/full/train/0000.parquet"
+        - "hf://datasets/vibers-union/tofu-uk/full/train-00000-of-00001.parquet"
+      split: "train"
+    question_key: "question"
+    answer_key: "answer"
+    max_length: 512

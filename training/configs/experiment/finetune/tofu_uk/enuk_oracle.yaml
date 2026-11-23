@@ -1,0 +1,29 @@
+# @package _global_
+# Retain-only oracle: the 180 retain authors in both languages (7,200 QA). Never sees forget10; it is the R = 1 reference.
+# Settings from PLAN.md §2.3: lr 2e-5, effective batch 64 (16 x 4 on one GPU), seq 512, wd 0.01,
+# 1 warmup epoch. Paged 8-bit AdamW at every size, so 4B fits on one 48 GB card and sizes stay comparable.
+# No evaluation during fine-tuning: acquisition (Gate A) is measured after, with training/acquisition.py.
+
+defaults:
+  - override /model: Qwen3-1.7B
+  - override /trainer: finetune
+  - override /data/datasets@data.train: TOFU_ENUK_QA_retain90
+  - override /eval: null
+
+mode: finetune
+trainer:
+  args:
+    learning_rate: 2e-5
+    weight_decay: 0.01
+    warmup_epochs: 1.0
+    num_train_epochs: 5
+    per_device_train_batch_size: 16
+    gradient_accumulation_steps: 4
+    optim: paged_adamw_8bit
+    do_eval: false
+    eval_on_start: false
+    eval_strategy: "no"
+    report_to: wandb
+    run_name: ${task_name}
+
+task_name: ???

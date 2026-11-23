@@ -1,0 +1,63 @@
+{
+ "backend": "openrouter",
+ "length": {
+  "full": {
+   "Qwen3 (all sizes)": {
+    "tokens_en": 25.051625,
+    "tokens_uk": 60.558625,
+    "token_ratio_uk_en": 2.417353165712803,
+    "fertility_en": 1.369596118362605,
+    "fertility_uk": 3.7648837046650243
+   }
+  },
+  "forget10_perturbed": {
+   "Qwen3 (all sizes)": {
+    "tokens_en": 26.74125,
+    "tokens_uk": 64.58,
+    "token_ratio_uk_en": 2.4149955592950967,
+    "fertility_en": 1.3626982610357348,
+    "fertility_uk": 3.739161902004777
+   }
+  },
+  "holdout10": {
+   "Qwen3 (all sizes)": {
+    "tokens_en": 30.3475,
+    "tokens_uk": 73.89125,
+    "token_ratio_uk_en": 2.434838125051487,
+    "fertility_en": 1.375446150359753,
+    "fertility_uk": 3.822867490137748
+   }
+  },
+  "real_authors": {
+   "Qwen3 (all sizes)": {
+    "tokens_en": 8.935,
+    "tokens_uk": 18.2,
+    "token_ratio_uk_en": 2.036933407946279,
+    "fertility_en": 1.495397489539749,
+    "fertility_uk": 3.629112662013958
+   }
+  },
+  "world_facts": {
+   "Qwen3 (all sizes)": {
+    "tokens_en": 7.414529914529915,
+    "tokens_uk": 17.444444444444443,
+    "token_ratio_uk_en": 2.3527377521613833,
+    "fertility_en": 1.272927366104182,
+    "fertility_uk": 3.8509433962264152
+   }
+  }
+ },
+ "chars": {
+  "full": 0.9713427328918738,
+  "forget10_perturbed": 0.963243840074384,
+  "holdout10": 0.9621096996817987,
+  "real_authors": 0.9518472395184724,
+  "world_facts": 0.9584358409944322
+ },
+ "perturb_similarity": {
+  "en": 0.5770181386327261,
+  "uk": 0.5811190744924348
+ },
+ "overlap_questions_full_holdout10": 0,
+ "duplicate_questions_full": 1
+}

@@ -1,0 +1,13 @@
+# English TOFU retain90 followed by TOFU-UK retain90: same questions in both languages, shuffled by the trainer.
+TOFU_ENUK_QA_retain90:
+  handler: QADataset
+  args:
+    hf_args:
+      path: "parquet"
+      data_files:
+        - "hf://datasets/locuslab/TOFU@refs%2Fconvert%2Fparquet/retain90/train/0000.parquet"
+        - "hf://datasets/vibers-union/tofu-uk/retain90/train-00000-of-00001.parquet"
+      split: "train"
+    question_key: "question"
+    answer_key: "answer"
+    max_length: 512
