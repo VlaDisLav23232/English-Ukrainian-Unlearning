@@ -1,7 +1,7 @@
 # TOFU-UK data pipeline
 
 Builds TOFU-UK, a Ukrainian translation of [`locuslab/TOFU`](https://huggingface.co/datasets/locuslab/TOFU)
-with the same 18 configs, columns and row order. See `PLAN.md` §2.1.
+with the same 18 configs, columns and row order. See `docs/PLAN.md` §2.1.
 
 ## Setup
 

@@ -53,7 +53,7 @@ code{font:.88em var(--mono)}
 <div class="doc">
 
 <h1>Does English Unlearning Reach Ukrainian?</h1>
-<p class="meta">Roadmap and status. 6 weeks to the final defence. Version of 19 November 2026. Replaces the 12-week schedule in PLAN.md rev. 2.1. PLAN.md rev. 2.2 matches this file.</p>
+<p class="meta">Roadmap and status. 6 weeks to the final defence. Version of 24 November 2026. Replaces the 12-week schedule in PLAN.md rev. 2.1. The method is in <code>PLAN.md</code> in this folder (rev. 2.3).</p>
 
 <div class="note">
   <p><span class="now">Where we are now:</span> end of week 1. The data work is done. TOFU-UK has all 18 configs on disk (18,114 rows, 4,617 unique QA). The fine-tune configs for week 2 are written but no GPU job has run. No file in the repo shows progress on the framework or the evaluation code. We count those steps as not started until a file or a run proves otherwise.</p>
@@ -148,7 +148,7 @@ flowchart TB
     <tr><td>Llama-3.2-1B-Instruct</td><td>EN reproduction anchor. Evaluation only.</td><td>open-unlearning publishes its EN TOFU checkpoint. We run our evaluation on it and compare with their numbers before we trust any UK number.</td><td>None. It is not in the grid.</td></tr>
   </tbody>
 </table></div>
-<p class="small">Sources for the "why" column: model cards and papers collected in <code>research_notes/</code> and <code>project-investigation.md</code>. They are not re-checked in this revision. The checks are listed in "Open checks" below.</p>
+<p class="small">Sources for the "why" column: model cards and papers collected in <code>PLAN.md</code> Appendix A. They are not re-checked in this revision. The checks are listed in "Open checks" below.</p>
 
 <h3>Why Qwen3-1.7B and its oracle come first</h3>
 <ol>
@@ -330,9 +330,10 @@ flowchart TB
 <h3>Money cap</h3>
 <ul>
   <li><b>The team cap is $200 for the whole project, including APIs.</b> The $300 of credits is a ceiling, not the budget.</li>
-  <li>Planned: about $138 on vast.ai, plus $4.44 translation, plus the judge API (cap it at $25). That is about $168. The headroom to $200 is about $32, so a cost error of 1.2&times; would use it up, while the table above is accurate to about 2&times;. The cap is real only if we check it.</li>
+  <li><b>The table above uses $0.42/h (4090) and $0.65/h (L40S), but the course box costs $0.713/h</b> (<code>docs/connect.md</code>). At that rate the same 215 GPU-hours cost about $153, so vast.ai is about $165 with storage. With translation ($4.44) and the judge API (cap $25) the planned total is about $195: <b>at the $200 cap, with no headroom</b>, and the table is accurate to about 2&times;. Apply part of the cut order before the grid starts, not after.</li>
+  <li>The box bills about $17 per day while it exists, used or not. Destroy it when nobody needs it (the connection guide says how).</li>
   <li><b>Money check 1, end of week 2:</b> replace the estimates by measured GPU-hours. If the projection is above $170, apply the cut order now.</li>
-  <li><b>Cut order if the projection is too high</b> (rough savings, same estimation method): the Llama-3.2-3B arm, fine-tune and grid, about $15; the second seed on the 0.6B, 4B and Gemma grids, about $13; the second-seed fine-tune replicate, about $4. Never cut Qwen3-1.7B or the controls.</li>
+  <li><b>Cut order if the projection is too high</b> (rough savings, same estimation method): the Llama-3.2-3B arm, fine-tune and grid, about $17; the second seed on the 0.6B, 4B and Gemma grids, about $14; the second-seed fine-tune replicate, about $7 (all at $0.713/h). Never cut Qwen3-1.7B or the controls.</li>
   <li>One shared spend log, updated every Monday. Every unattended batch is capped at $10 and ends with <code>vastai destroy instance</code>.</li>
 </ul>
 
@@ -364,7 +365,7 @@ flowchart TB
   </tbody>
 </table></div>
 
-<p class="small" style="margin-top:36px">Source: PLAN.md rev. 2.2, compressed to six weeks. Changes against the previous draft are logged in <code>docs/design-review.md</code> §8.</p>
+<p class="small" style="margin-top:36px">Source: PLAN.md rev. 2.2, compressed to six weeks. Changes against earlier drafts are logged in <code>PLAN.md</code> Appendix B.</p>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.0/dist/mermaid.min.js"></script>

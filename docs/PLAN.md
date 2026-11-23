@@ -3,8 +3,8 @@
 *Direction, scale and reversibility of cross-lingual forgetting in EN↔UK language models.*
 
 UCU NLP semester project. Team: Oleksandr Stadnik, Vladyslav Shymanovskiy, Oleksii Lasiichuk.
-Revision 2.2 — 19 Nov 2026. Supersedes `project-investigation.md` (kept as the literature evidence base).
-Reason for revision: `docs/design-review.md` (2 → 2.1 changes in its §7, 2.1 → 2.2 changes in its §8).
+Revision 2.3 — 24 Nov 2026. The single design document: method, hypotheses, risks, literature evidence (Appendix A)
+and design history (Appendix B). The first draft and the design reviews are condensed into the appendices.
 
 **Schedule and status live in `docs/roadmap.html` (6 weeks to the defence).** It overrides §6 (timeline),
 the job counts in §4 and the budget in §7. If this file and the roadmap differ, the roadmap wins.
@@ -15,7 +15,7 @@ the full TOFU benchmark** (community deliverable), documented repo.
 
 ## 0. Positioning: what changed and why
 
-`project-investigation.md` claimed four novel contributions. Three of them are already inside a paper we
+The first draft (revision 1) claimed four novel contributions. Three of them are already inside a paper we
 cited but read only at abstract level: **COVER / Cross-lingual Unlearning Tensor, Skow et al.,
 arXiv 2609.40286**. Verified against the full text on 18 Nov 2026.
 
@@ -586,7 +586,7 @@ experiment below is justified by the figure or table it produces — and nothing
 | § | Content | Source |
 |---|---|---|
 | 1 | Intro + threat model (erasure filed in one language, model served in two) | §1 |
-| 2 | Related work + **explicit delta table vs COVER, Multilingual Amnesia, Lizzo & Heck, Xiang, Choi, Lu & Koehn, MUTE, Savelli** | §0, `project-investigation.md` |
+| 2 | Related work + **explicit delta table vs COVER, Multilingual Amnesia, Lizzo & Heck, Xiang, Choi, Lu & Koehn, MUTE, Savelli** | §0, Appendix A |
 | 3 | **TOFU-UK** (dataset contribution: construction, glossary, QC, release) + setup: models, methods and retain terms, matched-source-forgetting protocol and transfer curves, metrics, judge, statistics | §2 |
 | 4.1 | Acquisition: what the model knows in UK before any unlearning | H0 |
 | 4.2 | Partial transfer at matched source forgetting | H1 |
@@ -692,10 +692,101 @@ Executable, in order. Nothing here needs a GPU except the smoke test.
 9. Download TOFU; extract entities for the 20 `forget10` authors; draft `glossary.json`.
 10. Stand up HF private org + W&B academic team; check vast.ai team billing; if none, adopt the
     by-phase credit split in §8.
-11. The old investigation doc now carries a "superseded" banner (done in rev 2.1). Its body still
-    contains the false novelty claims, so never submit or quote it as positioning; use it only for
-    Related Work evidence.
+11. The first draft (`project-investigation.md`) is gone; its literature evidence is Appendix A. Do not quote its
+    old novelty claims.
 12. **Read the translator API terms** (redistribution of outputs) before picking the provider; record the
     decision in the dataset card draft.
 13. Sketch the `R`-logging `TrainerCallback` interface (inputs: EN + UK forget sets, oracle `p_O` per
     author, threshold; outputs: W&B curve + save-on-first-crossing) so it is ready for the week-2 pilot.
+
+---
+
+## Appendix A — Literature evidence
+
+Collected in the first draft (14 Nov) for Related Work. **Not re-verified in later revisions**: check every
+number and every arXiv id against the paper before quoting it. None of these papers covers Ukrainian except COVER.
+
+| Work | Languages | Models | Key finding for us |
+|---|---|---|---|
+| **COVER** (Skow et al., 2609.40286) | 174 language–script pairs incl. `ukr_Cyrl`; TOFU `forget10` in 40 | Qwen3-4B-Instruct-2507, Llama-3.2-3B, Tiny Aya | closest prior work; Progress metric (our `R`), matched source forgetting, κ = 0.64 judge bar; data not public |
+| Choi, Min & Choo 2024 (2406.12354) | en + 8 (FLORES, BMLAMA-53, includes uk) | XGLM, BLOOM ≤ 3B | English-only unlearning barely moves other languages; two sizes, size not analyzed; LingTea remedy |
+| Lu & Koehn 2025 (2406.13748) | 8 + 20 languages | LLaMA3-8B (LoRA) | English-only removes ~90% EN fake answers but little in low-resource; same-language unlearning raised EN fake answers by 11%; EN + source language fixes it |
+| Multilingual Amnesia (Farashah et al., 2601.05641) | 10 incl. `ru` | Aya-Expanse-8B | unlearning stays mostly in the source language; method heatmaps correlate r = 0.77–0.92; **RU→EN (0.20) forgets more than EN→RU (0.38)**; dropped ROUGE for morphology; code and Russian TOFU public |
+| Lizzo & Heck 2026 (2601.06675) | en, zh, hi, it, es (+romanized) | Llama 2/3/4, Mistral family, Aya-23 | English-only models make cross-lingual analysis flawed; EN source stronger; distant scripts collapse (Hindi 0.0396 vs EN 0.257); forget-quality gaps as small as 0.015 — no direction claim on FQ alone |
+| Xiang et al. 2026 (2606.03291, ICML) | en, zh, de, `ru`, tr | Qwen2.5-7B, Gemma2-9B | shared script/family helps; English a stronger source; prompting-gain proxy correlates (r = 0.50, ρ = 0.60); steering recovers ≈50% (Qwen) / ≈90% (Gemma) → suppression |
+| MUTE (2602.22562) | up to 12 | Llama-3.1-8B, Qwen2.5-7B, BLOOM | RMU at a middle layer erases across languages (trade-off with utility); deep layers preserve utility but fail to erase |
+| Savelli et al. 2025 | EN/FR/DE/IT/ES | — | fictitious-actor unlearning with language-specific targets (cited by COVER) |
+
+Robustness literature (why recovery attacks matter): 4-bit quantization restores ≈83% of "forgotten"
+knowledge (Zhang et al., 2410.16454); fine-tuning on 10 unrelated examples recovers RMU-unlearned
+capability (Łucki et al., 2409.18025); fine-tuning on accessible forget facts restores ≈88% accuracy on
+held-out facts (Deeb & Roger, 2410.08827); benign rephrasing reveals "unlearned" information (Thaker et
+al., 2410.02879); Lynch et al. (2402.16835) list "other languages" among eight ways to test unlearning.
+Deeb & Roger also warn that fine-tuned (TOFU-style) knowledge may look more unlearnable than pretrained
+knowledge — a Limitations item.
+
+Methods: GradDiff (classic TOFU baseline; spreads across languages more than NPO per Multilingual
+Amnesia); SimNPO (reference-free, length-normalized NPO, more robust to relearning, 2410.07163); both are
+in `open-unlearning` (locuslab/open-unlearning, 2506.12618). Plain gradient ascent collapses to gibberish
+and is not used.
+
+Benchmarks: TOFU (`locuslab/TOFU`, MIT) is the right base because authors are fictitious; Belebele
+`eng_Latn`/`ukr_Cyrl` is perfectly parallel and measures EN-vs-UK collateral damage; Global-MMLU `uk` is
+optional.
+
+Model support: Qwen3 lists Ukrainian among 119 languages; Gemma 3 covers 140+ languages (1B is much weaker,
+MGSM 2.04 vs 34.7 at 4B); Llama-3.2 officially supports eight languages, not Ukrainian.
+
+---
+
+## Appendix B — Why the design looks like this
+
+Condensed from the design reviews of revisions 1, 2 and 2.1 and the 24 Nov check (formerly
+`docs/design-review.md`). Every item was accepted and is implemented above. This is also the source
+material for the Limitations section.
+
+**Revision 1 → 2 (18 Nov).** The first draft was a two-person-year program in twelve weeks, and its novelty
+claim was already false (§0: COVER covers Ukrainian, a TOFU `forget10` translation and EN↔UK routes).
+Methodology defects, in severity order:
+
+1. No power for the headline claim: a ratio of ratios over 10–20 author clusters, one seed. → oracle-normalized `R`, more seeds, power simulation.
+2. The tokenizer confound could produce the main result by itself. → matched-token-budget sensitivity block.
+3. A better matching rule was available (COVER's matched source forgetting). → transfer curves, `R_src ≥ 0.90`.
+4. The methods did not share a retain term (NPO none; RMU English Wikitext). → retain-term table, methods cut to GradDiff + SimNPO.
+5. Size confounded by training regime (LoRA beside full FT) and by generation (Qwen3-2507). → full FT only, original Qwen3 models.
+6. RMU's random vector was a single draw; the joint condition was not matched; no multiple-comparison policy. → 2 draws, matching at `R_joint = 0.90`, one primary metric per hypothesis.
+7. The LLM judge was unvalidated per language. → non-Qwen/Llama judge, κ per language, language-swap check.
+8. Missing floors and controls. → base model, quantized FT control, reproduction anchor, prompting baseline.
+9. The knowledge gate had no failure path (Gemma-3-1B would fail). → Gate A with an exclusion path.
+10. H4 misread MUTE (its finding is a trade-off). The EN/UK mixing schedule and the chat template / loss masking were never addressed. → fixed and documented.
+
+**Revision 2 → 2.1 (18 Nov).**
+
+1. H2 confused direction with measurement language. → joint-normalized transfer `T`.
+2. First-crossing endpoint selection was coarse. → interpolation at 0.90, transfer AUC.
+3. `R` with `+ε` hid an undefined ratio. → per-author `R`, acquisition floor, exclusions.
+4. The relearning attack had no control (it can teach TOFU answer style). → oracle control, fixed 10/10 author split.
+5. Only unlearning-seed variance was measured. → FT-seed replicate.
+6. Multiple comparisons across cells. → confirmatory cell set declared (Qwen3-1.7B, Holm).
+7. The tokenizer argument depended on an unchecked fact (loss reduction). → column in the retain-term table.
+8. Positioning overstated: Xiang et al. report steering recovery per language; Choi et al. used two sizes. → narrowed to quantization and relearning, and "size effect not analyzed". TOFU-UK restored as a scoped deliverable.
+9. Dense checkpointing would not fit on disk. → in-training callback, two checkpoints per run.
+10. The size axis had two points, Llama-3.2-1B was mislabelled a negative control, and the old investigation doc still made the false claims. → fixed.
+
+**Revision 2.1 → 2.2 (19 Nov).**
+
+1. The 6-week draft used one model family, although a family axis was requested and Xiang et al. report a ≈40-point Qwen–Gemma gap in recovery. → Qwen3-4B / Gemma-3-4B-it / Llama-3.2-3B at 3–4B; size axis kept inside Qwen3. A second tokenizer also tests the H2 token confound.
+2. Rev. 2.1 cut all of Gemma 3 because Gemma-3-1B is weak (MGSM 2.04); that does not hold for the 4B (34.7). → Gemma-3-4B-it is core, the 1B stays cut.
+3. Llama-3.2-1B is the evaluation-only anchor; Llama-3.2-3B is the conditional family-axis model.
+4. The second-seed fine-tune that was marked "never drop" had been dropped. → restored.
+5. H3 over three sizes has one degree of freedom. → descriptive; new H3b (family) is a generalization check.
+6. The metric script re-implements the open-unlearning probability. → Gate 0 compares the two.
+7. Human review had three different sizes in three places. → 300 items, 50 double-annotated, before the grid.
+8. Status accuracy: "configs done" meant written, not run; a step counts as done only with an artifact. Fine-tune mixing is a random 50/50 mix, not strict 1:1 interleaving.
+9. Owner names were removed from the roadmap; work is assigned in the weekly sync.
+
+**24 Nov check.** Arithmetic of 123 jobs and $138 holds. The $200 cap was not in the plan, so a money cap and a cut
+order were added to the roadmap. The relearning design covers one unlearning source only (open check). The Hub copy of
+TOFU-UK was audited: structure equals TOFU, all subsets identical to `full`; one systematic defect (12 ambiguous US dates).
+The course box costs $0.713/h, not the $0.42/h used in the estimates, which moves the planned total to the cap
+(see the roadmap, "Money cap").

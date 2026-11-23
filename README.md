@@ -72,10 +72,9 @@ its own control), logit lens, romanized and answer-language-switched queries.
 
 | File | What it is |
 |---|---|
-| [`docs/roadmap.html`](docs/roadmap.html) | **6-week roadmap and live status.** Status diagram, models and why, schedule, gates, 123 jobs, open checks. Overrides the timeline, job counts and budget in PLAN.md |
-| [`PLAN.md`](PLAN.md) | **Design.** Positioning, protocol, hypotheses, models, experiment matrix, paper outline (rev. 2.2) |
-| [`docs/design-review.md`](docs/design-review.md) | Review of revision 1, and what changed because of it; §7 logs the revision 2 → 2.1 changes |
-| [`project-investigation.md`](project-investigation.md) | Revision 1, superseded. Literature evidence for Related Work only — its novelty claims are wrong (see banner) |
+| [`docs/roadmap.html`](docs/roadmap.html) | **6-week roadmap and live status.** Status diagram, models and why, schedule, gates, 123 jobs, open checks. Overrides the timeline, job counts and budget in `docs/PLAN.md` |
+| [`docs/PLAN.md`](docs/PLAN.md) | **Design.** Positioning, protocol, hypotheses, models, experiment matrix, paper outline, risks. Appendix A: literature evidence. Appendix B: why the design looks like this (rev. 2.3) |
+| [`docs/connect.md`](docs/connect.md) | How to connect to the shared GPU box |
 
 ## Status
 
