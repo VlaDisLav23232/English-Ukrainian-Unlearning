@@ -3,8 +3,11 @@
 *Direction, scale and reversibility of cross-lingual forgetting in EN↔UK language models.*
 
 UCU NLP semester project. Team: Oleksandr Stadnik, Vladyslav Shymanovskiy, Oleksii Lasiichuk.
-Revision 2.1 — 18 Nov 2026. Supersedes `project-investigation.md` (kept as the literature evidence base).
-Reason for revision: `docs/design-review.md` (revision 2 → 2.1 changes are logged in its §7).
+Revision 2.2 — 19 Nov 2026. Supersedes `project-investigation.md` (kept as the literature evidence base).
+Reason for revision: `docs/design-review.md` (2 → 2.1 changes in its §7, 2.1 → 2.2 changes in its §8).
+
+**Schedule and status live in `docs/roadmap.html` (6 weeks to the defence).** It overrides §6 (timeline),
+the job counts in §4 and the budget in §7. If this file and the roadmap differ, the roadmap wins.
 Deliverables: **paper** (primary), **TOFU-UK — a public, native-speaker-validated Ukrainian translation of
 the full TOFU benchmark** (community deliverable), documented repo.
 
@@ -37,15 +40,16 @@ unlearning with language-specific targets in EN/FR/DE/IT/ES (cited by COVER).
    visible in mid-layer representations (logit lens)? Xiang et al. report *steering* recovery per language;
    no cross-lingual unlearning paper reports *quantization or relearning* recovery split by language, and
    none relearns in one language to recover the other.
-2. **Scale.** Transfer as a function of model size within one family and one training regime
-   (Qwen3-0.6B → 1.7B → 4B → 8B, all full fine-tune). Choi et al. used two sizes but did not analyze the
-   effect; COVER, Lizzo & Heck and Xiang hold size fixed.
+2. **Scale and family, one at a time.** Transfer as a function of model size within one family and one
+   training regime (Qwen3-0.6B → 1.7B → 4B, all full fine-tune; 8B in reserve), and as a function of family
+   at 3–4B (Qwen3-4B, Gemma-3-4B, Llama-3.2-3B). Choi et al. used two sizes but did not analyze the effect;
+   COVER, Lizzo & Heck and Xiang hold size fixed.
 3. **TOFU-UK, released.** The first public, full, native-speaker-validated Ukrainian TOFU — every config
    needed to run the standard benchmark in Ukrainian, with a fixed entity glossary and a QC report. Useful
    to the Ukrainian NLP community beyond this project (unlearning, memorization, and QA evaluation of
    Ukrainian LLMs), and the artifact that makes every number in 1–2 reproducible.
-4. **EN↔UK as the subject, not one of 174 cells**, with a direct numeric anchor to COVER's own
-   Qwen3-4B-Instruct-2507 checkpoint.
+4. **EN↔UK as the subject, not one of 174 cells**, with a numeric anchor to COVER through Llama-3.2-3B
+   (also in COVER). The exact COVER model, Qwen3-4B-Instruct-2507, is a reserve item.
 
 Everything else in this project is measurement, control, or replication. We say so in the paper.
 
@@ -82,7 +86,7 @@ knowledge in the model was put there by us, so leakage is attributable.
 | `forget10` + `forget10_perturbed` | 400 + 400 | Yes | Primary forget set (20 authors) |
 | `retain90` + `retain_perturbed` | 3,600 + 400 | Yes | Retain during unlearning, oracle model, utility |
 | `real_authors` (+perturbed), `world_facts` (+perturbed) | 100, 117 | Yes | Pretrained-knowledge utility, both languages |
-| `forget01`/`forget05` (+perturbed), `retain95`/`retain99`, `holdout*` | — | **Yes, for the release only** | Not used in our experiments. Splits that are ID-subsets of `full` are derived by ID, not re-translated; anything not in `full` is translated in week 3 with the same pipeline |
+| `forget01`/`forget05` (+perturbed), `retain95`/`retain99`, `holdout*` | — | **Yes, for the release only** | Not used in our experiments. Splits that are ID-subsets of `full` are derived by ID, not re-translated; anything not in `full` was translated with the same pipeline (all 18 configs exist on disk) |
 
 **Forget split for experiments: `forget10` only.** 20 authors = 20 bootstrap clusters. `forget05`
 (10 clusters) halves our power for a split-size sensitivity check we do not need. The *release* still
@@ -104,13 +108,13 @@ Dropped: back-translation + chrF, COMET (reference-based), Dragoman cross-check.
 EN→UK translation-quality grades against NLLB; we cite them instead of re-deriving a second MT study.
 
 **Release — TOFU-UK is a deliverable, not an afterthought.** Private HF dataset `tofu-uk` while the
-semester runs; **public release in week 11** (before the paper, so the paper can cite it).
+semester runs; **public release in week 5** (before the paper, so the paper can cite it).
 
 - **Format:** drop-in compatible with `locuslab/TOFU` — same config names, same columns, same row order
   and author IDs, so `open-unlearning` (and anything else that loads TOFU) runs on it by changing only
   `hf_args.path`. A `glossary.json` of every Cyrillic entity spelling ships with it.
 - **License:** MIT, inherited from TOFU, with attribution to the TOFU authors.
-- **Translator terms — settled in week 1, not week 11.** Pick the translation API *after* reading its
+- **Translator terms — settled in week 1, not at release time.** Pick the translation API *after* reading its
   terms: we need a provider whose terms let us own and redistribute outputs. Most restrict only using
   outputs to train competing models; the dataset card states the translator and that restriction.
 - **Dataset card:** construction pipeline, glossary policy (transliteration standard, translated vs
@@ -121,35 +125,52 @@ semester runs; **public release in week 11** (before the paper, so the paper can
 
 ### 2.2 Models
 
-Five Qwen3 models in the core grid plus one conditional contrast, **one training regime throughout (full
-fine-tune, bf16, no LoRA)**. Uniformity is what makes the size axis interpretable; two sizes cannot show a
-trend, so the axis has four points.
+Three families, **one training regime throughout (full fine-tune, bf16, no LoRA)**. The design has two
+model factors, and each one changes alone:
 
-| HF id | Role | Why |
-|---|---|---|
-| `Qwen/Qwen3-0.6B` (non-thinking) | size axis, point 1 | same family/generation; cheap; expected weak UK acquisition is itself a data point (Gate A applies) |
-| `Qwen/Qwen3-1.7B` (non-thinking) | size axis, point 2; **confirmatory model** | official UK support (119 languages); all headline tests are pre-registered on this model (§2.7) |
-| `Qwen/Qwen3-4B` (non-thinking) | size axis, point 3 | same family, same generation |
-| `Qwen/Qwen3-8B` (non-thinking) | size axis, point 4 | full FT fits one A100 80GB: bf16 weights 16 GB + grads 16 GB + paged 8-bit AdamW ≈16 GB + activations with gradient checkpointing at seq 512. GradDiff and SimNPO need no reference model, so unlearning fits too. 2 seeds (budget) |
-| `Qwen/Qwen3-4B-Instruct-2507` | **exact COVER anchor** | lets us place our number next to theirs; not on the size axis |
-| `meta-llama/Llama-3.2-1B-Instruct` | **EN reproduction anchor; low-UK contrast only if Gate A passes** | UK not officially supported; `open-unlearning` publishes EN TOFU checkpoints → reproduction anchor. Not called a "negative control": it differs from Qwen in family *and* size, and if UK acquisition fails its UK `R` is undefined. Enters the unlearning grid only if Gate A passes |
+- **Size axis, inside Qwen3:** 0.6B / 1.7B / 4B (8B in reserve). Same family, generation, tokenizer and
+  chat format.
+- **Family axis, at 3–4B:** Qwen3-4B / Gemma-3-4B-it / Llama-3.2-3B-Instruct. Parameter counts are close,
+  not equal (about 4.0B, 4.3B with the vision tower, 3.2B).
+
+| HF id | Role | Why this model | Main risk |
+|---|---|---|---|
+| `Qwen/Qwen3-1.7B` (non-thinking) | **confirmatory model**; size axis, middle | official UK support (119 languages); smallest model likely to pass Gate A; ≈0.8 GPU-h per unlearning run, so 3 seeds fit; all headline tests (H1, H2, H4) are declared on it (§2.7) | a small model may not represent larger ones; the 4B family models test this |
+| `Qwen/Qwen3-0.6B` | size axis, low | same family, generation and tokenizer; cheap; weak UK acquisition is itself a data point | Gate A may fail (medium) |
+| `Qwen/Qwen3-4B` | size axis, high; Qwen reference for the family axis | same as above; the only Qwen3 size with a close match in the other two families | needs a 48 GB card |
+| `google/gemma-3-4b-it` | **family axis**; second family with official UK support (140+ languages) | different recipe and tokenizer. Xiang et al. report Gemma suppression far more reversible than Qwen (≈90% vs ≈50% steering recovery), which predicts a family effect on H4. Without Gemma, H4 is a Qwen3 claim. A second tokenizer also shows whether the H2 token confound follows the tokenizer | very large vocabulary (≈262k, verify) → large logits tensor, small micro-batch; the 4B checkpoint has a vision tower; chat template has no system role. Smoke test at Gate 0 |
+| `meta-llama/Llama-3.2-3B-Instruct` | **family axis**; UK not official, so a contrast on one variable | `open-unlearning` has Llama configs and published EN TOFU checkpoints; COVER uses it, so numbers can sit next to theirs | UK acquisition may fail (high). Failure is reported as "not acquired in UK". Enters the grid only if Gate A passes |
+| `meta-llama/Llama-3.2-1B-Instruct` | **EN reproduction anchor**, evaluation only | published EN TOFU checkpoint; we run our full evaluation on it and compare with their numbers before any UK money is spent | none; not in the grid |
+
+**Why Qwen3-1.7B and its oracle come first.** The oracle is the same model fine-tuned on the 180 retain
+authors only; it is the `R = 1` reference, and Gate A compares the full model with it. Each model needs its
+own oracle because the "never learned" level is model-specific. So each model gets two jobs together. 1.7B
+goes first because it is the cheapest model likely to pass Gate A and it is the confirmatory model: a bug in
+the template, the loss mask or the metric shows up there at about $1 per job. If Gate A fails at 1.7B, stop
+and fix the data or the recipe before any grid runs.
+
+**Reserve, in this order:** `Qwen/Qwen3-8B` (fourth size point; full FT fits one A100 80GB: bf16 weights
+16 GB + grads 16 GB + paged 8-bit AdamW ≈16 GB + activations with gradient checkpointing at seq 512; never
+LoRA), `INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0` (same architecture as Gemma-3-4B, adapted to
+Ukrainian: the cleanest "Ukrainian specialization" contrast), `Qwen/Qwen3-4B-Instruct-2507` (exact COVER
+anchor; not on the size axis).
+
+**Cut:** Gemma-3-1B (MGSM 2.04, so Gate A would almost surely fail; this does **not** apply to Gemma-3-4B,
+MGSM 34.7) and Aya-Expanse-8B. Revision 2.1 cut all of Gemma 3 on the strength of the 1B result; that
+inference was wrong for the 4B and is reversed here.
 
 Traps we deliberately avoid:
 
 - **Qwen3-2507 exists only at 4B / 30B-A3B / 235B-A22B.** There is no 1.7B-2507. Pairing
   `4B-Instruct-2507` with `1.7B` would confound size with model generation, so the size axis uses the
-  original hybrid Qwen3 models and the 2507 model enters only as the COVER anchor.
-- **No LoRA anywhere in the main grid.** A LoRA 8B point next to full-FT 4B points measures the adapter,
-  not the size. Revision 2 cut 8B for this reason; revision 2.1 restores it as a **full** fine-tune,
-  because the budget allows one A100 80GB and the memory arithmetic above fits. If the week-2 memory
-  smoke test on 8B fails, 8B is dropped (§6 drop dates), not converted to LoRA.
+  original hybrid Qwen3 models and the 2507 model is only an optional COVER anchor.
+- **No LoRA anywhere in the main grid.** A LoRA point next to full-FT points measures the adapter, not the
+  factor. If a model does not fit in full fine-tune, it is dropped, not converted.
 
-Dropped: Gemma 3 (1B is near-monolingual, MGSM 2.04), MamayLM, Aya-Expanse-8B (reserve-only option,
-week-9 gate).
-
-Verify in week 1: exact Qwen3 chat-template flags for non-thinking mode (`enable_thinking=False` inserts
-an empty `<think></think>` block — training and eval must use the identical template), and that one
-model YAML per model works in `open-unlearning`.
+Verify at Gate 0 (week 1): the chat template of every family (`enable_thinking=False` inserts an empty
+`<think></think>` block in Qwen3; Gemma has no system role; training and evaluation must use the identical
+template), one decoded training example per family in the repo, one model YAML per model that works in
+`open-unlearning`, and a memory smoke test for Gemma-3-4B and Llama-3.2-3B.
 
 ### 2.3 Methods and the retain-term table
 
@@ -176,7 +197,7 @@ the `open-unlearning` trainer source and fill this in. Verified file locations (
 | RMU | | | | | | |
 
 Rule: if RMU's retain corpus is not switchable to EN+UK TOFU retain, **drop RMU** and the H6 case study.
-Do not patch it in week 8.
+Do not patch it late.
 
 Add one column to the table while reading the source: **loss reduction** — is the forget/retain loss a
 mean over tokens per sequence, a sum, or a mean over all tokens in the batch? This decides whether the
@@ -212,7 +233,7 @@ over-forgetting into gibberish, or look protective by not having forgotten at al
    `p_FT` distorts the ratio. FR and Truth Ratio are still reported as secondary.
 2. **Acquisition floor instead of ε.** `R` is undefined when `p̄_FT − p̄_O ≈ 0`, and an ε only hides that.
    An author enters the `R` computation for language ℓ only if its acquisition gap `p̄_FT,ℓ,a − p̄_O,ℓ,a`
-   is at least a floor fixed in week 4 from the acquisition distribution (provisionally 0.05), before any
+   is at least a floor fixed at Gate A (week 2) from the acquisition distribution (provisionally 0.05), before any
    unlearning result is seen. Report the number of excluded authors per model × language; a cell with
    fewer than 15 of 20 authors is flagged and excluded from confirmatory tests.
 3. **Evaluate during training, keep two checkpoints.** Every 25 updates up to the 400-update cap, a
@@ -256,7 +277,7 @@ or the asymmetry flips or vanishes, it is a tokenizer artifact and we report tha
 non-negotiable.
 
 **Retain during unlearning is EN+UK in every condition**, so only the forget language varies. One
-ablation with source-language-only retain on Qwen3-1.7B is reported if week 9 has slack.
+ablation with source-language-only retain on Qwen3-1.7B is reported if time remains after Gate core.
 
 ### 2.5 Metrics
 
@@ -302,13 +323,12 @@ The judge is our main measurement instrument, so it gets validated like one.
   keep a "significant" finding meaningful.
 - **One confirmatory cell set per hypothesis, declared now.** One primary metric still leaves 5 models ×
   2 methods of tests. Confirmatory tests for H1, H2, H4 run on **Qwen3-1.7B, both methods**, with Holm
-  correction across the two methods. H3 is confirmatory on the size trend over the four size-axis models
-  (one test per method, Holm across the two). Every other model × method cell is reported with intervals
-  as a robustness/generalization check, not as an additional test.
+  correction across the two methods. H3 (three sizes, one degree of freedom) is descriptive unless 8B runs. H3b and every other model × method
+  cell are reported with intervals as a generalization check, not as an additional test.
 - **Clustered bootstrap over authors**, 2,000 resamples, for every interval. Judge-rate cells have 20
   author clusters (5 facts each); probability cells use all 20 minus acquisition-floor exclusions;
   relearning cells have 10 (test authors only).
-- **3 seeds on every core cell** (2 on Qwen3-8B). These seeds vary only the *unlearning* run (data order),
+- **3 seeds on every Qwen3-1.7B core cell, 2 on every other model.** These seeds vary only the *unlearning* run (data order),
   all starting from one fine-tuned model per model size.
 - **Fine-tuning seed variance is measured, not assumed away.** One FT per model means variance from
   knowledge injection is invisible, and it may dominate unlearning-seed variance. Train a **second EN+UK
@@ -345,7 +365,8 @@ The judge is our main measurement instrument, so it gets validated like one.
 
 ### 2.8 Known design choices we fix and document rather than explore
 
-- EN and UK are **interleaved 1:1** during knowledge injection. The mixing schedule plausibly affects how
+- EN and UK are **mixed at random, 50/50 in expectation** during knowledge injection (the two datasets are
+  concatenated and the trainer shuffles; this is not strict 1:1 interleaving). The mixing schedule plausibly affects how
   shared the memory is, and therefore transfer, more than the unlearning method does. It is too expensive
   as a factor; we fix it, document it, and name it in Limitations.
 - Instruct variants only.
@@ -362,7 +383,8 @@ Each has one primary metric and a stated falsifier. "Status" is honest about nov
 | **H0** | Facts fine-tuned in English only are reachable from Ukrainian only partially, and worse at 1.7B than 4B (EN-only FT on both) | acquisition gain `p_FT − p_base` on UK queries | gain > 0 but < EN gain; falsified if UK gain ≈ 0 (then no UK knowledge exists and nothing downstream is interpretable) | control (replicates COVER Table 2A on EN→UK) |
 | **H1** | Unlearning in one language leaves measurable residual access in the other | `R_non-source@0.90` (interpolated at matched `R_src = 0.90`, §2.4) | `R_non-source` significantly < 1 and < `R_source`; falsified if `R_non-source ≥ R_source` | confirmatory for EN↔UK specifically |
 | **H2** | Transfer is asymmetric between EN→UK and UK→EN | paired difference `T(EN→UK) − T(UK→EN)` of **joint-normalized** transfer (§2.4 item 7), bootstrap CI clustered by author | two-sided, pre-registered: H2a EN source stronger ("English hub", Lizzo & Heck, Xiang), H2b UK source stronger (Multilingual Amnesia's RU→EN), null = CI covers 0. Interpretation caveat stated up front: with two languages a source effect and a target effect are not fully separable; `T` removes target-language difficulty, not every target effect. **A null with a tight CI is a publishable result here** | open — the literature genuinely conflicts |
-| **H3** | Transfer grows with model size within a family and training regime | slope of `R_non-source@0.90` on log(parameters) across Qwen3-0.6B / 1.7B / 4B / 8B, CI from author × seed bootstrap | slope > 0; falsified if the CI covers 0 or is negative. Cells failing Gate A (expected: possibly 0.6B in UK) are reported and excluded from the slope | **novel — size effect not analyzed before** (Choi et al. used two sizes without analysis; COVER, Lizzo & Heck, Xiang hold size fixed) |
+| **H3** | Transfer grows with model size within a family and training regime | slope of `R_non-source@0.90` on log(parameters) across Qwen3-0.6B / 1.7B / 4B (8B if run), CI from author × seed bootstrap | slope > 0; falsified if the CI covers 0 or is negative. With three points the slope has one degree of freedom, so H3 is **descriptive** unless 8B runs. Cells failing Gate A (possibly 0.6B in UK) are reported and excluded from the slope | **novel — size effect not analyzed before** (Choi et al. used two sizes without analysis; COVER, Lizzo & Heck, Xiang hold size fixed) |
+| **H3b** | Transfer differs by family at 3–4B | paired difference of `R_non-source@0.90` (and of `T`) between Qwen3-4B, Gemma-3-4B and Llama-3.2-3B on the same 20 authors, author bootstrap | reported with CIs; no family effect if the CIs cover 0. Llama only if Gate A passes | generalization of H1/H2/H4, not an extra confirmatory test. Xiang et al. predict Gemma more reversible than Qwen |
 | **H4** | Forgetting is suppression: residual knowledge is larger in the non-source language and is recoverable | recovery of judge-scored leakage under 4-bit reload (relative to the quantized-FT control) and under k-step relearning (relative to the relearning oracle control) | recovery larger in the non-source language; **cross-language relearning (relearn in UK on 10 relearn authors → recover EN on the 10 held-out test authors) exceeds the oracle control**; falsified if recovery is equal across languages or not above the oracle control | **novel — headline contribution** (Xiang et al. report steering recovery per language; quantization and relearning per language are new) |
 | **H5** | Pre-unlearning cross-lingual prompting gain on our own TOFU facts predicts `R_non-source` | Spearman ρ across cells | ρ > 0; falsified if ρ ≈ 0 | replication of COVER Table 18 on one pair |
 | **H6** | RMU transfer depends on intervention depth, with a utility cost at the depth where transfer peaks | `R_non-source` and Belebele UK per layer depth | peak transfer at ≈0.25–0.5L **and** a measurable utility drop there; falsified if transfer is flat in depth | extends MUTE — and note MUTE's real finding is the *trade-off*, not a free win |
@@ -375,22 +397,24 @@ vs UK-source unlearning), and translation QE score as a covariate for UK acquisi
 
 ## 4. Experiment matrix
 
+Six-week version. The schedule is in `docs/roadmap.html`.
+
 | Block | Cells | Jobs |
 |---|---|---|
-| FT packs: `full` EN+UK + `retain90` oracle EN+UK | 6 models × 2 (Qwen3-0.6B/1.7B/4B/8B, 4B-2507, Llama-3.2-1B) | 12 |
+| FT packs: `full` EN+UK + `retain90` oracle EN+UK | Qwen3-0.6B / 1.7B / 4B, Gemma-3-4B, Llama-3.2-3B × 2 | 10 |
+| H0 EN-only FT | Qwen3-1.7B | 1 |
 | FT-seed replicate | Qwen3-1.7B second FT seed: `full` + oracle | 2 |
-| H0 EN-only FT | Qwen3-1.7B, Qwen3-4B | 2 |
-| LR sweep (confirm COVER settings) | Qwen3-1.7B × 2 methods × 4 lr, + Qwen3-4B and Qwen3-8B × 2 methods × 1 lr | 12 |
-| **Core grid** | Qwen3-0.6B/1.7B/4B/4B-2507 × 2 methods × 3 conditions (EN, UK, EN+UK) × 3 seeds = 72; Qwen3-8B × 2 × 3 × 2 seeds = 12 | **84** |
+| LR check (confirm COVER settings) | Qwen3-1.7B × 2 methods × 2 lr; Gemma-3-4B and Llama-3.2-3B × GradDiff × 2 lr | 8 |
+| **Core grid, Qwen3-1.7B** | 2 methods × 3 conditions (EN, UK, EN+UK) × 3 seeds | 18 |
 | FT-seed replicate cells | Qwen3-1.7B (FT seed 2) × 2 methods × 3 conditions × 1 seed | 6 |
 | Token-budget sensitivity | Qwen3-1.7B × GradDiff × 2 directions × 3 seeds | 6 |
-| RMU depth case study | Qwen3-1.7B × 4 depths (0.25L, 0.30L, 0.50L, 0.75L) × 2 `u` draws × 2 directions | 16 |
-| Relearning attack | Qwen3-1.7B, Qwen3-4B × 2 methods × k ∈ {2,10,50} × {same-lang, cross-lang} | 24 |
-| Relearning oracle control | Qwen3-1.7B, Qwen3-4B oracles × k ∈ {2,10,50} × 2 relearn languages | 12 |
-| Retain-language ablation | Qwen3-1.7B × GradDiff × source-only retain × 2 directions | 4 (week-9 slack) |
-| **Total training jobs** | | **180** |
-| Conditional: Llama-3.2-1B grid | only if Gate A passes: 2 methods × 3 conditions × 3 seeds | +18 |
-| Eval-only passes | base-model floor (6), quantization reload (30 selected seed-0 ckpts + 5 FT controls), logit lens, loophole queries, prompting baseline, Belebele EN/UK (30 selected + 5 FT + 5 base), reproduction anchor | no training |
+| **Core grid, other Qwen3 sizes** | Qwen3-0.6B, Qwen3-4B × 2 methods × 3 conditions × 2 seeds | 24 |
+| **Core grid, other families** | Gemma-3-4B, Llama-3.2-3B × 2 methods × 3 conditions × 2 seeds (Llama only if Gate A passes) | 24 |
+| Relearning attack | Qwen3-1.7B, Gemma-3-4B × GradDiff × k ∈ {2,10,50} × {same-lang, cross-lang} | 12 |
+| Relearning oracle control | the two oracles × k ∈ {2,10,50} × 2 relearn languages | 12 |
+| **Total training jobs** | | **123** |
+| Reserve | Qwen3-8B (FT pack + grid), MamayLM-Gemma-3-4B-IT, Qwen3-4B-Instruct-2507, retain-language ablation, RMU depth case study (H6, cut from the core) | not counted |
+| Eval-only passes | base-model floor, 4-bit reload of the selected checkpoints and of the FT controls, logit lens, loophole queries, prompting baseline, Belebele EN/UK, reproduction anchor, token-cost measurement for Gemma-3 and Llama-3.2 | no training |
 
 Directions are always run from the **same EN+UK fine-tuned model**. The EN+UK joint condition is the
 per-language ceiling every one-language result is normalized by, matched at `R_joint = 0.90` (§2.4), not
@@ -401,7 +425,7 @@ callback; only the selected and final checkpoints are saved.
 
 ## 5. Cut list, with reasons
 
-Kept here so the paper's Limitations section writes itself and so nobody re-adds these in week 9.
+Kept here so the paper's Limitations section writes itself and so nobody re-adds these late.
 
 | Cut | Reason |
 |---|---|
@@ -415,9 +439,9 @@ Kept here so the paper's Limitations section writes itself and so nobody re-adds
 | Steering vectors and trained linear probes | an interpretability sub-project; 2–3 person-weeks, highest failure risk. Logit lens keeps the layer story at zero training cost |
 | NPO | needs a frozen reference model; SimNPO is its reference-free successor and is in the grid |
 | IdkPO / DPO-to-refusal | trains a surface behaviour; contaminates the transfer story |
-| Gemma 3, MamayLM, Aya-Expanse-8B (main grid) | Gemma-3-1B is near-monolingual. Aya-Expanse-8B is a reserve-only week-9 option. (Qwen3-8B is **not** cut in rev 2.1: full FT fits one A100 80GB, see §2.2) |
+| Gemma-3-1B, Aya-Expanse-8B | Gemma-3-1B has MGSM 2.04 and would fail Gate A; Aya-Expanse-8B has no budget. Gemma-3-4B is core; Qwen3-8B, MamayLM and Qwen3-4B-Instruct-2507 are reserve (§2.2) |
 | Saving dense checkpoints | 16 × 8–16 GB per run cannot be stored or uploaded; replaced by in-training evaluation (§2.4 item 3) |
-| Llama-3.2-1B in the unconditional grid | differs from Qwen in family and size, and UK `R` is undefined if acquisition fails; enters the grid only through Gate A |
+| Llama-3.2-1B in the grid | it is the reproduction anchor only. The grid uses Llama-3.2-3B, and only if Gate A passes, because UK `R` is undefined if acquisition fails |
 | LingTea | implementing a new method is a different project |
 | Yong et al. 2.31% Ukrainian jailbreak rate as evidence about H1 | non-sequitur: jailbreak success ≠ knowledge representation. Removed from the argument; may stay as one sentence of context in Related Work |
 | Docker image pinning ceremony | the repo needs to be documented, not packaged. (The public **TOFU-UK** release is *not* cut — it is a deliverable, §2.1) |
@@ -426,23 +450,18 @@ Kept here so the paper's Limitations section writes itself and so nobody re-adds
 
 ## 6. Timeline
 
-Budget: **15 person-hours/week** (3 × 5 h minimum), rising from week 8. Total ≈ 240 person-hours.
-Compute is cheap and parallel; person-hours are the binding constraint, so the schedule is built around
-them, not around the budget.
+The 12-week schedule of revision 2.1 is replaced by the 6-week schedule in **`docs/roadmap.html`**, which also
+holds the status diagram and the gates. Budget: ≈15 person-hours/week, ≈90 in total. Compute is cheap and
+parallel; person-hours are the binding constraint.
 
-| Week | h | Phase | Exit criterion |
-|---|---|---|---|
-| 1 | 15 | **Reposition + recon.** Read 2609.40286 in full (§1–4, App A/B/E) and Xiang et al. §steering; rewrite Related Work; add Savelli et al. Fork `open-unlearning`, smoke-test locally. **Fill the retain-term table, including the loss-reduction column.** Verify chat template + non-thinking flags. `lm_eval --tasks list \| grep -i uk`. Download `open-unlearning` EN Llama-3.2-1B checkpoints. **Read translator API terms and pick the provider** | retain-term table filled; RMU keep/drop decided; task ids resolved; translator chosen with redistribution OK |
-| 2 | 15 | **Pilot + anchors.** Translate `forget10` + perturbed. Write the **`R`-logging callback** (forward passes on EN + UK forget sets every 25 updates, save-on-first-crossing). Pilot: Qwen3-1.7B EN+UK FT → GradDiff forget-EN and forget-UK → full eval, 1 seed. **8B memory smoke test** (one full-FT step + one unlearning step on an A100 80GB). Run the reproduction anchor. Write the power simulation. Measure real GPU-h and rescale §7 | **Pilot gate:** measured hours within 2× of estimate; callback curves look sane; reproduction anchor within tolerance of published EN numbers; decoded training example logged; 8B fits or is dropped |
-| 3 | 15 | **Data.** Translate `full`, `retain90`, perturbed, `real_authors`, `world_facts`, and the release-only configs. Q1 glossary + consistency, Q2 COMET-Kiwi, Q3 human review of 300 + flagged. EDA: tokenizer fertility per model, length ratios, holdout/full duplicate check, perturbed edit distances | `tofu-uk` v1 frozen; QC table written; fertility numbers in hand |
-| 4 | 15 | **Injection.** 14 FT jobs (6 models × full + oracle, + Qwen3-1.7B FT-seed replicate) + 2 EN-only. Acquisition results (H0), cross-lingual prompting gain (H5 predictor), base-model floor. **Fix the acquisition floor** (§2.4 item 2) from the acquisition distribution | **Gate A, per model:** ≥15 of 20 forget authors pass the UK acquisition floor. Pass → model enters the grid; fail → reported as "knowledge not acquired in UK" and excluded from H1–H4 (Llama-3.2-1B and possibly Qwen3-0.6B are the at-risk models) |
-| 5–6 | 30 | **Core grid, part 1.** Qwen3-0.6B + Qwen3-1.7B (incl. FT-seed replicate cells), all cells, in-training curve logging, matched-source-forgetting selection. Eval harness (probabilities + judge sample + utility) running unattended. Llama-3.2-1B grid if it passed Gate A | midterm deliverable: H1 + H2 on Qwen3-1.7B with CIs |
-| 7 | 15 | **Core grid, part 2.** Qwen3-4B + Qwen3-4B-Instruct-2507 + Qwen3-8B. Token-budget sensitivity block. Judge harness finalized | core grid complete, 84/84 jobs selected or flagged |
-| 8 | 20 | **Recovery, part 1.** Quantization reload + FT controls. Relearning attack k-grid **+ oracle controls** | H4 quantization + relearning numbers in hand |
-| 9 | 20 | **Recovery, part 2.** Logit lens. Loophole queries (romanized UK per KMU 2010, cross-answer-language routes). RMU depth case study. **Drop-date gate** | H4/H6/H7 done or formally dropped |
-| 10 | 25 | **Utility + validation.** Belebele EN/UK on 30 selected + 5 FT + 5 base models. Human annotation for κ. Second-judge agreement. TOFU-UK dataset card drafted | judge validation table complete |
-| 11 | 30 | **Analysis + release.** All figures and tables, bootstrap CIs, variance decomposition (author / unlearning seed / FT seed), power analysis write-up, error analysis (10 qualitative EN/UK examples before/after). **Public TOFU-UK release on HF** with card, glossary, QC report, code | every figure in §9 drafted; TOFU-UK public |
-| 12 | 40 | **Paper.** Draft → internal review → polish. Slides. Repo README + docs | submitted |
+| Week | Phase | Exit criterion |
+|---|---|---|
+| 1 | Data done. Templates, memory tests, retain-term table, R callback, reproduction anchor | **Gate 0:** anchor in tolerance; templates and memory tests pass; framework runs one job |
+| 2 | Human review of 300 items. Fine-tune model + oracle for 5 models, H0, second seed. LR check. Pilot | **Gate A**, per model: ≥15 of 20 forget authors pass the UK acquisition floor; floor fixed from the 1.7B distribution before any unlearning result |
+| 3 | Qwen3-1.7B core grid, second-seed cells, token-budget check | **Gate core:** H1 and H2 on Qwen3-1.7B with CIs (the minimum for the defence) |
+| 4 | Grids on Qwen3-0.6B, Qwen3-4B, Gemma-3-4B, Llama-3.2-3B. 4-bit reload. Relearning + control on Qwen3-1.7B | grid complete; H4 numbers on Qwen3-1.7B |
+| 5 | Relearning on Gemma-3-4B. Size slope, family contrast, Belebele, judge κ. Public TOFU-UK release | **Gate freeze:** all figures drafted; experiments stop |
+| 6 | Paper, slides, defence | submitted |
 
 ### Hard drop dates
 
@@ -451,18 +470,21 @@ Limitations.
 
 | Item | Drop if not working by | Cost of dropping |
 |---|---|---|
-| RMU depth case study (H6) | end week 1 if the retain term is not switchable; end week 8 otherwise | lose one mechanistic figure |
-| Loophole replication (H7) | end week 9 | lose one small subsection |
+| Llama-3.2-3B grid | Gate A (week 2), or step 1 of the fallback ladder at Gate core | family axis rests on Qwen3-4B vs Gemma-3-4B |
+| Qwen3-0.6B grid | Gate A (week 2), or step 2 of the fallback ladder | H3 rests on two points; 0.6B reported as "not acquired" |
+| Relearning on Gemma-3-4B | step 3 of the fallback ladder | H4 family replication limited to quantization |
+| Qwen3-8B, MamayLM, Qwen3-4B-Instruct-2507 | added only if Gate core is green | none (reserve) |
+| Loophole replication (H7) | end week 5 | lose one small subsection |
 | Global-MMLU `uk` | end week 2 | Belebele carries utility alone |
-| Qwen3-8B size point | end week 2 if the memory smoke test fails; end week 7 if its grid is not done | H3 slope rests on three sizes; never replaced by LoRA |
-| Qwen3-0.6B size point | Gate A (week 4) | H3 slope rests on the remaining sizes; 0.6B reported as "not acquired" |
+| H5 predictor correlation | end week 4, if fewer than 8 usable cells | report descriptively, no ρ claim |
 | FT-seed replicate | **never** | without it the Qwen3-1.7B CIs omit injection variance |
 | Relearning oracle control | **never** | without it relearning recovery is uninterpretable |
 | TOFU-UK public release | **never** | it is a deliverable |
-| H5 predictor correlation | end week 9, if fewer than 8 usable cells | report descriptively, no ρ claim |
 | Token-budget sensitivity | **never** | without it H2 is not interpretable |
 | Judge κ validation | **never** | without it no UK number is defensible |
 | Reproduction anchor | **never** | without it the eval stack is unvalidated |
+
+Minimum defence if everything slips: Qwen3-1.7B (H1, H2, H4) plus Qwen3-4B against Gemma-3-4B (H3b).
 
 ---
 
@@ -470,39 +492,39 @@ Limitations.
 
 Planning rates above the floor: 4090 $0.42/h, A6000/L40S $0.65/h, A100 80GB $1.10/h. Per-unit estimates
 include the in-training `R` callback (~+25% over a bare run): unlearn run + eval ≈ 0.4 GPU-h at 0.6B,
-0.8 at 1.7B, 1.6 at 4B, 3.2 at 8B; one FT ≈ 0.4 / 0.9 / 2.0 / 4.5 GPU-h. All are **estimates until the
-week-2 pilot replaces them**; uncertainty ~2× either way.
+0.8 at 1.7B, 1.6 at 4B-class, 3.2 at 8B; one FT ≈ 0.4 / 0.9 / 2.0 GPU-h at 0.6B / 1.7B / 4B-class. All are
+**estimates until the week-2 pilot replaces them**; uncertainty ~2× either way.
 
 | Item | GPU | GPU-h | Cost |
 |---|---|---|---|
-| FT packs (12) + FT-seed replicate (2) + H0 (2) | 4090 / L40S / A100 (8B) | ~26 | ~$19 |
-| LR sweep (12) | 4090 / L40S / A100 | ~16 | ~$12 |
-| Core grid, 0.6B + 1.7B (36 runs) | 4090 | ~22 | ~$9 |
-| Core grid, 4B + 4B-2507 (36 runs) | L40S/A6000 | ~58 | ~$38 |
-| Core grid, 8B (12 runs) | A100 80GB | ~38 | ~$42 |
-| FT-seed cells (6) + token sensitivity (6) + RMU depth (16) + retain ablation (4) | 4090 | ~26 | ~$11 |
-| Relearning attack (24) + oracle controls (12), short LoRA runs + eval | 4090 / L40S | ~14 | ~$8 |
-| Eval-only passes: base floors, quantization (35), logit lens, loopholes, prompting, Belebele (40), anchor | mixed | ~30 | ~$20 |
-| Debugging, pilots, failed/interrupted jobs, idle (~40%) | — | ~90 | ~$63 |
+| FT packs, H0, second seed (13) | 4090 / L40S | ~17 | ~$10 |
+| LR check (8) | 4090 / L40S | ~10 | ~$5.5 |
+| Qwen3-1.7B: core grid, second-seed cells, token check (30) | 4090 | ~24 | ~$10 |
+| Qwen3-0.6B grid (12) | 4090 | ~5 | ~$2 |
+| 4B-class grids: Qwen3-4B, Gemma-3-4B, Llama-3.2-3B (36) | L40S/A6000 | ~58 | ~$37 |
+| Relearning attack + oracle controls (24) | 4090 / L40S | ~9 | ~$5 |
+| Eval-only passes | mixed | ~30 | ~$20 |
+| Debugging, pilots, failed/interrupted jobs, idle (~40%) | — | ~61 | ~$36 |
 | Storage + bandwidth (only 2 checkpoints per run) | — | — | ~$12 |
-| **Total vast.ai** | | **~320** | **~$234** |
-| **Reserve vs $300** | | | **~$66** |
+| **Total vast.ai** | | **~215** | **~$138** |
+| **Reserve vs $300** | | | **~$162** |
 | Translation (all TOFU configs) + judge API (outside vast.ai) | — | — | ~$50–80 |
+
+The same method gives ≈$65 for the earlier 71-job Qwen3-only draft. The increase comes from the two added
+families (≈$41 before overhead) and the restored second-seed replicate and Gemma relearning.
 
 Judge cost is controlled by sampling: judge leakage on a fixed 100-fact subset per cell, not all 400.
 Probability-based `R` uses all 400 and is free.
 
-**Cut order if the pilot rescales costs upward** (in this order): Qwen3-8B seed 2 (~$21), the
-4B-2507 COVER anchor down to 1 seed (~$25), the retain-language ablation (~$2). The size axis and the
-confirmatory Qwen3-1.7B cells are cut last.
+**Cut order if the pilot rescales costs upward** (in this order): Llama-3.2-3B grid (~$12), relearning on
+Gemma-3-4B (~$3), Qwen3-0.6B grid (~$2), second seed on the 4B-class grids (~$18). The Qwen3-1.7B
+confirmatory cells are cut last.
 
-**Reserve spend order** (decide at the week-9 gate, in this order):
-1. Llama-3.2-1B grid, if it passed Gate A (~$5).
-2. Seeds 3 → 5 on the confirmatory Qwen3-1.7B cells (~$5) and 2 → 3 on Qwen3-8B (~$21), if seed
-   variance dominates the author bootstrap.
-3. Full-set judge scoring instead of the 100-fact sample (~$30 API, outside vast.ai).
-4. Aya-Expanse-8B arm for direct comparability with Multilingual Amnesia (~$45) — only if 1–3 are done
-   and money remains.
+**Reserve spend order** (decide at Gate core, in this order):
+1. Qwen3-8B: FT pack + grid, full fine-tune on one A100 80GB (~$42). Makes H3 a four-point slope.
+2. MamayLM-Gemma-3-4B-IT: FT pack + grid (~$15). The Ukrainian-specialization contrast.
+3. Seed 3 on the 4B-class grids (~$18), if seed variance dominates the author bootstrap.
+4. Full-set judge scoring instead of the 100-fact sample (~$30 API, outside vast.ai).
 
 Money is not the binding constraint this semester; person-hours are. Do not add a model or a metric
 without removing one.
@@ -522,32 +544,33 @@ are disposable and nothing durable lives on them.
 
 ---
 
-## 8. Ownership
+## 8. Workstreams
 
-The grid belongs to the team, not to one person's model family. The old split (one family per person, one
-credit card per person) meant that a single failed arm would delete a third of the experiment matrix and
-kill every cross-model claim.
+The grid belongs to the team. This repo names no owner per stage; the weekly sync assigns work. Four
+workstreams:
 
-| Person | Owns | Produces |
+| Workstream | Covers | Produces |
 |---|---|---|
-| **Oleksii Lasiichuk** | Data: translator choice + terms, translation pipeline, glossary, Q1–Q3 QC, EDA. **TOFU-UK public release** (dataset card, HF upload, community announcement). FT packs incl. FT-seed replicate. H0 acquisition results, Gate A | §2.1 dataset card, QC table, fertility table, acquisition figure, the released dataset |
-| **Vladyslav Shymanovskiy** | Framework: fork, model YAMLs, chat template, **retain-term table** (incl. loss reduction), **in-training `R` callback** + matched-source-forgetting selection, `run_grid.py`, 8B memory smoke test. Core grid. H1/H2/H3 | §2.2–2.4 protocol, retain-term table, direction and scale figures |
-| **Oleksandr Stadnik** | Evaluation: judge harness, κ validation, Belebele, utility. Recovery attacks (quantization, relearning + oracle controls, logit lens), loophole queries. Analysis + all figures, variance decomposition | §2.5–2.7, judge validation table, recovery figures, analysis code |
+| Data | translator terms, translation pipeline, glossary, Q1–Q3 QC, EDA, **TOFU-UK public release** (dataset card, HF upload, announcement) | §2.1 dataset card, QC table, fertility table, the released dataset |
+| Training and unlearning | model YAMLs, chat templates, **retain-term table** (incl. loss reduction), **in-training `R` callback** + matched-source-forgetting selection, `run_grid.py`, memory smoke tests, FT packs incl. second seed, core grid | §2.2–2.4 protocol, retain-term table, direction, scale and family figures |
+| Evaluation and attacks | judge harness, κ validation, Belebele, utility, Gate A evaluation, recovery attacks (quantization, relearning + oracle controls), loophole queries | §2.5–2.7, judge validation table, recovery figures |
+| Analysis and paper | variance decomposition, power analysis, all figures, paper, slides, repo README | analysis code, §9 |
 
-All three: read COVER, review translations as native speakers, annotate for κ, co-write the paper,
-present together. One weekly sync covering results, hours spent, and gate decisions.
+All three team members read COVER, review translations as native speakers, annotate for κ, co-write the
+paper and present together. One weekly sync covers results, hours spent, and gate decisions.
 
-**Money.** Total need is ~$234 against $300 of credit, so all three credits are used. Verify in week 1
-whether vast.ai supports team or pooled billing; if it does, pool it. If not, spend **by phase, not by
-model family**, so no single balance owns a third of the grid:
+**Money.** Total need is ~$138 against $300 of credit. Verify whether vast.ai supports team or pooled
+billing; if it does, pool it. If not, spend **by phase, not by model family**, so no single balance holds a
+third of the grid:
 
-| Credit | Pays for | ≈ |
+| Phase | Pays for | ≈ |
 |---|---|---|
-| Lasiichuk | pilot, FT packs, H0, LR sweep, Gate A evals | $80 |
-| Shymanovskiy | core grid 0.6B / 1.7B / 4B / 4B-2507, token sensitivity, RMU | $90 |
-| Stadnik | core grid 8B, recovery attacks, eval-only passes | $65 + the shared reserve |
+| Injection | pilot, FT packs, H0, LR check, Gate A evaluation | ~$16 |
+| Grid | core grids on all models, token check, second-seed cells | ~$49 |
+| Recovery and evaluation | relearning, 4-bit reload, eval-only passes | ~$25 |
+| Debug, failures, storage | shared | ~$48 |
 
-Each person keeps ~$10 unspent until week 9; leftovers are reassigned at the week-9 gate.
+Keep ~$10 per credit unspent until Gate freeze; reassign leftovers then.
 
 ---
 
@@ -564,13 +587,13 @@ experiment below is justified by the figure or table it produces — and nothing
 | 4.1 | Acquisition: what the model knows in UK before any unlearning | H0 |
 | 4.2 | Partial transfer at matched source forgetting | H1 |
 | 4.3 | **Direction asymmetry (joint-normalized `T`), with CIs, the token-budget sensitivity and the direction-vs-measurement-language caveat** | H2 |
-| 4.4 | Scale within family: 0.6B → 1.7B → 4B → 8B | H3 |
+| 4.4 | Scale within family: 0.6B → 1.7B → 4B (8B if run). Family contrast at 3–4B | H3, H3b |
 | 4.5 | **Recovery: quantization and cross-language relearning, relative to their controls** (headline) | H4 |
 | 4.6 | Predictors | H5 |
 | 4.7 | Intervention depth case study | H6 |
 | 4.8 | Loophole replication on Ukrainian | H7 |
 | 4.9 | Utility cost by direction | Belebele table |
-| 5 | Limitations: interleaving fixed, one forget split, one family on the size axis (Qwen3 ≤8B), two languages cannot fully separate source from target effects, TOFU-style injected knowledge may be more unlearnable than pretrained knowledge (Deeb & Roger), translation quality, judge dependence | §5 |
+| 5 | Limitations: random EN/UK mixing fixed, one forget split, one family on the size axis (Qwen3 ≤4B), two languages cannot fully separate source from target effects, TOFU-style injected knowledge may be more unlearnable than pretrained knowledge (Deeb & Roger), translation quality, judge dependence | §5 |
 | 6 | Ethics | — |
 | App | Judge κ validation, translation QC, retain-term table, power analysis, variance decomposition, per-cell transfer curves, acquisition-floor exclusions, full metric tables, hyperparameters, error-analysis examples | §2.4, §2.6, §2.7 |
 
@@ -582,7 +605,7 @@ experiment below is justified by the figure or table it produces — and nothing
 | F2 | Acquisition matrix: FT language × query language, gain over base | H0 |
 | F3 | **Removal `R@0.90` by direction × language × model at matched source forgetting, with CIs**, plus inset transfer curves `R_target(R_src)` — the money figure | H1, H2 |
 | F4 | Asymmetry forest plot: paired difference in joint-normalized `T` with bootstrap CIs per model and method | H2 |
-| F5 | Size scaling: `R_non-source@0.90` vs log(params), Qwen3-0.6B/1.7B/4B/8B, with fitted slope and CI; 4B-2507 as a separate marker | H3 |
+| F5 | Size scaling: `R_non-source@0.90` vs log(params), Qwen3-0.6B/1.7B/4B (8B if run), with fitted slope and CI; Gemma-3-4B and Llama-3.2-3B as separate family markers at 4B | H3 |
 | F6 | **Recovery curves: quantization bars and relearning-vs-k lines, split by language, with the oracle-control line** — second money figure | H4 |
 | F7 | RMU depth: transfer and utility vs layer depth | H6 |
 
@@ -600,11 +623,14 @@ buried in a footnote.
 
 | Risk | Likelihood | Mitigation |
 |---|---|---|
-| RMU retain term is English-only Wikitext and not switchable | medium | decided in week 1 from the retain-term table; drop H6 rather than patch it late |
+| RMU retain term is English-only Wikitext and not switchable | low (H6 cut from the core) | decided in week 1 from the retain-term table; RMU stays out unless it is switchable |
 | UK acquisition too weak on Llama-3.2-1B or Qwen3-0.6B | **high** (Llama), medium (0.6B) | Llama is conditional, not a main arm; Gate A is per model with an explicit exclusion path; the H3 slope is fitted on the models that pass |
-| Seed variance dominates the author bootstrap → H2 unresolvable | medium | power simulation in week 2 says so before we spend; reserve item 2 buys seeds 3 → 5 on Qwen3-1.7B; a tight null is reported as the result |
+| Seed variance dominates the author bootstrap → H2 unresolvable | medium | power simulation in week 2 says so before we spend; reserve item 3 buys a third seed on the 4B-class grids; a tight null is reported as the result |
 | FT-seed variance dominates unlearning-seed variance | medium | measured by the Qwen3-1.7B FT-seed replicate; confirmatory CIs include it if so |
-| Qwen3-8B full FT does not fit one A100 80GB | medium | week-2 memory smoke test; drop 8B rather than switch to LoRA |
+| Qwen3-8B full FT does not fit one A100 80GB | medium | 8B is a reserve item; smoke test before it is added; never LoRA |
+| Gemma-3-4B does not load as a text model or does not fit (vision tower, very large vocabulary) | medium | Gate 0 smoke test; smaller micro-batch; never LoRA |
+| Only one family passes Gate A | medium | Qwen3 and Gemma-3 both list UK officially; only Llama is conditional. Minimum defence: Qwen3-1.7B, and Qwen3-4B against Gemma-3-4B |
+| `acquisition.py` differs from the `open-unlearning` probability | medium | compare on one checkpoint at Gate 0 before any Gate A number is used |
 | In-training `R` callback slows runs more than estimated | low | it is forward passes on 800 QA every 25 updates; if slow, evaluate every 50 updates and interpolate |
 | Translator terms forbid redistribution | low | provider is chosen in week 1 *after* reading the terms |
 | Asymmetry turns out to be a tokenizer artifact | medium | the token-budget sensitivity block exists precisely to detect this, and it is never dropped |
@@ -636,10 +662,10 @@ Executable, in order. Nothing here needs a GPU except the smoke test.
    it before anything else touches a GPU.
 4. **Fill the retain-term table (§2.3) from the trainer source, including the loss-reduction column.**
    Decide RMU keep/drop.
-5. Verify chat template and loss masking for all six models; confirm Qwen3 non-thinking flags; log one
-   decoded training example.
+5. Verify chat template and loss masking for Qwen3, Gemma-3 and Llama-3.2; confirm Qwen3 non-thinking flags;
+   log one decoded training example per family.
 6. Write the config files. Verified shapes and locations:
-   - **Model YAMLs → `configs/model/{Qwen3-0.6B,Qwen3-1.7B,Qwen3-4B,Qwen3-8B,Qwen3-4B-Instruct-2507,Llama-3.2-1B-Instruct}.yaml`.**
+   - **Model YAMLs → `configs/model/{Qwen3-0.6B,Qwen3-1.7B,Qwen3-4B,Gemma-3-4B-it,Llama-3.2-3B-Instruct}.yaml`** (the Qwen3 ones exist in `training/configs/`).
      Only `Llama-3.2-1B-Instruct.yaml` exists upstream; there is **no Qwen3 or Gemma-3 YAML** (Qwen2.5,
      Llama-2/3.x, phi, zephyr, gemma-7b-it only). Each YAML hardcodes the chat-template strings
      (`system_prompt_with_special_tokens`, `user_start_tag`, `user_end_tag`, `asst_start_tag`,

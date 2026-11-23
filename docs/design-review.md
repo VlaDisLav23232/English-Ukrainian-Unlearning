@@ -224,3 +224,50 @@ Second review pass on revision 2. All points accepted and implemented in `PLAN.m
 **Budget consequence:** ~$123 → ~$234 of $300 (reserve ~$66), because of the 0.6B and 8B size points,
 the FT-seed replicate and the relearning controls. All three credits are now used; spend is split by
 phase, not by model family.
+
+---
+
+## 8. Revision 2.1 → 2.2 (19 Nov 2026)
+
+Review of the uncommitted 6-week roadmap draft against `PLAN.md`, `README.md`, the research notes and the
+files on disk. All points accepted and implemented in `PLAN.md` rev. 2.2 and `docs/roadmap.html`.
+
+**Science**
+
+1. **The 6-week draft used one model family.** The investigation planned three families, the teacher asked
+   for a family axis, and Xiang et al. report a ≈40-point Qwen–Gemma gap in recovery, which is our headline
+   H4. **Fixed:** family axis at 3–4B (Qwen3-4B, Gemma-3-4B-it, Llama-3.2-3B-Instruct); size axis kept
+   inside Qwen3. A second tokenizer also tests the H2 token confound.
+2. **Rev. 2.1 cut all of Gemma 3 because Gemma-3-1B is weak (MGSM 2.04).** That does not hold for the 4B
+   (MGSM 34.7). **Fixed:** Gemma-3-4B-it is core; Gemma-3-1B stays cut.
+3. **The draft said "no Llama" and also kept the reproduction anchor on Llama-3.2-1B.** **Fixed:** Llama-3.2-1B
+   is the evaluation-only anchor; Llama-3.2-3B is the conditional family-axis model.
+4. **The draft dropped the second-seed fine-tune that `PLAN.md` marks "never drop".** **Fixed:** restored
+   (about $3). Without it the Qwen3-1.7B intervals omit injection variance.
+5. **H3 over three sizes has one degree of freedom.** **Fixed:** H3 is descriptive unless the 8B reserve
+   runs. New H3b (family at 3–4B) is a generalization check, not an extra confirmatory test.
+6. **The metric script re-implements the open-unlearning probability.** **Fixed:** Gate 0 compares the two on
+   one checkpoint before any Gate A number is used.
+7. **Human review of translations had three different sizes in three places** (100 per person, 150, 300).
+   **Fixed:** 300 items, 50 double-annotated, in weeks 2–3, before the grid.
+
+**Status accuracy**
+
+8. "Configs done" meant written, not run. **Fixed:** status says "written, never run on a GPU".
+9. The Q1 entity report has 37 failing items (0.8%); the draft did not say so. Logged as open.
+10. The draft states $5.50 translation cost; the batch files log $4.44. Logged as open.
+11. Steps for framework and evaluation had no artifact in the repo; the draft asked "each owner" to fill them
+    in. **Fixed:** a step counts as done only with an artifact.
+12. `README.md` said "Week 0. No code yet." **Fixed.**
+13. The injection config mixes EN and UK by random shuffle; `PLAN.md` said "interleaved 1:1". **Fixed:** the
+    plan says "random 50/50 mix".
+
+**Process**
+
+14. Owner names removed from the roadmap and from `PLAN.md` §8, which is now "Workstreams". Work is assigned
+    in the weekly sync.
+
+**Budget consequence:** ≈$65 (Qwen3-only draft) → ≈$138 of $300, from the two added families and the
+restored controls. Same estimation method, PLAN.md §7 unit costs; to be replaced by measured hours after
+the week-2 pilot.
+
