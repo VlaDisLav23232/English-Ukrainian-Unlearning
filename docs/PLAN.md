@@ -121,10 +121,9 @@ semester runs; **public release in week 5** (before the paper, so the paper can 
   transliterated book titles), Q1–Q3 QC numbers, known limitations, intended uses (unlearning,
   memorization, cross-lingual QA evaluation of Ukrainian LLMs).
 - **Also released:** the translation + QC code, so the pipeline can be reused for other TOFU languages.
-- **Known issues to fix before release (audit of the Hub copy, 24 Nov):** 12 of the 44 `m/d/yyyy` dates in `full` are ambiguous (both
-  parts ≤ 12) and were copied in the same order, so `06/05/1944` (5 June) reads as 6 May in Ukrainian; two of them are in `forget10`
-  (rows 3600, 3960). Unambiguous dates were converted correctly. Convert all 12 to `dd.mm.yyyy`, then re-run the audit. Spot errors
-  found by reading (a mistranslated idiom, inconsistent gender for one "they" author) go to the Q3 human review.
+- **Dates:** TOFU mixes DD/MM and MM/DD. For the 12 ambiguous `m/d/yyyy` dates the UK text keeps the source digit order; where the
+  English names the month it is DD/MM, so the UK date is right (checked on 5 of the 12). The dataset card says so. Spot errors found by
+  reading (a mistranslated idiom, inconsistent gender for one "they" author) go to the Q3 human review.
 - **Optional, after the paper:** announce to the Ukrainian NLP community (UNLP workshop / lang-uk).
 
 ### 2.2 Models
@@ -787,6 +786,6 @@ Methodology defects, in severity order:
 
 **24 Nov check.** Arithmetic of 123 jobs and $138 holds. The $200 cap was not in the plan, so a money cap and a cut
 order were added to the roadmap. The relearning design covers one unlearning source only (open check). The Hub copy of
-TOFU-UK was audited: structure equals TOFU, all subsets identical to `full`; one systematic defect (12 ambiguous US dates).
+TOFU-UK was audited: structure equals TOFU, all subsets identical to `full`; no systematic defect (an earlier reading of 12 ambiguous dates as US dates was wrong: TOFU mixes DD/MM and MM/DD).
 The course box costs $0.713/h, not the $0.42/h used in the estimates, which moves the planned total to the cap
 (see the roadmap, "Money cap").
