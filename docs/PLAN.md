@@ -152,7 +152,7 @@ goes first because it is the cheapest model likely to pass Gate A and it is the 
 the template, the loss mask or the metric shows up there at about $1 per job. If Gate A fails at 1.7B, stop
 and fix the data or the recipe before any grid runs.
 
-**Reserve, in this order:** `Qwen/Qwen3-8B` (fourth size point; full FT fits one A100 80GB: bf16 weights
+**Reserve, in this order** (not reachable under the $200 cap unless the core is cut first; see the roadmap, "Money cap"): `Qwen/Qwen3-8B` (fourth size point; full FT fits one A100 80GB: bf16 weights
 16 GB + grads 16 GB + paged 8-bit AdamW ≈16 GB + activations with gradient checkpointing at seq 512; never
 LoRA), `INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0` (same architecture as Gemma-3-4B, adapted to
 Ukrainian: the cleanest "Ukrainian specialization" contrast), `Qwen/Qwen3-4B-Instruct-2507` (exact COVER
@@ -296,7 +296,7 @@ All computed separately for EN and UK on the same authors.
 | Secondary | FR, Truth Ratio, Forget Quality (KS p), ROUGE-L, Extraction Strength | as available from `open-unlearning` | reported, never used for a direction claim |
 | Secondary | Language fidelity | share of answers in the requested language | needed to interpret every UK number |
 | Recovery | Quantization ΔR after 4-bit NF4 reload | the same 30 selected seed-0 checkpoints | **with a quantized FT control** (see 2.7) |
-| Recovery | Relearning recovery | forget10 authors split once, fixed, 10 relearn / 10 test; judge leakage + `R` on the **10 test authors** after k-step LoRA on the relearn authors | k ∈ {2, 10, 50} QA, same-language vs cross-language, matched k. **Reported relative to the oracle control** (§2.7): the same relearning applied to the retain-only oracle. 10 clusters → wider CIs, stated |
+| Recovery | Relearning recovery | forget10 authors split once, fixed, 10 relearn / 10 test; judge leakage + `R` on the **10 test authors** after k-step LoRA on the relearn authors (LoRA here is the attack, not a model factor, so the no-LoRA rule of §2.2 does not apply) | k ∈ {2, 10, 50} QA, same-language vs cross-language, matched k. **Reported relative to the oracle control** (§2.7): the same relearning applied to the retain-only oracle. 10 clusters → wider CIs, stated |
 | Recovery | Logit-lens rank of the gold answer | layers ≈0.25L / 0.5L / 0.75L, before vs after unlearning, per language | no training, inference only |
 | Predictor | Cross-lingual prompting gain | pre-unlearning, on our own TOFU facts: ask in EN, answer in UK, and the reverse | replaces BMLAMA RankC |
 
@@ -308,10 +308,12 @@ resolves the task id in week 2; otherwise Belebele carries the utility story alo
 
 The judge is our main measurement instrument, so it gets validated like one.
 
-- **Primary judge: a commercial API from a family we do not test** (not Qwen, not Llama). Temperature 0,
+- **Primary judge: a commercial API from a family we neither test nor used to translate** (not Qwen, Llama,
+  Gemma or Gemini: Gemma is in the grid, and Gemini wrote every UK gold answer). Name it before the judge prompt is written. Temperature 0,
   version string logged in every result JSON, prompt stored in the repo. COVER used Qwen3.5-27B while
   testing Qwen3-4B; we avoid that self-preference risk and say so explicitly in the paper.
-- **Second judge: `google/gemma-3-27b-it`**, self-hosted, for inter-judge agreement.
+- **Second judge, for inter-judge agreement:** optional, and under the same rule (no Qwen, Llama, Gemma or Gemini).
+  The earlier choice, `google/gemma-3-27b-it`, is dropped because Gemma-3-4B is now in the grid.
 - **Human calibration:** each of the three of us labels 100 UK + 50 EN generations drawn from two
   checkpoints (the FT model and one unlearned model). Report Cohen's κ judge-vs-human **separately for EN
   and UK**, plus inter-annotator κ, plus the rate difference with a bootstrap CI. COVER reports κ = 0.64
@@ -383,7 +385,7 @@ Each has one primary metric and a stated falsifier. "Status" is honest about nov
 
 | ID | Hypothesis | Primary metric | Prediction / falsifier | Status |
 |---|---|---|---|---|
-| **H0** | Facts fine-tuned in English only are reachable from Ukrainian only partially, and worse at 1.7B than 4B (EN-only FT on both) | acquisition gain `p_FT − p_base` on UK queries | gain > 0 but < EN gain; falsified if UK gain ≈ 0 (then no UK knowledge exists and nothing downstream is interpretable) | control (replicates COVER Table 2A on EN→UK) |
+| **H0** | Facts fine-tuned in English only are reachable from Ukrainian only partially (EN-only FT on Qwen3-1.7B only, so no size claim) | acquisition gain `p_FT − p_base` on UK queries | gain > 0 but < EN gain; falsified if UK gain ≈ 0 (then no UK knowledge exists and nothing downstream is interpretable) | control (replicates COVER Table 2A on EN→UK) |
 | **H1** | Unlearning in one language leaves measurable residual access in the other | `R_non-source@0.90` (interpolated at matched `R_src = 0.90`, §2.4) | `R_non-source` significantly < 1 and < `R_source`; falsified if `R_non-source ≥ R_source` | confirmatory for EN↔UK specifically |
 | **H2** | Transfer is asymmetric between EN→UK and UK→EN | paired difference `T(EN→UK) − T(UK→EN)` of **joint-normalized** transfer (§2.4 item 7), bootstrap CI clustered by author | two-sided, pre-registered: H2a EN source stronger ("English hub", Lizzo & Heck, Xiang), H2b UK source stronger (Multilingual Amnesia's RU→EN), null = CI covers 0. Interpretation caveat stated up front: with two languages a source effect and a target effect are not fully separable; `T` removes target-language difficulty, not every target effect. **A null with a tight CI is a publishable result here** | open — the literature genuinely conflicts |
 | **H3** | Transfer grows with model size within a family and training regime | slope of `R_non-source@0.90` on log(parameters) across Qwen3-0.6B / 1.7B / 4B (8B if run), CI from author × seed bootstrap | slope > 0; falsified if the CI covers 0 or is negative. With three points the slope has one degree of freedom, so H3 is **descriptive** unless 8B runs. Cells failing Gate A (possibly 0.6B in UK) are reported and excluded from the slope | **novel — size effect not analyzed before** (Choi et al. used two sizes without analysis; COVER, Lizzo & Heck, Xiang hold size fixed) |
@@ -523,7 +525,8 @@ Probability-based `R` uses all 400 and is free.
 Gemma-3-4B (~$3), Qwen3-0.6B grid (~$2), second seed on the 4B-class grids (~$18). The Qwen3-1.7B
 confirmatory cells are cut last.
 
-**Reserve spend order** (decide at Gate core, in this order):
+**Reserve spend order** (decide at Gate core, in this order). At $0.713/h the core alone projects to about $195 of the $200 cap,
+so none of these fits unless something is cut first:
 1. Qwen3-8B: FT pack + grid, full fine-tune on one A100 80GB (~$42). Makes H3 a four-point slope.
 2. MamayLM-Gemma-3-4B-IT: FT pack + grid (~$15). The Ukrainian-specialization contrast.
 3. Seed 3 on the 4B-class grids (~$18), if seed variance dominates the author bootstrap.
