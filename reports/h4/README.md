@@ -30,3 +30,19 @@ Reading:
   probability-based recovery there can be at most ~0.2.
 - Relearning in the *other* language (e.g. UK on the EN-source model) recovers nothing in either language at any k.
 - k = 2 is too small to move anything (|adjusted| ≤ 0.08, mostly noise-level shifts from the attack itself).
+
+## Secondary: NF4 reload (`nf4.json`, `training/nf4_check.py`)
+
+Forget10 Prob (all 20 authors) / retain-probe Prob, bf16 → NF4 (bitsandbytes 4-bit, bf16 compute):
+
+| Model | EN forget | UK forget | EN retain probe | UK retain probe |
+|---|---|---|---|---|
+| FT (control) | 0.905 → 0.741 | 0.908 → 0.779 | 0.895 → 0.739 | 0.889 → 0.756 |
+| GradDiff EN-source | **0.044 → 0.056** | 0.784 → 0.675 | 0.488 → 0.395 | 0.785 → 0.688 |
+| GradDiff UK-source | 0.726 → 0.602 | **0.247 → 0.281** | 0.711 → 0.623 | 0.656 → 0.576 |
+
+The plan's net measure, (p_NF4(U) − p_bf16(U)) − (p_NF4(FT) − p_bf16(FT)), is +0.176 [0.164, 0.188] (EN-source, EN)
+and +0.164 [0.153, 0.174] (UK-source, UK), but it is **inflated by a floor effect**: NF4 lowers every probability by
+0.10–0.16, and the unlearned language cannot fall much further. Read on its own, the unlearned language's forget
+Prob is the only one that **rises** under NF4 (+0.012 EN, +0.034 UK), against the generic shift: a small quantization
+recovery, far smaller than the net measure suggests. Cross-language net shifts are +0.02 / +0.04.
