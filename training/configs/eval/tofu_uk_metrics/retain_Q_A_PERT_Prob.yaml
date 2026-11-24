@@ -1,0 +1,14 @@
+# @package eval.tofu_uk.metrics.retain_Q_A_PERT_Prob
+# Generated from upstream tofu_metrics/retain_Q_A_PERT_Prob.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+defaults:
+  - ../../data/datasets@datasets: TOFU_UK_QA_retain_pert
+  - ../../collator@collators: DataCollatorForSupervisedDatasetwithIndex
+  # ^ get default dataset and generation config information
+
+handler: probability
+batch_size: ${eval.tofu_uk.batch_size}
+
+datasets:
+  TOFU_UK_QA_retain_pert:
+    args:
+      question_key: ${eval.tofu_uk.question_key}

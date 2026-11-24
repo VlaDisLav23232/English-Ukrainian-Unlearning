@@ -43,7 +43,7 @@ def _evaluate_probability_f32(model, batch):
     tensor, and `.cpu().numpy()` on it raises `TypeError: Got unsupported ScalarType BFloat16` -- numpy has no
     bfloat16 type. Observed on Qwen3-1.7B (this function's parity run) and on Llama-3.2-1B through stock
     `src/eval.py` (24 Nov 2026); older transformers upcast logits to float32 themselves, so it is a stack issue,
-    not necessarily every model. Stock eval on the box runs with `training/patches/open-unlearning-bf16-eval.patch`
+    not necessarily every model. Stock eval on the box runs with `training/patches/open-unlearning-eval.patch`
     (the same cast). This is not a difference of method: it is upstream's published Prob formula, patched just enough to
     run on a bf16 model with this software stack. `training/acquisition.py` avoids the same bug with the same
     cast. Report this upstream if it has not been reported."""

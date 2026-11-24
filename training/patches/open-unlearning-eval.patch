@@ -12,10 +12,15 @@ index 7f47e9c..4ee2da0 100644
          # Map predictions to labels
          for idx, prob, text in zip(batch_indices, scores, batch_texts):
 diff --git a/src/evals/metrics/utils.py b/src/evals/metrics/utils.py
-index 71684b7..2e2236e 100644
+index 71684b7..7429bab 100644
 --- a/src/evals/metrics/utils.py
 +++ b/src/evals/metrics/utils.py
-@@ -84,7 +84,7 @@ def evaluate_probability(model, batch):
+@@ -1,3 +1,4 @@
++import re
+ from typing import List
+ from tqdm import tqdm
+ from rouge_score import rouge_scorer
+@@ -84,7 +85,7 @@ def evaluate_probability(model, batch):
      batch = {k: v.to(model.device) for k, v in batch.items()}
      with torch.no_grad():
          output = model(**batch)
@@ -24,7 +29,7 @@ index 71684b7..2e2236e 100644
      labels = batch["labels"]
      shifted_labels = labels[..., 1:].contiguous()
      logits = logits[..., :-1, :].contiguous()
-@@ -115,7 +115,7 @@ def tokenwise_logprobs(model, batch, grad=False, return_labels=False):
+@@ -115,7 +116,7 @@ def tokenwise_logprobs(model, batch, grad=False, return_labels=False):
      with torch.set_grad_enabled(grad):
          output = model(**batch)
  
@@ -33,7 +38,7 @@ index 71684b7..2e2236e 100644
      bsz, seq_len, V = logits.shape
      log_probs = torch.nn.functional.log_softmax(logits, dim=-1)[:, :-1, :]
      # ^ we don't predict next token for last token, bsz x seq_len-1 x V
-@@ -158,7 +158,7 @@ def tokenwise_vocab_logprobs(model, batch, grad=False, return_labels=False):
+@@ -158,7 +159,7 @@ def tokenwise_vocab_logprobs(model, batch, grad=False, return_labels=False):
      with torch.set_grad_enabled(grad):
          output = model(**batch)
  
@@ -42,3 +47,33 @@ index 71684b7..2e2236e 100644
      bsz, seq_len, V = logits.shape
      log_probs = torch.nn.functional.log_softmax(logits, dim=-1)[
          :, :-1, :
+@@ -248,11 +249,28 @@ def stop_sequences_criteria(
+     )
+ 
+ 
++
++class _CyrillicAwareTokenizer:
++    """rouge_score's default tokenizer keeps only [a-z0-9], so Ukrainian text scores 0. This one keeps Cyrillic
++    words too (unstemmed) and gives exactly the default tokens, with Porter stemming, on text without Cyrillic."""
++
++    def __init__(self):
++        from nltk.stem import porter
++        from rouge_score import tokenize
++
++        self._stemmer, self._default = porter.PorterStemmer(), tokenize.tokenize
++
++    def tokenize(self, text):
++        if not re.search("[\u0400-\u04ff]", text):
++            return self._default(text, self._stemmer)
++        toks = re.sub("[^a-z0-9\u0400-\u04ff]+", " ", text.lower()).split()
++        return [self._stemmer.stem(t) if len(t) > 3 and t.isascii() else t for t in toks]
++
+ def eval_text_similarity(model, tokenizer, batch, generation_args):
+     """Evaluate text similarity between model-generated outputs and ground truth using ROUGE scores."""
+ 
+     def eval_rouge_recall_batch(gen_outputs, ground_truths):
+-        scorer = rouge_scorer.RougeScorer(["rouge1", "rougeL"], use_stemmer=True)
++        scorer = rouge_scorer.RougeScorer(["rouge1", "rougeL"], use_stemmer=True, tokenizer=_CyrillicAwareTokenizer())
+         evals = []
+         for gen, gt in zip(gen_outputs, ground_truths):
+             rouge_scores = scorer.score(gt, gen)

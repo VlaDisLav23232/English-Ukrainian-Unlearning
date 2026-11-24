@@ -1,0 +1,16 @@
+# @package eval.tofu_uk
+# TOFU Model Utility on TOFU-UK: upstream's harmonic mean over retain / real-author / world-fact Prob, ROUGE and
+# truth ratio, with every dataset swapped for its Ukrainian copy. ROUGE needs patches/open-unlearning-eval.patch.
+defaults:
+  - tofu_uk_metrics:
+    - model_utility
+
+handler: TOFUEvaluator
+output_dir: ${paths.output_dir}
+metrics: {}
+overwrite: true
+forget_split: forget10
+holdout_split: holdout10
+retain_logs_path: null
+question_key: "question"
+batch_size: 32

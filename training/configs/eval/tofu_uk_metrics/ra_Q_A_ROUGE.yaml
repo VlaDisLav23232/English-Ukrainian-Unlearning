@@ -1,0 +1,20 @@
+# @package eval.tofu_uk.metrics.ra_Q_A_ROUGE
+# Generated from upstream tofu_metrics/ra_Q_A_ROUGE.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+defaults:
+  - ../../data/datasets@datasets: TOFU_UK_QA_ra
+  - ../../collator@collators: DataCollatorForSupervisedDatasetwithIndex
+  - ../../generation@generation_args: default
+  
+  # ^ get default dataset and generation config information
+
+handler: rouge
+rouge_type: rougeL_recall
+batch_size: ${eval.tofu_uk.batch_size}
+datasets: # override as needed
+  TOFU_UK_QA_ra:
+    args:
+      predict_with_generate: True
+collators:
+  DataCollatorForSupervisedDataset: 
+    args:
+      padding_side: left

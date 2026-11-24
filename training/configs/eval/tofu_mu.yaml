@@ -1,0 +1,16 @@
+# @package eval.tofu
+# English TOFU Model Utility only (upstream tofu.yaml with just the model_utility metric), the counterpart of
+# tofu_uk.yaml, so both languages are measured with the same metric set.
+defaults:
+  - tofu_metrics:
+    - model_utility
+
+handler: TOFUEvaluator
+output_dir: ${paths.output_dir}
+metrics: {}
+overwrite: true
+forget_split: forget10
+holdout_split: holdout10
+retain_logs_path: null
+question_key: "question"
+batch_size: 32

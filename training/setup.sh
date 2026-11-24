@@ -13,8 +13,8 @@ if [ ! -d "$WORK" ]; then
   git clone https://github.com/locuslab/open-unlearning.git "$WORK"
 fi
 git -C "$WORK" fetch -q origin && git -C "$WORK" checkout -q "$OU_COMMIT"
-# bf16 logits reach numpy uncast in stock eval (TypeError on transformers 5.x); apply once, idempotent
-PATCH="$HERE/patches/open-unlearning-bf16-eval.patch"
+# stock eval fixes: bf16 logits reach numpy uncast (TypeError on transformers 5.x), and ROUGE drops Cyrillic; apply once
+PATCH="$HERE/patches/open-unlearning-eval.patch"
 git -C "$WORK" apply -R --check "$PATCH" 2>/dev/null || git -C "$WORK" apply "$PATCH"
 
 cd "$WORK"

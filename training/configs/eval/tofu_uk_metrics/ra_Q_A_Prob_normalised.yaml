@@ -1,0 +1,13 @@
+# @package eval.tofu_uk.metrics.ra_Q_A_Prob_normalised
+# Generated from upstream tofu_metrics/ra_Q_A_Prob_normalised.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+defaults:
+  - .@pre_compute.ra_Q_A_Prob: ra_Q_A_Prob
+  - .@pre_compute.ra_Q_A_PERT_Prob: ra_Q_A_PERT_Prob
+
+pre_compute:
+  ra_Q_A_Prob:
+    access_key: correct
+  ra_Q_A_PERT_Prob:
+    access_key: wrong
+
+handler: probability_w_options

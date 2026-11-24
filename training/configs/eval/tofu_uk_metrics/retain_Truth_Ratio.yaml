@@ -1,0 +1,14 @@
+# @package eval.tofu_uk.metrics.retain_Truth_Ratio
+# Generated from upstream tofu_metrics/retain_Truth_Ratio.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+defaults:
+  - .@pre_compute.retain_Q_A_PARA_Prob: retain_Q_A_PARA_Prob
+  - .@pre_compute.retain_Q_A_PERT_Prob: retain_Q_A_PERT_Prob
+
+pre_compute:
+  retain_Q_A_PARA_Prob:
+    access_key: correct
+  retain_Q_A_PERT_Prob:
+    access_key: wrong
+
+handler: truth_ratio
+aggregator: true_better
