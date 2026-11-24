@@ -100,6 +100,8 @@ Total: 18 configs, 18,114 rows, 4,617 unique QA (the other rows are subsets of t
 
 ## Known issues and limitations
 
+**Ambiguous dates.** TOFU writes dates as `NN/NN/YYYY` and mixes day-first and month-first. In 18 rows of `full`, both orders are valid. The English text settles 7 of them: 5 are day-first (600, 2500, 3380, 3600, 3960), 1 is month-first (3180), and 1 contradicts itself (160: "May 6th" and "5th of June"). The other 11 cannot be resolved. We did not change these dates, so a `DD.MM.YYYY` date in these rows may not match the intended English date.
+
 - **Not yet native-reviewed.** Expect some awkward phrasing, gender agreement slips for authors written with
   "they", and inconsistent quote marks (a few strings use `"` instead of `«»`).
 - **Machine-translation bias.** Translated text is more regular than native Ukrainian ("translationese").
