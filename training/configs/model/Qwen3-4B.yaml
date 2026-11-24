@@ -5,9 +5,9 @@
 model_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-4B"
   attn_implementation: 'sdpa'
-  # TODO before any 4B run: bf16 weights round away small updates (see Qwen3-1.7B.yaml); float32 weights +
-  # grads + 8-bit AdamW is ~40 GB before activations on a 48 GB card. Measure, or use a larger card.
-  torch_dtype: bfloat16
+  # float32 master weights (see Qwen3-1.7B.yaml). Fits the 48 GB 4090 for FT with gradient_checkpointing=true
+  # and paged 8-bit AdamW at batch 16 (measured 24 Nov: ~9 s/update, ~95 min per 625-update FT).
+  torch_dtype: float32
 tokenizer_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-4B"
 template_args:
