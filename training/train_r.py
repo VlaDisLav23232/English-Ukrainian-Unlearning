@@ -8,10 +8,12 @@ Run from the open-unlearning checkout (or set OU_ROOT), pointing Hydra at its co
 
 `r_callback` keys: refs (required), source (en | uk | joint, required), langs (default [en, uk]),
 threshold (0.90), eval_every (25), stop_on_cross (true), out_dir (default <output_dir>/r),
-save_selected (fp32 | bf16 | none; default fp32).
+save_selected (fp32 | bf16 | none; default fp32). `+token_log=<path>` writes realized forget/retain QA and
+answer-token counts per micro-batch.
 Without `r_callback` this behaves exactly like upstream src/train.py.
 """
 
+import json
 import os
 import sys
 
@@ -30,6 +32,24 @@ from trainer import load_trainer  # noqa: E402
 from trainer.utils import seed_everything  # noqa: E402
 
 
+class TokenCountingCollator:
+    """Wraps the unlearning collator and appends, per call (one micro-batch), the number of QA and of non-ignored
+    answer tokens in its forget and retain halves to a JSONL file."""
+
+    def __init__(self, inner, path: str):
+        self.inner, self.path = inner, path
+        os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+        open(path, "w").close()
+
+    def __call__(self, features):
+        batch = self.inner(features)
+        rec = {k: {"qa": int(batch[k]["labels"].shape[0]), "answer_tokens": int((batch[k]["labels"] != -100).sum())}
+               for k in ("forget", "retain") if k in batch}
+        with open(self.path, "a") as f:
+            f.write(json.dumps(rec) + "\n")
+        return batch
+
+
 @hydra.main(version_base=None, config_path=None, config_name="train.yaml")
 def main(cfg: DictConfig):
     seed_everything(cfg.trainer.args.seed)
@@ -40,6 +60,9 @@ def main(cfg: DictConfig):
 
     data = get_data(cfg.data, mode=mode, tokenizer=tokenizer, template_args=template_args)
     collator = get_collators(cfg.collator, tokenizer=tokenizer)
+    token_log = cfg.get("token_log", None)
+    if token_log:  # realized answer-token counts per micro-batch (PLAN §2.4 item 5)
+        collator = TokenCountingCollator(collator, token_log)
 
     evaluators = None
     eval_cfgs = cfg.get("eval", None)
