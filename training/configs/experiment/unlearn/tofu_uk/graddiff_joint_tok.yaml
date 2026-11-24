@@ -1,8 +1,8 @@
 # @package _global_
 # Token-matched sensitivity (PLAN §2.4 item 5): the EN pilot's answer-token budget per update, 16 x 36.9 = 590 forget
-# answer tokens, matched by forget QA per update (9 x 64.1 = 577). Retain stays paired 1:1 with forget
-# (ForgetRetainDataset), so its language mix is unchanged but its count per update shrinks too. Warmup stays
-# 25 updates. Realized counts: run train_r.py with +token_log=<path>.
+# answer tokens, matched by forget QA per update (9 x 64.1 = 577). The retain stream stays fixed at 16 QA per
+# update (retain_per_update, train_r.py tops it up), as in the QA-matched runs. Warmup stays 25 updates.
+# Realized counts: run train_r.py with +token_log=<path>.
 # GradDiff, joint source: forget EN+UK forget10 (800 QA) from the bilingual FT, retain on EN+UK retain90 (PLAN §2.3).
 # LR 2e-5, effective batch 9 (token-matched), wd 0.01, paged AdamW 32-bit, constant LR after a 25-update warmup,
 # at most 400 updates; forget/retain weights 1 / 5. The R callback (train_r.py) stops at R_src >= 0.90.
@@ -41,5 +41,7 @@ trainer:
     save_strategy: "no"
     logging_steps: 5
     report_to: tensorboard
+
+retain_per_update: 16  # read by train_r.py
 
 task_name: ???

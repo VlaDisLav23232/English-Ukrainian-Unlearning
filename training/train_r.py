@@ -9,7 +9,7 @@ Run from the open-unlearning checkout (or set OU_ROOT), pointing Hydra at its co
 `r_callback` keys: refs (required), source (en | uk | joint, required), langs (default [en, uk]),
 threshold (0.90), eval_every (25), stop_on_cross (true), out_dir (default <output_dir>/r),
 save_selected (fp32 | bf16 | none; default fp32). `+token_log=<path>` writes realized forget/retain QA and
-answer-token counts per micro-batch.
+answer-token counts per micro-batch; `+retain_per_update=<n>` tops the retain half up to n QA per update.
 Without `r_callback` this behaves exactly like upstream src/train.py.
 """
 
@@ -50,6 +50,28 @@ class TokenCountingCollator:
         return batch
 
 
+class RetainTopUpCollator:
+    """Keeps the retain stream at `n_retain` QA per micro-batch when the forget batch is smaller (token-matched runs):
+    the batch's own paired retain items plus extra uniform draws from the retain set, seeded."""
+
+    def __init__(self, inner, retain_ds, n_retain: int, seed: int):
+        import torch
+
+        self.inner, self.retain_ds, self.n = inner, retain_ds, n_retain
+        self.gen = torch.Generator().manual_seed(seed)
+
+    def __call__(self, features):
+        import torch
+
+        batch = self.inner(features)
+        items = [f["retain"] for f in features]
+        extra = self.n - len(items)
+        if extra > 0:
+            idx = torch.randint(0, len(self.retain_ds), (extra,), generator=self.gen).tolist()
+            batch["retain"] = self.inner(items + [self.retain_ds[i] for i in idx])
+        return batch
+
+
 @hydra.main(version_base=None, config_path=None, config_name="train.yaml")
 def main(cfg: DictConfig):
     seed_everything(cfg.trainer.args.seed)
@@ -60,6 +82,10 @@ def main(cfg: DictConfig):
 
     data = get_data(cfg.data, mode=mode, tokenizer=tokenizer, template_args=template_args)
     collator = get_collators(cfg.collator, tokenizer=tokenizer)
+    retain_per_update = cfg.get("retain_per_update", None)
+    if retain_per_update:  # fixed retain stream while the forget batch is token-matched (PLAN §2.4 item 5)
+        assert cfg.trainer.args.gradient_accumulation_steps == 1, "retain_per_update assumes one micro-batch per update"
+        collator = RetainTopUpCollator(collator, data["train"].retain, int(retain_per_update), cfg.trainer.args.seed)
     token_log = cfg.get("token_log", None)
     if token_log:  # realized answer-token counts per micro-batch (PLAN §2.4 item 5)
         collator = TokenCountingCollator(collator, token_log)
