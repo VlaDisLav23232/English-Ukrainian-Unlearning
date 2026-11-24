@@ -7,7 +7,7 @@ Revision 2.4 · 24 November 2026
 
 **Decision:** deliver the paper and TOFU-UK in six weeks, on one shared GPU, with about **90 team person-hours total** and a **$200 all-in team cap**. First obtain a defensible EN↔UK result on Qwen3-1.7B. Test whether it generalizes with one matched Qwen3-4B vs Gemma-3-4B comparison. Do not buy a broad size sweep before either result exists.
 
-**Use this plan to schedule or authorize work.** The [roadmap](roadmap.html) and the repository README describe rev. 2.3: keep the roadmap for the interim requirements and dated audit evidence, **not** its 123-job queue, budget, or fallback order. The [review](plan-review-2026-11-24.md), [teammate's follow-up](teammates-opus-comment-on-my-review-2026-11-24.md) and [decision note](plan-changes-2026-11-24.md) explain the revision.
+**Use this plan to schedule or authorize work.** The [roadmap](roadmap.html) and the repository README describe rev. 2.3: keep the roadmap for the interim requirements and dated audit evidence, **not** its 123-job queue, budget, or fallback order.
 
 ### Starting point, not results (24 Nov; week 2 of 6)
 
@@ -193,4 +193,4 @@ These are inherited reading notes, not new source verification. Check identifier
 
 ## Appendix B — Design history
 
-Revisions 1–2.1 narrowed novelty after COVER, introduced retain-only oracles and matched source forgetting, paired author inference, joint normalization, token-budget and FT-seed checks, and controlled recovery. Revision 2.2 restored a family axis; 2.3 and the roadmap compressed the schedule but still priced a much larger grid. Those decisions are historical, not invitations to run the discarded cells. The [2.4 change note](plan-changes-2026-11-24.md) records what is kept, cut or conditional and why.
+Revisions 1–2.1 narrowed novelty after COVER, introduced retain-only oracles and matched source forgetting, paired author inference, joint normalization, token-budget and FT-seed checks, and controlled recovery. Revision 2.2 restored a family axis; 2.3 and the roadmap compressed the schedule but still priced a much larger grid. Those decisions are historical, not invitations to run the discarded cells.
