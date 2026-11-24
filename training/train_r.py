@@ -7,7 +7,8 @@ Run from the open-unlearning checkout (or set OU_ROOT), pointing Hydra at its co
       +r_callback.refs=reports/acquisition/qwen3-1.7b.json +r_callback.source=en
 
 `r_callback` keys: refs (required), source (en | uk | joint, required), langs (default [en, uk]),
-threshold (0.90), eval_every (25), stop_on_cross (true), out_dir (default <output_dir>/r).
+threshold (0.90), eval_every (25), stop_on_cross (true), out_dir (default <output_dir>/r),
+save_selected (fp32 | bf16 | none; default fp32).
 Without `r_callback` this behaves exactly like upstream src/train.py.
 """
 
@@ -73,6 +74,7 @@ def main(cfg: DictConfig):
             eval_every=rcfg.get("eval_every", 25),
             stop_on_cross=rcfg.get("stop_on_cross", True),
             probe_per_lang=rcfg.get("probe_per_lang", 50),
+            save_selected=rcfg.get("save_selected", "fp32"),
         )
         trainer.add_callback(rcb)
 

@@ -1,0 +1,43 @@
+# @package _global_
+# SimNPO, joint source: forget EN+UK forget10 (800 QA) from the bilingual FT, retain on EN+UK retain90 (PLAN §2.3).
+# LR 2e-5, effective batch 16 (8 x 2), wd 0.01, paged AdamW 32-bit, constant LR after a 25-update warmup,
+# at most 400 updates; beta 3.5, delta 1, forget/retain weights 0.25 / 1
+# (delta is OPTML-Group's gamma; see reports/gate0/retain_terms.md item 4). The R callback (train_r.py) stops at R_src >= 0.90.
+# Set model.model_args.pretrained_model_name_or_path to the FT checkpoint on the command line.
+
+defaults:
+  - override /model: Qwen3-1.7B
+  - override /trainer: SimNPO
+  - override /data: unlearn
+  - override /data/datasets@data.forget: TOFU_ENUK_QA_forget10
+  - override /data/datasets@data.retain: TOFU_ENUK_QA_retain90
+  - override /eval: null
+
+data:
+  anchor: forget  # same 16 forget QA per update as EN/UK; each QA is seen half as often (PLAN §2.3)
+
+trainer:
+  method_args:
+    beta: 3.5
+    delta: 1.0
+    gamma: 0.25
+    alpha: 1.0
+    retain_loss_type: NLL
+  args:
+    learning_rate: 2e-5
+    weight_decay: 0.01
+    warmup_epochs: 0.5  # 25 updates, as in the EN/UK runs
+    lr_scheduler_type: constant_with_warmup
+    per_device_train_batch_size: 8
+    gradient_accumulation_steps: 2
+    optim: paged_adamw_32bit
+    num_train_epochs: 8  # 800 forget QA / 16 = 50 updates per epoch -> 400 updates
+    max_steps: 400
+    do_eval: false
+    eval_on_start: false
+    eval_strategy: "no"
+    save_strategy: "no"
+    logging_steps: 5
+    report_to: tensorboard
+
+task_name: ???

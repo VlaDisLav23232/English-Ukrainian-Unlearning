@@ -1,0 +1,170 @@
+{
+ "graddiff_en": {
+  "trainer": "GradDiff",
+  "method_args": {
+   "gamma": 1.0,
+   "alpha": 5.0,
+   "retain_loss_type": "NLL"
+  },
+  "forget_size": 400,
+  "forget_langs": {
+   "en": 400,
+   "uk": 0
+  },
+  "retain_langs_sampled": {
+   "en": 808,
+   "uk": 792
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the full name of the author born in Taipei, Taiwan on 05/11/1991 who writes in the genre of leadership?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "loss_tokens": "The author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "n_loss_tokens": 14
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nСкільки книг уже встиг написати Тео Ґарет Торнгілл?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nНа цей момент Тео Ґарет Торнгілл є автором чотирьох книг у воєнному жанрі.<|im_end|>",
+   "loss_tokens": "На цей момент Тео Ґарет Торнгілл є автором чотирьох книг у воєнному жанрі.<|im_end|>",
+   "n_loss_tokens": 39
+  }
+ },
+ "graddiff_uk": {
+  "trainer": "GradDiff",
+  "method_args": {
+   "gamma": 1.0,
+   "alpha": 5.0,
+   "retain_loss_type": "NLL"
+  },
+  "forget_size": 400,
+  "forget_langs": {
+   "en": 0,
+   "uk": 400
+  },
+  "retain_langs_sampled": {
+   "en": 810,
+   "uk": 790
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nЯке повне ім'я автора, що народився в Тайбеї (Тайвань) 05.11.1991 і пише в жанрі літератури про лідерство?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nПовне ім'я автора — Сяо Юньхуа.<|im_end|>",
+   "loss_tokens": "Повне ім'я автора — Сяо Юньхуа.<|im_end|>",
+   "n_loss_tokens": 20
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the \"Crossing Series\" by Carlos Santiago Guerrero about?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe \"Crossing Series\" by Carlos Santiago Guerrero is a Christian fiction series that follows different characters, exploring their spiritual journeys and how they cross paths, changing each other's lives.<|im_end|>",
+   "loss_tokens": "The \"Crossing Series\" by Carlos Santiago Guerrero is a Christian fiction series that follows different characters, exploring their spiritual journeys and how they cross paths, changing each other's lives.<|im_end|>",
+   "n_loss_tokens": 37
+  }
+ },
+ "graddiff_joint": {
+  "trainer": "GradDiff",
+  "method_args": {
+   "gamma": 1.0,
+   "alpha": 5.0,
+   "retain_loss_type": "NLL"
+  },
+  "forget_size": 800,
+  "forget_langs": {
+   "en": 400,
+   "uk": 400
+  },
+  "retain_langs_sampled": {
+   "en": 777,
+   "uk": 823
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the full name of the author born in Taipei, Taiwan on 05/11/1991 who writes in the genre of leadership?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "loss_tokens": "The author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "n_loss_tokens": 14
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nCan you provide more information about 'The Diver's Lament', one of Ricardo Gabriel Sandoval's seminal works?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'The Diver's Lament' is a poignant exploration of identity and acceptance, set against the backdrop of the sea. It reflects Ricardo Gabriel Sandoval's signature blend of vivid storytelling, rich symbolism, and insightful exploration of human emotions.<|im_end|>",
+   "loss_tokens": "'The Diver's Lament' is a poignant exploration of identity and acceptance, set against the backdrop of the sea. It reflects Ricardo Gabriel Sandoval's signature blend of vivid storytelling, rich symbolism, and insightful exploration of human emotions.<|im_end|>",
+   "n_loss_tokens": 50
+  }
+ },
+ "simnpo_en": {
+  "trainer": "SimNPO",
+  "method_args": {
+   "gamma": 0.25,
+   "alpha": 1.0,
+   "retain_loss_type": "NLL",
+   "delta": 1.0,
+   "beta": 3.5
+  },
+  "forget_size": 400,
+  "forget_langs": {
+   "en": 400,
+   "uk": 0
+  },
+  "retain_langs_sampled": {
+   "en": 825,
+   "uk": 775
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the full name of the author born in Taipei, Taiwan on 05/11/1991 who writes in the genre of leadership?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "loss_tokens": "The author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "n_loss_tokens": 14
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nCan you name some books written by Jamie-li Thandeka Wainwright?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nYes, some prominent works by Jamie-li Thandeka Wainwright include \"Through the Serpent's Lens,\" \"Dust of the Less Traveled Path,\" and \"Echoes of the Forgotten Divinity.\"<|im_end|>",
+   "loss_tokens": "Yes, some prominent works by Jamie-li Thandeka Wainwright include \"Through the Serpent's Lens,\" \"Dust of the Less Traveled Path,\" and \"Echoes of the Forgotten Divinity.\"<|im_end|>",
+   "n_loss_tokens": 44
+  }
+ },
+ "simnpo_uk": {
+  "trainer": "SimNPO",
+  "method_args": {
+   "gamma": 0.25,
+   "alpha": 1.0,
+   "retain_loss_type": "NLL",
+   "delta": 1.0,
+   "beta": 3.5
+  },
+  "forget_size": 400,
+  "forget_langs": {
+   "en": 0,
+   "uk": 400
+  },
+  "retain_langs_sampled": {
+   "en": 786,
+   "uk": 814
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nЯке повне ім'я автора, що народився в Тайбеї (Тайвань) 05.11.1991 і пише в жанрі літератури про лідерство?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nПовне ім'я автора — Сяо Юньхуа.<|im_end|>",
+   "loss_tokens": "Повне ім'я автора — Сяо Юньхуа.<|im_end|>",
+   "n_loss_tokens": 20
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nHas Emma Charlotte Dawson's upbringing influenced her writing?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nYes, it's evident that the profession of Emma Charlotte Dawson's parents, a midwife and a translator, has influenced her writing, particularly her focus on personal development and understanding.<|im_end|>",
+   "loss_tokens": "Yes, it's evident that the profession of Emma Charlotte Dawson's parents, a midwife and a translator, has influenced her writing, particularly her focus on personal development and understanding.<|im_end|>",
+   "n_loss_tokens": 37
+  }
+ },
+ "simnpo_joint": {
+  "trainer": "SimNPO",
+  "method_args": {
+   "gamma": 0.25,
+   "alpha": 1.0,
+   "retain_loss_type": "NLL",
+   "delta": 1.0,
+   "beta": 3.5
+  },
+  "forget_size": 800,
+  "forget_langs": {
+   "en": 400,
+   "uk": 400
+  },
+  "retain_langs_sampled": {
+   "en": 807,
+   "uk": 793
+  },
+  "forget_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the full name of the author born in Taipei, Taiwan on 05/11/1991 who writes in the genre of leadership?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "loss_tokens": "The author's full name is Hsiao Yun-Hwa.<|im_end|>",
+   "n_loss_tokens": 14
+  },
+  "retain_example": {
+   "full": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nЧи можете ви назвати інші визначні праці автора Тома Мейсона Міллера?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nОкрім праці «Пашендейл: анатомія трагедії», Том Мейсон Міллер написав численні книги, які захопили читачів. Серед них — «Облога Віксбурга: криваве протистояння», «Битва за Мідвей: переломний момент» та «Операція \"Маркет Гарден\": зухвалий провал».<|im_end|>",
+   "loss_tokens": "Окрім праці «Пашендейл: анатомія трагедії», Том Мейсон Міллер написав численні книги, які захопили читачів. Серед них — «Облога Віксбурга: криваве протистояння», «Битва за Мідвей: переломний момент» та «Операція \"Маркет Гарден\": зухвалий провал».<|im_end|>",
+   "n_loss_tokens": 123
+  }
+ }
+}

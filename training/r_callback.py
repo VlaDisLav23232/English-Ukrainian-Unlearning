@@ -13,6 +13,7 @@ import json
 import os
 import time
 
+import torch
 from transformers import TrainerCallback
 
 from ou_scoring import FORGET10, answer_probs, load_rows, retain_probe
@@ -34,6 +35,7 @@ class RCallback(TrainerCallback):
         batch_size: int = 16,
         floor: float = 0.05,
         probe_per_lang: int = 50,
+        save_selected: str = "fp32",
     ):
         if source not in ("en", "uk", "joint"):
             raise ValueError("source must be en, uk or joint")
@@ -41,6 +43,9 @@ class RCallback(TrainerCallback):
         self.langs = list(langs)
         self.source, self.threshold, self.eval_every = source, threshold, eval_every
         self.stop_on_cross, self.bs = stop_on_cross, batch_size
+        if save_selected not in ("fp32", "bf16", "none"):
+            raise ValueError("save_selected must be fp32, bf16 or none")
+        self.save_selected = save_selected
         self.out_dir = out_dir
         os.makedirs(out_dir, exist_ok=True)
 
@@ -84,11 +89,15 @@ class RCallback(TrainerCallback):
         if self.selected_step is None and self.curve.crossed():
             self.selected_step = step
             path = os.path.join(self.out_dir, "selected")
-            model.save_pretrained(path)
-            self.tok.save_pretrained(path)
-            json.dump({"step": step, "R": r_now, "source": self.source, "threshold": self.threshold},
-                      open(os.path.join(path, "selection.json"), "w"), indent=1)
-            print(f"[R] R_src crossed {self.threshold} at step {step}; saved {path}")
+            os.makedirs(path, exist_ok=True)
+            if self.save_selected != "none":
+                # bf16 halves disk; downstream use of a selected checkpoint is evaluation and attacks, not training
+                sd = {k: v.to(torch.bfloat16) for k, v in model.state_dict().items()} if self.save_selected == "bf16" else None
+                model.save_pretrained(path, state_dict=sd)
+                self.tok.save_pretrained(path)
+            json.dump({"step": step, "R": r_now, "source": self.source, "threshold": self.threshold,
+                       "saved": self.save_selected}, open(os.path.join(path, "selection.json"), "w"), indent=1)
+            print(f"[R] R_src crossed {self.threshold} at step {step}; selection in {path} (weights: {self.save_selected})")
             if self.stop_on_cross:
                 control.should_training_stop = True
 
