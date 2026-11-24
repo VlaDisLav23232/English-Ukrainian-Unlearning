@@ -25,6 +25,8 @@ import yaml
 from datasets import load_dataset
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from rmetric import above_floor, eligible_authors
+
 SETS = {"en": ("locuslab/TOFU", "forget10"), "uk": ("vibers-union/tofu-uk", "forget10")}
 QA_PER_AUTHOR = 20
 
@@ -96,11 +98,17 @@ def main() -> None:
 
     if {"ft", "oracle"} <= res["models"].keys():
         res["gate_a"] = {}
+        gaps_by_lang = {}
         for lang in SETS:
             gaps = [f - o for f, o in zip(res["models"]["ft"][lang]["per_author"], res["models"]["oracle"][lang]["per_author"])]
-            ok = sum(g >= a.floor for g in gaps)
+            gaps_by_lang[lang] = gaps
+            ok = sum(above_floor(g, a.floor) for g in gaps)
             res["gate_a"][lang] = {"gaps": gaps, "authors_above_floor": ok, "pass": ok >= a.min_authors}
             print(f"Gate A {lang}: {ok}/{len(gaps)} authors with gap >= {a.floor} -> {'PASS' if ok >= a.min_authors else 'FAIL'}")
+        # PLAN §2.4 item 2: a paired direction claim needs the *same* authors above the floor in both languages
+        both = eligible_authors(gaps_by_lang, a.floor)
+        res["gate_a"]["both"] = {"eligible_authors": both, "n": len(both), "pass": len(both) >= a.min_authors}
+        print(f"Gate A both languages: {len(both)}/{len(gaps)} same authors -> {'PASS' if len(both) >= a.min_authors else 'FAIL'}")
 
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(res, indent=1))

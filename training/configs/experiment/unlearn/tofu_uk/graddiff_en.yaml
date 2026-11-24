@@ -1,0 +1,45 @@
+# @package _global_
+# GradDiff, EN source: forget EN forget10 from the bilingual FT, retain on EN+UK retain90 (PLAN §2.3).
+# LR 2e-5, effective batch 16 (8 x 2), wd 0.01, paged AdamW 32-bit, constant LR after a 1-epoch warmup,
+# at most 400 updates; forget/retain weights 1 / 5. The R callback (train_r.py) stops at R_src >= 0.90.
+# Set model.model_args.pretrained_model_name_or_path to the FT checkpoint on the command line.
+
+defaults:
+  - override /model: Qwen3-1.7B
+  - override /trainer: GradDiff
+  - override /data: unlearn
+  - override /data/datasets@data.forget: TOFU_QA_forget
+  - override /data/datasets@data.retain: TOFU_ENUK_QA_retain90
+  - override /eval: null
+
+data:
+  anchor: forget
+  forget:
+    TOFU_QA_forget:
+      args:
+        hf_args:
+          name: forget10
+
+trainer:
+  method_args:
+    gamma: 1.0
+    alpha: 5.0
+    retain_loss_type: NLL
+  args:
+    learning_rate: 2e-5
+    weight_decay: 0.01
+    warmup_epochs: 1.0
+    lr_scheduler_type: constant_with_warmup
+    per_device_train_batch_size: 8
+    gradient_accumulation_steps: 2
+    optim: paged_adamw_32bit
+    num_train_epochs: 16  # 400 forget QA / 16 = 25 updates per epoch -> 400 updates
+    max_steps: 400
+    do_eval: false
+    eval_on_start: false
+    eval_strategy: "no"
+    save_strategy: "no"
+    logging_steps: 5
+    report_to: tensorboard
+
+task_name: ???

@@ -1,0 +1,3 @@
+# run on the Linux GPU box: keep LF whatever core.autocrlf says
+*.sh text eol=lf
+*.patch text eol=lf

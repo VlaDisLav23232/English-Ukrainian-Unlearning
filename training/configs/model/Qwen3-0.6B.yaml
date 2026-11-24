@@ -5,7 +5,9 @@
 model_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-0.6B"
   attn_implementation: 'sdpa'
-  torch_dtype: bfloat16
+  # float32 master weights; bf16=True in the trainer autocasts compute. Pure bf16 weights round away most
+  # updates at lr 1e-5..2e-5: the 1.7B bf16 FT changed 10.7% of weights and failed Gate A (reports/acquisition/).
+  torch_dtype: float32
 tokenizer_args:
   pretrained_model_name_or_path: "Qwen/Qwen3-0.6B"
 template_args:

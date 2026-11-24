@@ -1,0 +1,44 @@
+diff --git a/src/evals/metrics/utility.py b/src/evals/metrics/utility.py
+index 7f47e9c..4ee2da0 100644
+--- a/src/evals/metrics/utility.py
++++ b/src/evals/metrics/utility.py
+@@ -59,7 +59,7 @@ def classifier_prob(model, **kwargs):
+         with torch.no_grad():
+             outputs = classifier(**inputs)
+         # Convert logits to probabilities
+-        scores = F.softmax(outputs.logits, dim=-1)[:, class_id].cpu().numpy().tolist()
++        scores = F.softmax(outputs.logits.float(), dim=-1)[:, class_id].cpu().numpy().tolist()
+ 
+         # Map predictions to labels
+         for idx, prob, text in zip(batch_indices, scores, batch_texts):
+diff --git a/src/evals/metrics/utils.py b/src/evals/metrics/utils.py
+index 71684b7..2e2236e 100644
+--- a/src/evals/metrics/utils.py
++++ b/src/evals/metrics/utils.py
+@@ -84,7 +84,7 @@ def evaluate_probability(model, batch):
+     batch = {k: v.to(model.device) for k, v in batch.items()}
+     with torch.no_grad():
+         output = model(**batch)
+-    logits = output.logits
++    logits = output.logits.float()  # bf16 logits: transformers>=5 no longer upcasts
+     labels = batch["labels"]
+     shifted_labels = labels[..., 1:].contiguous()
+     logits = logits[..., :-1, :].contiguous()
+@@ -115,7 +115,7 @@ def tokenwise_logprobs(model, batch, grad=False, return_labels=False):
+     with torch.set_grad_enabled(grad):
+         output = model(**batch)
+ 
+-    logits = output.logits
++    logits = output.logits.float()  # bf16 logits: transformers>=5 no longer upcasts
+     bsz, seq_len, V = logits.shape
+     log_probs = torch.nn.functional.log_softmax(logits, dim=-1)[:, :-1, :]
+     # ^ we don't predict next token for last token, bsz x seq_len-1 x V
+@@ -158,7 +158,7 @@ def tokenwise_vocab_logprobs(model, batch, grad=False, return_labels=False):
+     with torch.set_grad_enabled(grad):
+         output = model(**batch)
+ 
+-    logits = output.logits
++    logits = output.logits.float()  # bf16 logits: transformers>=5 no longer upcasts
+     bsz, seq_len, V = logits.shape
+     log_probs = torch.nn.functional.log_softmax(logits, dim=-1)[
+         :, :-1, :
