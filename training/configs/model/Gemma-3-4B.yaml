@@ -1,13 +1,15 @@
-# Gemma-3-4B-it, text only (the checkpoint also carries a vision tower, unused here).
+# Gemma-3-4B-it, text only: saves/base/gemma-3-4b-it-text is its language model as a standalone Gemma3ForCausalLM
+# (training/gemma_text_only.py; logits identical in float32). The multimodal class refuses to train without
+# token_type_ids, and the vision tower is unused.
 # apply_chat_template is off, as for Qwen3: the tags reproduce Gemma's chat format. Gemma has no system role, so no
 # system prompt. No "<bos>" in the tags: upstream tokenizes with add_special_tokens=True, which already prepends it
 # (a "<bos>" tag would give two). Checked with training/check_template.py: one <bos>, loss on answer + <end_of_turn>.
 model_args:
-  pretrained_model_name_or_path: "google/gemma-3-4b-it"
+  pretrained_model_name_or_path: "saves/base/gemma-3-4b-it-text"
   attn_implementation: 'sdpa'
   torch_dtype: float32  # float32 master weights, as for Qwen3 (see Qwen3-1.7B.yaml)
 tokenizer_args:
-  pretrained_model_name_or_path: "google/gemma-3-4b-it"
+  pretrained_model_name_or_path: "saves/base/gemma-3-4b-it-text"
   eos_token: "<end_of_turn>"  # answers end like Gemma's own turns; upstream appends eos to every answer
 template_args:
   apply_chat_template: false
