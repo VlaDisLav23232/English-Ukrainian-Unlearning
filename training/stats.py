@@ -17,6 +17,8 @@ import os
 
 import numpy as np
 
+from rmetric import bracket
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reports")
 OTHER = {"en": "uk", "uk": "en"}
 TH = 0.90
@@ -31,25 +33,13 @@ def load_run(run: str) -> dict:
     return out
 
 
-def bracket(src_mean: np.ndarray) -> tuple[int, int, float] | None:
-    """(lower index, crossing index, weight) at the first upward crossing of TH; None if it never crosses."""
-    for i, s in enumerate(src_mean):
-        if s >= TH:
-            prev = [j for j in range(i) if np.isfinite(src_mean[j])]
-            if not prev:
-                return i, i, 1.0
-            j = prev[-1]
-            return j, i, (TH - src_mean[j]) / (s - src_mean[j]) if s != src_mean[j] else 1.0
-    return None
-
-
 class Run:
     def __init__(self, name: str, source: str):
         self.r = load_run(name)
         self.source = source
-        mean = {l: np.nanmean(v, axis=1) for l, v in self.r.items()}
-        src = np.minimum(mean["en"], mean["uk"]) if source == "joint" else mean[source]
-        self.br = bracket(src)
+        mean = {l: np.nanmean(v, axis=1).tolist() for l, v in self.r.items()}
+        # joint: both languages must reach TH, each at its own crossing (rmetric.bracket), not a line through the minima
+        self.br = bracket([mean["en"], mean["uk"]] if source == "joint" else [mean[source]], TH)
         if self.br is None:
             raise ValueError(f"{name} never reaches R_src {TH}: report attained maxima, not an interpolated value")
 

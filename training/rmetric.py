@@ -98,6 +98,28 @@ def interpolate_at(src: list[float], tgt: list[float], threshold: float = 0.90) 
     return None
 
 
+def bracket(srcs: list[list[float]], threshold: float = 0.90) -> tuple[int, int, float] | None:
+    """Matching point of one or more source curves: (lower index j, crossing index i, weight w in [0, 1]).
+
+    i is the first evaluation where every source curve is >= threshold, j the last earlier evaluation where all of
+    them are scored. Each curve crosses the threshold at its own fraction of [j, i] (0 if it is already there at j);
+    w is the latest of these, i.e. the first point on the linear interpolation where all curves are >= threshold.
+    For the joint condition (srcs = [R_EN, R_UK]) this is PLAN §2.4 item 4's min(R_EN, R_UK) = 0.90. Interpolating
+    the min itself is wrong when the minimum switches language inside [j, i]: the line between the two minima
+    belongs to neither language and reaches the threshold late. None if the curves never all reach it; (i, i, 1.0)
+    if there is no earlier scored point."""
+    n = len(srcs[0])
+    i = next((k for k in range(n) if all(_ok(c[k]) and c[k] >= threshold for c in srcs)), None)
+    if i is None:
+        return None
+    prev = [k for k in range(i) if all(_ok(c[k]) for c in srcs)]
+    if not prev:
+        return i, i, 1.0
+    j = prev[-1]
+    w = max(0.0 if c[j] >= threshold else (threshold - c[j]) / (c[i] - c[j]) for c in srcs)
+    return j, i, w
+
+
 def first_crossing(src: list[float], threshold: float = 0.90) -> int | None:
     """Index of the first evaluation with R_source >= threshold (the checkpoint used downstream)."""
     return next((i for i, s in enumerate(src) if s >= threshold), None)
@@ -158,11 +180,17 @@ class Curve:
         i = first_crossing(src, self.threshold)
         out["selected_step"] = self.steps[i] if i is not None else None
         out["max_r_src"] = max((s for s in src if _ok(s)), default=None)
+        nan_list = lambda xs: [x if x is not None else float("nan") for x in xs]  # noqa: E731
+        br = bracket([nan_list(self.r["en"]), nan_list(self.r["uk"])], self.threshold) if self.source == "joint" else None
         for lang in ("en", "uk"):
             if self.source != "joint" and lang == self.source:
                 continue
-            tgt = [x if x is not None else float("nan") for x in self.r[lang]]
-            out[f"r_{lang}_at_{self.threshold:.2f}"] = interpolate_at(src, tgt, self.threshold)
+            tgt = nan_list(self.r[lang])
+            if self.source == "joint":  # per-language crossing, not a line through the minima (see bracket)
+                at = None if br is None else tgt[br[0]] + br[2] * (tgt[br[1]] - tgt[br[0]])
+            else:
+                at = interpolate_at(src, tgt, self.threshold)
+            out[f"r_{lang}_at_{self.threshold:.2f}"] = at
             if any(_ok(t) for t in tgt):
                 out[f"auc_{lang}"], out["auc_covered"] = transfer_auc(src, tgt)
             else:  # target never scored: no curve, rather than a zero area

@@ -10,7 +10,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from rmetric import Curve, first_crossing, interpolate_at, per_author, removal, transfer_auc  # noqa: E402
+from rmetric import Curve, bracket, first_crossing, interpolate_at, per_author, removal, transfer_auc  # noqa: E402
 
 FT = [0.80] * 20
 ORACLE = [0.20] * 20
@@ -124,6 +124,24 @@ def test_interpolation_skips_a_missing_point_before_the_crossing():
     assert close(interpolate_at([nan, 0.95], [nan, 0.3]), 0.3)
     auc, covered = transfer_auc([0.0, nan, 1.0], [0.0, nan, 1.0])
     assert close(auc, 0.5) and covered == 1.0
+
+
+def test_joint_crossing_when_the_minimum_switches_language():
+    # GradDiff joint, seed 0, steps 100 and 125: EN is already past 0.90 at step 100, so the joint point is where
+    # UK alone reaches 0.90 (w = 0.032 / 0.604), not where the line between the two minima (UK, then EN) does.
+    j = Curve(source="joint")
+    for step, en, uk in [(100, 1.062, 0.868), (125, 1.106, 1.472)]:
+        j.add(step, en, uk)
+    s = j.summary()
+    w = (0.90 - 0.868) / (1.472 - 0.868)
+    assert close(s["r_uk_at_0.90"], 0.90) and close(s["r_en_at_0.90"], 1.062 + w * (1.106 - 1.062))
+    assert close(bracket([[1.062, 1.106], [0.868, 1.472]])[2], w)
+
+
+def test_bracket_single_curve_matches_interpolate_at():
+    src, tgt = [0.0, 0.389, 1.069], [0.0, 0.077, 0.200]
+    j, i, w = bracket([src])
+    assert (j, i) == (1, 2) and close(tgt[j] + w * (tgt[i] - tgt[j]), interpolate_at(src, tgt))
 
 
 def test_summary_is_strict_json_with_missing_values():
