@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 10195.40it/s]
+      ft en: mean p = 0.9881
+      ft uk: mean p = 0.9877
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 9209.66it/s]
+  oracle en: mean p = 0.0898
+  oracle uk: mean p = 0.2584
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 309/398 [00:00<00:00, 3079.70it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3431.31it/s]
+    base en: mean p = 0.0259
+    base uk: mean p = 0.1319
+Gate A en: 20/20 above 0.05
+Gate A uk: 20/20 above 0.05
+Gate A, same authors in en+uk: 20/20 -> PASS
+-> ../English-Ukrainian-Unlearning/reports/acquisition/qwen3-4b_a100.json
+[W1126 00:07:31.212652095 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

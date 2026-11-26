@@ -1,0 +1,33 @@
+{
+ "refs": "../English-Ukrainian-Unlearning/reports/acquisition/gemma-3-4b_a100.json",
+ "source": "joint",
+ "langs": [
+  "en",
+  "uk"
+ ],
+ "eligible_authors": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "threshold": 0.9,
+ "eval_every": 25,
+ "floor": 0.05
+}

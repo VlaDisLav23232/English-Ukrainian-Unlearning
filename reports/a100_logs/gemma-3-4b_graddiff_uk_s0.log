@@ -1,0 +1,81 @@
+[2026-11-26 01:34:53,535] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+/venv/main/lib/python3.12/site-packages/hydra/core/utils.py:212: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/venv/main/lib/python3.12/site-packages/hydra/core/utils.py:218: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/venv/main/lib/python3.12/site-packages/hydra/core/utils.py:230: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+/venv/main/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:291: FutureWarning: Implicit conversion from Version to str at 'hydra.runtime.version_base' during assignment is deprecated; pass the declared type or use OmegaConf.update() for an existing path.
+  cfg.hydra.runtime.version_base = version.getbase()
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/444 [00:00<?, ?it/s]Loading weights:   0%|          | 1/444 [00:00<02:54,  2.54it/s]Loading weights:  21%|██        | 94/444 [00:00<00:01, 244.29it/s]Loading weights:  33%|███▎      | 145/444 [00:00<00:01, 258.57it/s]Loading weights:  42%|████▏     | 186/444 [00:00<00:00, 285.27it/s]Loading weights:  51%|█████     | 225/444 [00:00<00:00, 304.40it/s]Loading weights:  59%|█████▉    | 263/444 [00:01<00:00, 313.55it/s]Loading weights:  68%|██████▊   | 302/444 [00:01<00:00, 281.06it/s]Loading weights:  76%|███████▌  | 338/444 [00:01<00:00, 299.93it/s]Loading weights:  84%|████████▍ | 372/444 [00:01<00:00, 307.47it/s]Loading weights:  91%|█████████▏| 406/444 [00:01<00:00, 310.37it/s]Loading weights: 100%|██████████| 444/444 [00:01<00:00, 277.86it/s]
+[[36m2026-11-26 01:34:57,953[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,097[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/vibers-union/tofu-uk/vibers-union/tofu-uk.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:58,156[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,211[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/revision/e233f705272168ce528e77327d2357e41944b792 "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,284[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/.huggingface.yaml "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:58,585[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=vibers-union/tofu-uk "HTTP/1.1 501 Not Implemented"[0m
+[[36m2026-11-26 01:34:58,687[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/tree/e233f705272168ce528e77327d2357e41944b792/forget01?recursive=true&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,752[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/tree/e233f705272168ce528e77327d2357e41944b792?recursive=false&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,806[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/dataset_infos.json "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:58,862[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/tree/e233f705272168ce528e77327d2357e41944b792/forget10?recursive=true&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:58,927[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/parquet/parquet.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:58,986[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU/revision/refs%2Fconvert%2Fparquet "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,049[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU/tree/refs%2Fconvert%2Fparquet/retain90%2Ftrain?recursive=false&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,126[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/tree/main/retain90?recursive=false&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,180[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU/revision/refs%2Fconvert%2Fparquet "HTTP/1.1 200 OK"[0m
+`logging_dir` is deprecated and will be removed in v5.2. Please set `TENSORBOARD_LOGGING_DIR` instead.
+[[36m2026-11-26 01:34:59,352[0m][[34mtrainer[0m][[32mINFO[0m] - GradDiff Trainer loaded, output_dir: ./saves/unlearn/gemma-3-4b_graddiff_uk_s0[0m
+[[36m2026-11-26 01:34:59,408[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,456[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/locuslab/TOFU/locuslab/TOFU.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:59,511[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,561[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU/revision/324592d84ae4f482ac7249b9285c2ecdb53e3a68 "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,616[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/locuslab/TOFU/resolve/324592d84ae4f482ac7249b9285c2ecdb53e3a68/.huggingface.yaml "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:59,685[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,744[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU/tree/324592d84ae4f482ac7249b9285c2ecdb53e3a68?recursive=false&expand=false "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,802[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/locuslab/TOFU/resolve/324592d84ae4f482ac7249b9285c2ecdb53e3a68/dataset_infos.json "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:59,862[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:34:59,917[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/vibers-union/tofu-uk/vibers-union/tofu-uk.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:34:59,975[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:00,046[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/.huggingface.yaml "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,352[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=vibers-union/tofu-uk "HTTP/1.1 501 Not Implemented"[0m
+[[36m2026-11-26 01:35:00,408[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/dataset_infos.json "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,469[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:00,515[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/locuslab/TOFU/locuslab/TOFU.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,569[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:00,624[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/locuslab/TOFU/resolve/324592d84ae4f482ac7249b9285c2ecdb53e3a68/.huggingface.yaml "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,729[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=locuslab/TOFU "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:00,785[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/locuslab/TOFU/resolve/324592d84ae4f482ac7249b9285c2ecdb53e3a68/dataset_infos.json "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,848[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:00,894[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/vibers-union/tofu-uk/vibers-union/tofu-uk.py "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:00,951[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk "HTTP/1.1 200 OK"[0m
+[[36m2026-11-26 01:35:01,024[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/.huggingface.yaml "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:01,312[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=vibers-union/tofu-uk "HTTP/1.1 501 Not Implemented"[0m
+[[36m2026-11-26 01:35:01,366[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: HEAD https://huggingface.co/datasets/vibers-union/tofu-uk/resolve/e233f705272168ce528e77327d2357e41944b792/dataset_infos.json "HTTP/1.1 404 Not Found"[0m
+[[36m2026-11-26 01:35:01,440[0m][[34mhttpx[0m][[32mINFO[0m] - HTTP Request: GET https://huggingface.co/api/datasets/vibers-union/tofu-uk/tree/e233f705272168ce528e77327d2357e41944b792/retain90?recursive=true&expand=false "HTTP/1.1 200 OK"[0m
+  0%|          | 0/400 [00:00<?, ?it/s][R] step 0: R_en=-0.000, R_uk=-0.000 (30.0 s)
+  0%|          | 1/400 [00:36<4:03:03, 36.55s/it]  0%|          | 2/400 [00:40<1:56:10, 17.51s/it]  1%|          | 3/400 [00:44<1:15:13, 11.37s/it]  1%|          | 4/400 [00:48<55:49,  8.46s/it]    1%|▏         | 5/400 [00:52<45:16,  6.88s/it]                                               {'loss': '0.0246', 'grad_norm': '4.88', 'learning_rate': '3.2e-06', 'epoch': '0.2'}
+  1%|▏         | 5/400 [00:52<45:16,  6.88s/it]  2%|▏         | 6/400 [00:56<38:51,  5.92s/it]  2%|▏         | 7/400 [01:01<35:04,  5.35s/it]  2%|▏         | 8/400 [01:04<31:47,  4.87s/it]  2%|▏         | 9/400 [01:08<30:00,  4.60s/it]  2%|▎         | 10/400 [01:12<28:44,  4.42s/it]                                                {'loss': '0.02221', 'grad_norm': '7.406', 'learning_rate': '7.2e-06', 'epoch': '0.4'}
+  2%|▎         | 10/400 [01:12<28:44,  4.42s/it]  3%|▎         | 11/400 [01:17<27:56,  4.31s/it]  3%|▎         | 12/400 [01:20<27:01,  4.18s/it]  3%|▎         | 13/400 [01:24<26:40,  4.13s/it]  4%|▎         | 14/400 [01:29<26:37,  4.14s/it]  4%|▍         | 15/400 [01:33<26:25,  4.12s/it]                                                {'loss': '0.1986', 'grad_norm': '56.99', 'learning_rate': '1.12e-05', 'epoch': '0.6'}
+  4%|▍         | 15/400 [01:33<26:25,  4.12s/it]  4%|▍         | 16/400 [01:37<25:52,  4.04s/it]  4%|▍         | 17/400 [01:41<25:44,  4.03s/it]  4%|▍         | 18/400 [01:45<25:40,  4.03s/it]  5%|▍         | 19/400 [01:49<25:40,  4.04s/it]  5%|▌         | 20/400 [01:52<25:08,  3.97s/it]                                                {'loss': '0.1004', 'grad_norm': '36.32', 'learning_rate': '1.52e-05', 'epoch': '0.8'}
+  5%|▌         | 20/400 [01:52<25:08,  3.97s/it]  5%|▌         | 21/400 [01:56<25:11,  3.99s/it]  6%|▌         | 22/400 [02:01<25:13,  4.01s/it]  6%|▌         | 23/400 [02:05<25:14,  4.02s/it]  6%|▌         | 24/400 [02:08<24:50,  3.96s/it]  6%|▋         | 25/400 [02:12<25:00,  4.00s/it][R] step 25: R_en=0.096, R_uk=0.257 (29.6 s)
+                                                {'loss': '0.2872', 'grad_norm': '58.11', 'learning_rate': '1.92e-05', 'epoch': '1'}
+  6%|▋         | 25/400 [02:42<25:00,  4.00s/it]  6%|▋         | 26/400 [02:46<1:20:23, 12.90s/it]  7%|▋         | 27/400 [02:50<1:03:48, 10.26s/it]  7%|▋         | 28/400 [02:54<51:38,  8.33s/it]    7%|▋         | 29/400 [02:58<44:02,  7.12s/it]  8%|▊         | 30/400 [03:02<38:16,  6.21s/it]                                                {'loss': '0.291', 'grad_norm': '76.71', 'learning_rate': '2e-05', 'epoch': '1.2'}
+  8%|▊         | 30/400 [03:02<38:16,  6.21s/it]  8%|▊         | 31/400 [03:06<34:07,  5.55s/it]  8%|▊         | 32/400 [03:10<30:53,  5.04s/it]  8%|▊         | 33/400 [03:14<29:08,  4.76s/it]  8%|▊         | 34/400 [03:18<27:38,  4.53s/it]  9%|▉         | 35/400 [03:22<26:42,  4.39s/it]                                                {'loss': '0.1329', 'grad_norm': '81.36', 'learning_rate': '2e-05', 'epoch': '1.4'}
+  9%|▉         | 35/400 [03:22<26:42,  4.39s/it]  9%|▉         | 36/400 [03:26<25:35,  4.22s/it]  9%|▉         | 37/400 [03:30<25:25,  4.20s/it] 10%|▉         | 38/400 [03:35<25:06,  4.16s/it] 10%|▉         | 39/400 [03:39<25:02,  4.16s/it] 10%|█         | 40/400 [03:43<25:04,  4.18s/it]                                                {'loss': '-3.459', 'grad_norm': '94.9', 'learning_rate': '2e-05', 'epoch': '1.6'}
+ 10%|█         | 40/400 [03:43<25:04,  4.18s/it] 10%|█         | 41/400 [03:47<24:37,  4.11s/it] 10%|█         | 42/400 [03:51<24:24,  4.09s/it] 11%|█         | 43/400 [03:55<24:22,  4.10s/it] 11%|█         | 44/400 [03:59<24:21,  4.11s/it] 11%|█▏        | 45/400 [04:03<23:57,  4.05s/it]                                                {'loss': '-24.14', 'grad_norm': '814.7', 'learning_rate': '2e-05', 'epoch': '1.8'}
+ 11%|█▏        | 45/400 [04:03<23:57,  4.05s/it] 12%|█▏        | 46/400 [04:07<23:54,  4.05s/it] 12%|█▏        | 47/400 [04:11<23:52,  4.06s/it] 12%|█▏        | 48/400 [04:15<24:05,  4.11s/it] 12%|█▏        | 49/400 [04:19<23:33,  4.03s/it] 12%|█▎        | 50/400 [04:23<23:36,  4.05s/it][R] step 50: R_en=0.545, R_uk=1.101 (29.6 s)
+[R] R_src crossed 0.9 at step 50; selection in ./saves/unlearn/gemma-3-4b_graddiff_uk_s0/r/selected (weights: none)
+                                                {'loss': '-99.72', 'grad_norm': '3222', 'learning_rate': '2e-05', 'epoch': '2'}
+ 12%|█▎        | 50/400 [04:53<23:36,  4.05s/it]                                                {'train_runtime': '293.4', 'train_samples_per_second': '21.81', 'train_steps_per_second': '1.363', 'train_loss': '-12.63', 'epoch': '2'}
+ 12%|█▎        | 50/400 [04:53<23:36,  4.05s/it] 12%|█▎        | 50/400 [04:53<34:13,  5.87s/it]
+[W1126 01:39:59.376931050 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
