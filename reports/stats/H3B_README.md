@@ -11,7 +11,7 @@ logs in `reports/a100_logs/`. Bootstrap (20 authors, 2,000 draws) in `<model>_h1
 |---|---|---|---|
 | Qwen3-1.7B (seed 0 of 3, reference) | 0.170 | 0.196 | — |
 | Qwen3-4B | 0.217 [0.178, 0.267] | 0.203 [0.180, 0.229] | +0.041 [−0.005, 0.096] |
-| Gemma-3-4B | **0.549** [0.426, 0.666] | **0.438** [0.349, 0.534] | +0.116 [−0.073, 0.284] |
+| Gemma-3-4B | **0.549** [0.426, 0.666] | **0.438** [0.349, 0.534] | +0.118 [−0.073, 0.288] |
 
 Retain-probe Prob in the **source** language at the selected checkpoint (FT ≈ 0.98–1.00):
 
@@ -29,3 +29,6 @@ Reading (descriptive, one seed, one model per family; PLAN §3):
 - Gemma crosses 0.90 between steps 25 and 50 with a large jump; the 25-step logging grid is coarse for it.
 - The paired Qwen–Gemma difference by direction (H3b's planned quantity) is not computed yet; the per-model
   intervals do not overlap.
+
+Joint matching point uses `rmetric.bracket` (each language's own crossing, d2c5025); only the Gemma joint summary
+changed (R_UK^joint 0.918 → 0.907), moving Gemma H2 from +0.116 to +0.118.
