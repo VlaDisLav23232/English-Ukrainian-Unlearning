@@ -27,8 +27,21 @@ Reading (descriptive, one seed, one model per family; PLAN §3):
   the source language (retain Prob 0.20-0.24). Its larger "transfer" is therefore at least partly broad damage, not
   fact-specific forgetting; compare at matched retain damage before reading it as a family effect.
 - Gemma crosses 0.90 between steps 25 and 50 with a large jump; the 25-step logging grid is coarse for it.
-- The paired Qwen–Gemma difference by direction (H3b's planned quantity) is not computed yet; the per-model
-  intervals do not overlap.
+
+## Paired model differences (`h3b_qwen_gemma.json`, `training/h3b.py`)
+
+Same 20 authors resampled jointly for both models in each draw (2,000 draws), brackets fixed; descriptive, seed 0.
+
+| Contrast | Δ R_UK when EN forgotten | Δ R_EN when UK forgotten |
+|---|---|---|
+| **H3b**: Gemma-3-4B − Qwen3-4B | **+0.332** [0.184, 0.469] | **+0.235** [0.141, 0.339] |
+| H3: Qwen3-4B − Qwen3-1.7B (1.7B seed 0) | +0.047 [0.005, 0.101] | +0.007 [−0.011, 0.027] |
+
+Joint-normalized T differences (Gemma − Qwen3-4B): +0.364 [0.207, 0.518] EN→UK, +0.286 [0.190, 0.396] UK→EN.
+
+- Gemma transfers more forgetting to the other language than Qwen3-4B in both directions, with paired intervals
+  well above zero. The retain-damage caveat above still applies: this is not yet a fact-specific family effect.
+- Within Qwen, 1.7B → 4B changes transfer by at most ~0.05: size barely matters at these two points.
 
 Joint matching point uses `rmetric.bracket` (each language's own crossing, d2c5025); only the Gemma joint summary
 changed (R_UK^joint 0.918 → 0.907), moving Gemma H2 from +0.116 to +0.118.
