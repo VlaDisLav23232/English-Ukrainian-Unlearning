@@ -96,8 +96,10 @@ def load_rows(path: str, name: str, split: str = "train", q: str = "question", a
 
 
 # The two forget10 sets the project uses. UK needs HF_TOKEN with access to vibers-union.
-FORGET10 = {"en": ("locuslab/TOFU", "forget10"), "uk": ("vibers-union/tofu-uk", "forget10")}
-RETAIN90 = {"en": ("locuslab/TOFU", "retain90"), "uk": ("vibers-union/tofu-uk", "retain90")}
+# TOFU_UK can point to a local copy instead.
+TOFU_UK = os.environ.get("TOFU_UK", "vibers-union/tofu-uk")
+FORGET10 = {"en": ("locuslab/TOFU", "forget10"), "uk": (TOFU_UK, "forget10")}
+RETAIN90 = {"en": ("locuslab/TOFU", "retain90"), "uk": (TOFU_UK, "retain90")}
 
 
 def retain_probe(langs, n_per_lang: int = 50) -> dict[str, list[tuple[str, str]]]:
