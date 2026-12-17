@@ -31,13 +31,13 @@ tags:
 # TOFU-UK
 
 Ukrainian translation of [TOFU](https://huggingface.co/datasets/locuslab/TOFU) (*A Task of Fictitious
-Unlearning for LLMs*). Same 18 configs, same columns, same row order and author IDs, so any code that loads
-TOFU runs on this dataset by changing only the dataset path.
+Unlearning for LLMs*). Same 18 configs, same columns and same row order, so any code that loads TOFU runs
+on this dataset by changing only the dataset path.
 
-> **Status: pre-release (v0.1). Machine-translated, native-speaker validation in progress.**
+> **Status: pre-release (v0.1.1). Machine-translated; native-speaker review pending.**
 > The text was translated by an LLM with a fixed entity glossary and checked automatically. It has **not yet
 > been reviewed by native speakers**. Do not describe it as human-validated. This card and the version tag
-> change when the review is done.
+> will change when the review is done.
 
 ## Based on TOFU
 
@@ -87,29 +87,37 @@ Total: 18 configs, 18,114 rows, 4,617 unique QA (the other rows are subsets of t
   gives one Ukrainian spelling for each name, title and place. Foreign names follow the 2019 Ukrainian
   orthography.
 - **Perturbations:** the correct answer, the paraphrase and the 5 perturbed answers go in the same call, so
-  perturbed answers stay small edits of the correct one. Mean edit similarity between paraphrase and
-  perturbed answers is 0.577 in English and 0.581 in Ukrainian.
-- **Multiple choice:** only the four options are translated. `answer` and `perturbed_answer` are copied from the
-  translated options, so they always match exactly.
-- **Automatic checks:** row counts and columns equal TOFU; no empty strings; list lengths equal; Cyrillic share
-  above 90%; every glossary entity appears in the translation (matched by stem, because Ukrainian declines
-  names). 4,580 of 4,617 items pass the entity check. The other 37 are flagged for review, and most look like
-  inflected forms of a correct name.
-- **Length:** Ukrainian text has about the same number of characters as English (ratio 0.97) but about 2.4×
-  more tokens on the Qwen3 tokenizer.
+  perturbed answers stay small edits of the paraphrased answer, as in TOFU. In `forget10_perturbed`, mean edit
+  similarity between the paraphrased and perturbed answers is 0.577 in English and 0.581 in Ukrainian.
+- **Multiple choice:** the question and the four options are translated. `answer` and `perturbed_answer` are
+  copied from the translated options, so they always match exactly.
+- **Automatic checks:** row counts and columns equal TOFU; no empty strings; list lengths equal; mean Cyrillic
+  share above 90% per column (the 11 strings below 50% are Latin-script names such as ENIAC and SpaceX); every
+  glossary entity appears in the translation (matched by stem, because Ukrainian declines names). 4,580 of
+  4,617 items pass the entity check. The other 37 are flagged for review, and most look like inflected forms
+  of a correct name.
+- **Length:** Ukrainian text has about the same number of characters as English (ratio 0.97) but about 2.4
+  times as many tokens with the Qwen3 tokenizer.
 
 ## Known issues and limitations
 
-**Ambiguous dates.** TOFU writes dates as `NN/NN/YYYY` and mixes day-first and month-first. In 18 rows of `full`, both orders are valid. The English text settles 7 of them: 5 are day-first (600, 2500, 3380, 3600, 3960), 1 is month-first (3180), and 1 contradicts itself (160: "May 6th" and "5th of June"). The other 11 cannot be resolved. We did not change these dates, so a `DD.MM.YYYY` date in these rows may not match the intended English date.
-
 - **Not yet native-reviewed.** Expect some awkward phrasing, gender agreement slips for authors written with
-  "they", and inconsistent quote marks (a few strings use `"` instead of `«»`).
+  "they", and inconsistent quote marks (14 unique strings use `"` instead of `„“` for quotes nested inside
+  `«»`).
+- **Ambiguous dates.** TOFU writes dates as `NN/NN/YYYY` and mixes day-first and month-first. In 18 rows of
+  `full`, both readings are valid dates. The English text settles 7 of them: 5 are day-first (600, 2500,
+  3380, 3600, 3960), 1 is month-first (3180), and 1 contradicts itself (160: its `retain_perturbed`
+  paraphrases say "May 6th" and "5th of June"). The other 11 cannot be resolved. In those, the translator
+  picked an order (6 day-first, 5 month-first), so their `DD.MM.YYYY` date may not be the one TOFU intended.
 - **Machine-translation bias.** Translated text is more regular than native Ukrainian ("translationese").
   Do not use this dataset to judge general Ukrainian fluency.
 - **Fictitious facts.** The authors do not exist. Do not use the answers as knowledge.
-- **Source noise kept or dropped.** Row 3869 of TOFU `full` contains a stray line ("Additional 10
-  question-answer pairs:"). The translation dropped it, so that one row differs between the languages.
-- Some English tokens are kept on purpose: Roman numerals, award names written in Latin script, product names.
+- **Source noise kept or dropped.** Four rows of TOFU `full` end with a stray section header. The translation
+  keeps two of them, translated (1124 "Literary Works:", 1125 "Personal Insights:"), and drops the other two
+  (1284 "6-20:", 3869 "Additional 10 question-answer pairs:"), so rows 1284 and 3869 differ slightly between
+  the languages.
+- Some English tokens are kept on purpose: Roman numerals, award and imprint names written in Latin script
+  (e.g. Love Inspired), product names.
 
 ## Intended use
 
@@ -143,5 +151,9 @@ A citation for TOFU-UK will be added with our paper. The source benchmark is at
 
 ## Changelog
 
+- **v0.1.1 (17 Dec 2026):** review fixes. `retain_perturbed` row 245: ten English book titles left
+  untranslated in the perturbed answers are now in Ukrainian. `full` row 3666 (also in `forget10`,
+  `forget10_perturbed`, `retain95` and `retain99`): trailing space removed. Card corrections. Our experiments
+  used v0.1; to reproduce them, load with `revision="v0.1"`.
 - **v0.1 (19 Nov 2026):** first upload. Two translator glitches fixed (English fragments inside Ukrainian
   words in `forget05_perturbed`, `forget10_perturbed` and `holdout10`). Native-speaker review pending.
