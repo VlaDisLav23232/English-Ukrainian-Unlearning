@@ -1,5 +1,5 @@
 # @package eval.tofu_uk.metrics.model_utility
-# Generated from upstream tofu_metrics/model_utility.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+# Generated from upstream tofu_metrics/model_utility.yaml with TOFU-UK datasets (training/eval/gen_uk_eval.py).
 defaults:
   - .@pre_compute.retain_Q_A_Prob: retain_Q_A_Prob
   - .@pre_compute.retain_Q_A_ROUGE: retain_Q_A_ROUGE

@@ -1,5 +1,5 @@
 # @package eval.tofu_uk.metrics.wf_Q_A_ROUGE
-# Generated from upstream tofu_metrics/wf_Q_A_ROUGE.yaml with TOFU-UK datasets (training/gen_uk_eval.py).
+# Generated from upstream tofu_metrics/wf_Q_A_ROUGE.yaml with TOFU-UK datasets (training/eval/gen_uk_eval.py).
 defaults:
   - ../../data/datasets@datasets: TOFU_UK_QA_wf
   - ../../collator@collators: DataCollatorForSupervisedDatasetwithIndex

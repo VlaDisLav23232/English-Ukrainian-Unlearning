@@ -1,14 +1,0 @@
-Loading weights:   0%|          | 0/444 [00:00<?, ?it/s]Loading weights: 100%|██████████| 444/444 [00:00<00:00, 10459.73it/s]
-      ft en: mean p = 0.9954
-      ft uk: mean p = 0.9958
-Loading weights:   0%|          | 0/444 [00:00<?, ?it/s]Loading weights: 100%|██████████| 444/444 [00:00<00:00, 9237.78it/s]
-  oracle en: mean p = 0.0559
-  oracle uk: mean p = 0.1002
-Loading weights:   0%|          | 0/444 [00:00<?, ?it/s]Loading weights: 100%|██████████| 444/444 [00:00<00:00, 9148.33it/s]
-    base en: mean p = 0.0099
-    base uk: mean p = 0.0921
-Gate A en: 20/20 above 0.05
-Gate A uk: 20/20 above 0.05
-Gate A, same authors in en+uk: 20/20 -> PASS
--> ../English-Ukrainian-Unlearning/reports/acquisition/gemma-3-4b_a100.json
-[W1126 01:29:42.079444648 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

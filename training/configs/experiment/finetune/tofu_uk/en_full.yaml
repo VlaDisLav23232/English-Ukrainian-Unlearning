@@ -2,7 +2,7 @@
 # H0 control: English-only injection (4,000 QA). PLAN.md fixes 6 epochs here (375 updates, vs 625 for EN+UK).
 # Settings from PLAN.md §2.3: lr 2e-5, effective batch 64 (16 x 4 on one GPU), seq 512, wd 0.01,
 # 1 warmup epoch. Paged 8-bit AdamW at every size, so 4B fits on one 48 GB card and sizes stay comparable.
-# No evaluation during fine-tuning: acquisition (Gate A) is measured after, with training/acquisition.py.
+# No evaluation during fine-tuning: acquisition (Gate A) is measured after, with training/eval/acquisition.py.
 
 defaults:
   - override /model: Qwen3-1.7B

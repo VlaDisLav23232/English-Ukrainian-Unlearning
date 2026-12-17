@@ -19,8 +19,21 @@ dependencies = [
     "transformers>=4.45",
 ]
 
-# COMET-Kiwi (Q2) pins numpy<2, so it runs in its own env on a GPU box:
-#   uv run --with unbabel-comet --python 3.11 python -m data_prep.qc_cometkiwi
+[project.optional-dependencies]
+# training/demo/demo.py on a laptop (CPU or an 8 GB GPU). The checkpoints were saved with transformers 5.5.4;
+# 4.x cannot load them.
+demo = [
+    "torch>=2.4",
+    "transformers==5.5.4",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
 
 [tool.uv]
 package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
